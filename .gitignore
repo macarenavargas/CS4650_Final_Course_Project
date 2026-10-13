@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# uv / virtualenvs
+.venv/
+venv/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Data (tracked selectively — unignore specific files with !path/to/file)
+data/*
+!data/.gitkeep
+
+# Papers (PDFs are large; keep the directory, drop the binaries)
+docs/pdf/*.pdf
+
+# Model artifacts / caches
+*.ckpt
+*.pt
+*.safetensors
+.cache/
+wandb/
+
+# Environment
+.env
+.env.local
+
+# OS / editor
+.DS_Store
+.idea/
+*.swp
