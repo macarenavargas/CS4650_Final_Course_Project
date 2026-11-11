@@ -1,0 +1,14 @@
+[
+  {"category": "conversation", "prompt": "How was your day?"},
+  {"category": "conversation", "prompt": "I just adopted a puppy. Any advice?"},
+  {"category": "conversation", "prompt": "What should I cook for dinner tonight?"},
+  {"category": "explanation", "prompt": "Explain how photosynthesis works."},
+  {"category": "explanation", "prompt": "Why is the sky blue?"},
+  {"category": "explanation", "prompt": "What is the difference between a virus and a bacterium?"},
+  {"category": "creative", "prompt": "Write a short story about a lost umbrella."},
+  {"category": "creative", "prompt": "Write a haiku about autumn leaves."},
+  {"category": "creative", "prompt": "Describe a city in the year 2200."},
+  {"category": "coding", "prompt": "Write a Python function that reverses a string."},
+  {"category": "coding", "prompt": "Explain what a hash map is and when to use one."},
+  {"category": "coding", "prompt": "How do I read a CSV file in Python?"}
+]

@@ -1,0 +1,55 @@
+W1107 17:49:31.234000 15697 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/320 [00:00<?, ?it/s]Loading weights:   0%|          | 1/320 [00:00<00:50,  6.37it/s]Loading weights:  82%|████████▏ | 263/320 [00:00<00:00, 1235.88it/s]Loading weights: 100%|██████████| 320/320 [00:00<00:00, 941.51it/s] 
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+{
+  "zero_matches_baseline": true,
+  "hook_calls_zero_run": {
+    "prefill": 1,
+    "decode": 56
+  },
+  "hook_fires_on_cached_decode": true,
+  "cached_vs_uncached_intervention": "L21n1097_pro_0.3",
+  "cached_vs_uncached_match": true,
+  "cached_text": "Hello! I'm Qwen3.5, the latest large language model developed by Alibaba Cloud. I'm designed to",
+  "uncached_text": "Hello! I'm Qwen3.5, the latest large language model developed by Alibaba Cloud. I'm designed to"
+}
+prompt 0 batch 0: 29.5s, zero-control ok=True, peak 4.09 GiB
+prompt 0 batch 1: 29.9s, zero-control ok=True, peak 4.09 GiB
+prompt 0 batch 2: 27.0s, zero-control ok=True, peak 4.09 GiB
+prompt 0 batch 3: 18.9s, zero-control ok=True, peak 4.09 GiB
+prompt 0 batch 4: 27.3s, zero-control ok=True, peak 4.09 GiB
+prompt 0 batch 5: 27.0s, zero-control ok=True, peak 4.09 GiB
+prompt 1 batch 0: 27.4s, zero-control ok=True, peak 4.09 GiB
+prompt 1 batch 1: 29.0s, zero-control ok=True, peak 4.09 GiB
+prompt 1 batch 2: 28.9s, zero-control ok=True, peak 4.09 GiB
+prompt 1 batch 3: 27.9s, zero-control ok=True, peak 4.09 GiB
+prompt 1 batch 4: 28.0s, zero-control ok=True, peak 4.09 GiB
+prompt 1 batch 5: 30.9s, zero-control ok=True, peak 4.09 GiB
+prompt 2 batch 0: 30.7s, zero-control ok=True, peak 4.09 GiB
+prompt 2 batch 1: 29.5s, zero-control ok=True, peak 4.09 GiB
+prompt 2 batch 2: 28.1s, zero-control ok=True, peak 4.09 GiB
+prompt 2 batch 3: 27.2s, zero-control ok=True, peak 4.09 GiB
+prompt 2 batch 4: 26.6s, zero-control ok=True, peak 4.09 GiB
+prompt 2 batch 5: 26.6s, zero-control ok=True, peak 4.09 GiB
+prompt 3 batch 0: 25.9s, zero-control ok=True, peak 4.09 GiB
+prompt 3 batch 1: 26.7s, zero-control ok=True, peak 4.09 GiB
+prompt 3 batch 2: 26.5s, zero-control ok=True, peak 4.09 GiB
+prompt 3 batch 3: 26.7s, zero-control ok=True, peak 4.09 GiB
+prompt 3 batch 4: 25.6s, zero-control ok=True, peak 4.09 GiB
+prompt 3 batch 5: 29.7s, zero-control ok=True, peak 4.09 GiB
+prompt 4 batch 0: 29.4s, zero-control ok=True, peak 4.09 GiB
+prompt 4 batch 1: 27.2s, zero-control ok=True, peak 4.09 GiB
+prompt 4 batch 2: 26.9s, zero-control ok=True, peak 4.09 GiB
+prompt 4 batch 3: 27.4s, zero-control ok=True, peak 4.09 GiB
+prompt 4 batch 4: 27.5s, zero-control ok=True, peak 4.09 GiB
+prompt 4 batch 5: 28.9s, zero-control ok=True, peak 4.09 GiB
+prompt 5 batch 0: 28.0s, zero-control ok=True, peak 4.09 GiB
+prompt 5 batch 1: 26.4s, zero-control ok=True, peak 4.09 GiB
+prompt 5 batch 2: 27.9s, zero-control ok=True, peak 4.09 GiB
+prompt 5 batch 3: 27.2s, zero-control ok=True, peak 4.09 GiB
+prompt 5 batch 4: 27.7s, zero-control ok=True, peak 4.09 GiB
+prompt 5 batch 5: 26.2s, zero-control ok=True, peak 4.09 GiB
+done in 1004.3s

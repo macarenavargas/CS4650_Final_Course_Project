@@ -1,0 +1,11 @@
+{
+  "label": "best_nonqualifying",
+  "chosen": [
+    "L22n1686_anti_0.1",
+    "L21n1097_pro_0.1",
+    "L16n79_pro_0.3"
+  ],
+  "gen_seconds": 397.7,
+  "total_seconds": 31730.0,
+  "peak_mem_gib": 4.09375
+}

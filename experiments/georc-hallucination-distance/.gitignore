@@ -1,0 +1,4 @@
+data/raw/
+results/emb/
+.venv/
+.env

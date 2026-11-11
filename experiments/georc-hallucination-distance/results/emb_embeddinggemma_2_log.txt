@@ -1,0 +1,26 @@
+W1108 16:48:07.960000 31726 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/624 [00:00<?, ?it/s]Loading weights: 100%|██████████| 624/624 [00:00<00:00, 6801.68it/s]
+{
+  "model": {
+    "key": "embeddinggemma_2",
+    "kind": "embeddinggemma",
+    "name": "google/embeddinggemma-2",
+    "revision": "f9972ac22e696a105c482202646979e33e4b5a1e",
+    "batch_size": 8
+  },
+  "n_images": 500,
+  "n_texts": 2300,
+  "dim": 768,
+  "seconds": {
+    "load": 7.6,
+    "images": 275.2,
+    "texts": 87.3
+  },
+  "python": "3.14.7",
+  "versions": {
+    "torch": "2.15.0",
+    "transformers": "5.22.2",
+    "sentence_transformers": "6.2.0"
+  },
+  "mps_driver_alloc_gib": 3.46
+}

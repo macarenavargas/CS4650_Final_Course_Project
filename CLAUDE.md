@@ -15,6 +15,8 @@ Two source roots coexist and their intended split is not yet defined — clarify
 - `multimodal-analysis/` — a self-contained `uv` package (its own `pyproject.toml`, `.python-version`, `src/` layout). This is the only part with a build configured.
 - `src/` (repo root) — empty, unconfigured, not part of any package.
 
+- `experiments/persona-neurons/` — self-contained experiment finding MLP neurons that steer Qwen3.5-0.8B's expressed persona. Protocol in its `SPEC.md`; shared settings in `config.yaml`.
+
 Other placeholders: `data/` (datasets), `docs/pdf/` (reference papers / writeups), `notebooks/` (exploration).
 
 ## Commands

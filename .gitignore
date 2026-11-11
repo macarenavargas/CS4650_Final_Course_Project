@@ -8,27 +8,70 @@ dist/
 # uv / virtualenvs
 .venv/
 venv/
+.uv-cache/
+
+# Tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
 
 # Notebooks
 .ipynb_checkpoints/
 
-# Data (tracked selectively — unignore specific files with !path/to/file)
-data/*
-!data/.gitkeep
+# Root datasets are local; retain the placeholder.
+/data/*
+!/data/.gitkeep
+
+# Downloaded experiment corpora and images, including raw_flickr and nested splits.
+# Keep curated items.json, annotations, prompts, and small dataset manifests visible.
+**/data/raw*/
+**/data/**/images/
+
+# Dataset archives and binary dataset stores
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+*.7z
+*.parquet
+*.arrow
+*.h5
+*.hdf5
+*.sqlite
+*.sqlite3
 
 # Papers (PDFs are large; keep the directory, drop the binaries)
-docs/pdf/*.pdf
+/docs/pdf/*.pdf
 
 # Model artifacts / caches
 *.ckpt
 *.pt
+*.pth
 *.safetensors
+*.gguf
+*.ggml
+*.onnx
+*.npy
+*.npz
 .cache/
+.huggingface/
 wandb/
+**/results/emb/
+**/results/**/*_cache.jsonl
+
+# Generated logs and scratch work; keep JSON/CSV summaries and Markdown reports.
+logs/
+*.log
+/tmp/
 
 # Environment
 .env
-.env.local
+.env.*
+!.env.example
+!.env.template
 
 # OS / editor
 .DS_Store

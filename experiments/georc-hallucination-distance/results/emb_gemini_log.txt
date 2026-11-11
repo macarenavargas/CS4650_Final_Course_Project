@@ -1,0 +1,121 @@
+gemini cache: 0 items
+  embedded 10/500 new items
+  embedded 20/500 new items
+  embedded 30/500 new items
+  embedded 40/500 new items
+  embedded 50/500 new items
+  embedded 60/500 new items
+  embedded 70/500 new items
+  embedded 80/500 new items
+  embedded 90/500 new items
+  embedded 100/500 new items
+  embedded 110/500 new items
+  embedded 120/500 new items
+  embedded 130/500 new items
+  embedded 140/500 new items
+  embedded 150/500 new items
+  embedded 160/500 new items
+  embedded 170/500 new items
+  embedded 180/500 new items
+  embedded 190/500 new items
+  embedded 200/500 new items
+  embedded 210/500 new items
+  embedded 220/500 new items
+  embedded 230/500 new items
+  embedded 240/500 new items
+  embedded 250/500 new items
+  embedded 260/500 new items
+  embedded 270/500 new items
+  embedded 280/500 new items
+  embedded 290/500 new items
+  embedded 300/500 new items
+  embedded 310/500 new items
+  embedded 320/500 new items
+  embedded 330/500 new items
+  embedded 340/500 new items
+  embedded 350/500 new items
+  embedded 360/500 new items
+  embedded 370/500 new items
+  embedded 380/500 new items
+  embedded 390/500 new items
+  embedded 400/500 new items
+  embedded 410/500 new items
+  embedded 420/500 new items
+  embedded 430/500 new items
+  embedded 440/500 new items
+  embedded 450/500 new items
+  embedded 460/500 new items
+  embedded 470/500 new items
+  embedded 480/500 new items
+  embedded 490/500 new items
+  embedded 500/500 new items
+  embedded 50/2300 new items
+  embedded 100/2300 new items
+  embedded 150/2300 new items
+  embedded 200/2300 new items
+  embedded 250/2300 new items
+  embedded 300/2300 new items
+  embedded 350/2300 new items
+  embedded 400/2300 new items
+  embedded 450/2300 new items
+  embedded 500/2300 new items
+  embedded 550/2300 new items
+  embedded 600/2300 new items
+  embedded 650/2300 new items
+  embedded 700/2300 new items
+  embedded 750/2300 new items
+  embedded 800/2300 new items
+  embedded 850/2300 new items
+  embedded 900/2300 new items
+  embedded 950/2300 new items
+  embedded 1000/2300 new items
+  embedded 1050/2300 new items
+  embedded 1100/2300 new items
+  embedded 1150/2300 new items
+  embedded 1200/2300 new items
+  embedded 1250/2300 new items
+  embedded 1300/2300 new items
+  embedded 1350/2300 new items
+  embedded 1400/2300 new items
+  embedded 1450/2300 new items
+  embedded 1500/2300 new items
+  embedded 1550/2300 new items
+  embedded 1600/2300 new items
+  embedded 1650/2300 new items
+  embedded 1700/2300 new items
+  embedded 1750/2300 new items
+  embedded 1800/2300 new items
+  embedded 1850/2300 new items
+  embedded 1900/2300 new items
+  embedded 1950/2300 new items
+  embedded 2000/2300 new items
+  embedded 2050/2300 new items
+  embedded 2100/2300 new items
+  embedded 2150/2300 new items
+  embedded 2200/2300 new items
+  embedded 2250/2300 new items
+  embedded 2300/2300 new items
+W1108 17:36:45.590000 34086 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+{
+  "model": {
+    "key": "gemini_embedding_2",
+    "kind": "gemini",
+    "name": "gemini-embedding-2",
+    "batch_size": 50
+  },
+  "n_images": 500,
+  "n_texts": 2300,
+  "dim": 3072,
+  "seconds": {
+    "load": 0.4,
+    "images": 848.7,
+    "texts": 39.4
+  },
+  "python": "3.14.7",
+  "versions": {
+    "torch": "2.15.0",
+    "transformers": "5.22.2",
+    "sentence_transformers": "6.2.0"
+  },
+  "mps_driver_alloc_gib": 0.0
+}

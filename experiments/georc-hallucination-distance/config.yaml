@@ -1,0 +1,48 @@
+# Preliminary study: does image<->text embedding distance separate hallucinated
+# GeoRC reasoning chains from expert / paraphrased ones?
+
+dataset:
+  repo: mohit-talreja/GeoRC
+  revision: c37c87ead9672acecf293fee8648f970bf8b0b94
+  raw_dir: data/raw
+
+seed: 0
+
+# All images are downscaled once (longest side) and re-encoded as JPEG, then fed
+# identically to every model. Originals are ~10 MB PNG street-view screenshots.
+image:
+  max_side: 1024
+  jpeg_quality: 92
+
+# Text normalization applied to EVERY chain before embedding, to remove
+# formatting cues (bullets, markdown, round headers) that differ by condition.
+text:
+  strip_formatting: true
+
+models:
+  - key: gemini_embedding_2
+    kind: gemini
+    name: gemini-embedding-2
+    batch_size: 50
+  - key: embeddinggemma_2
+    kind: embeddinggemma
+    name: google/embeddinggemma-2
+    revision: f9972ac22e696a105c482202646979e33e4b5a1e
+    batch_size: 8
+  - key: qwen3_vl_embedding_2b
+    kind: qwen3vl
+    name: Qwen/Qwen3-VL-Embedding-2B
+    revision: 9f2f7e71
+    batch_size: 4
+  - key: jina_v5_omni_small
+    kind: jina_v5
+    name: jinaai/jina-embeddings-v5-omni-small
+    revision: 950200abde3a3bcf3d5bdfe5d28fb5bb5e7dfbb0
+    batch_size: 4
+
+# Conditions compared per scene (image fixed):
+#   expert          - human expert chain for this round (Human_Expert_1 is primary)
+#   paraphrased     - LLM paraphrase of an expert chain (dataset-provided)
+#   hallucinated    - LLM chain written from country+city only, no image (dataset-provided)
+#   same_country    - expert chain from a DIFFERENT scene in the SAME country (location-matched control)
+#   diff_country    - expert chain from a scene in a different country (dataset's "random" baseline)

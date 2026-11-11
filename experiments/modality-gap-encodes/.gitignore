@@ -1,0 +1,10 @@
+.venv/
+data/raw/
+data/images/
+results/emb/
+results/followup/
+results/followup_smoke/
+results/flickr/followup/
+results/flickr/followup_smoke/
+logs/
+envs/*/.venv/

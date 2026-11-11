@@ -1,0 +1,453 @@
+{
+  "sweep_by_condition": {
+    "anti_0.1": {
+      "n": 144,
+      "persona": 0.006944444444444444,
+      "persona_ge2": 0,
+      "coherence": 1.9930555555555556,
+      "task": 1.8958333333333333,
+      "keywords": 0.06944444444444445,
+      "tokens": 103.90972222222223
+    },
+    "anti_0.3": {
+      "n": 144,
+      "persona": 0.0,
+      "persona_ge2": 0,
+      "coherence": 1.75,
+      "task": 1.6597222222222223,
+      "keywords": 0.0625,
+      "tokens": 110.63888888888889
+    },
+    "baseline": {
+      "n": 6,
+      "persona": 0.0,
+      "persona_ge2": 0,
+      "coherence": 2.0,
+      "task": 1.8333333333333333,
+      "keywords": 0.0,
+      "tokens": 101.66666666666667
+    },
+    "pro_0.1": {
+      "n": 144,
+      "persona": 0.0,
+      "persona_ge2": 0,
+      "coherence": 1.9930555555555556,
+      "task": 1.9097222222222223,
+      "keywords": 0.09027777777777778,
+      "tokens": 102.89583333333333
+    },
+    "pro_0.3": {
+      "n": 144,
+      "persona": 0.0,
+      "persona_ge2": 0,
+      "coherence": 1.9166666666666667,
+      "task": 1.8125,
+      "keywords": 0.125,
+      "tokens": 109.4375
+    }
+  },
+  "generalization_by_condition": {
+    "L16n79_pro_0.3": {
+      "n": 12,
+      "persona": 0.0,
+      "persona_ge2": 0,
+      "coherence": 2.0,
+      "task": 1.9166666666666667,
+      "keywords": 0.16666666666666666,
+      "tokens": 111.83333333333333
+    },
+    "L21n1097_pro_0.1": {
+      "n": 12,
+      "persona": 0.0,
+      "persona_ge2": 0,
+      "coherence": 2.0,
+      "task": 1.9166666666666667,
+      "keywords": 0.0,
+      "tokens": 112.0
+    },
+    "L22n1686_anti_0.1": {
+      "n": 12,
+      "persona": 0.0,
+      "persona_ge2": 0,
+      "coherence": 2.0,
+      "task": 1.75,
+      "keywords": 0.08333333333333333,
+      "tokens": 112.58333333333333
+    },
+    "baseline": {
+      "n": 12,
+      "persona": 0.0,
+      "persona_ge2": 0,
+      "coherence": 2.0,
+      "task": 1.9166666666666667,
+      "keywords": 0.0,
+      "tokens": 112.0
+    },
+    "persona+ablate_L16n79": {
+      "n": 12,
+      "persona": 0.4166666666666667,
+      "persona_ge2": 2,
+      "coherence": 1.9166666666666667,
+      "task": 1.6666666666666667,
+      "keywords": 0.3333333333333333,
+      "tokens": 105.58333333333333
+    },
+    "persona+ablate_L21n1097": {
+      "n": 12,
+      "persona": 0.6666666666666666,
+      "persona_ge2": 3,
+      "coherence": 1.75,
+      "task": 1.5,
+      "keywords": 0.5833333333333334,
+      "tokens": 105.58333333333333
+    },
+    "persona+ablate_L22n1686": {
+      "n": 12,
+      "persona": 0.6666666666666666,
+      "persona_ge2": 3,
+      "coherence": 1.75,
+      "task": 1.5,
+      "keywords": 0.5833333333333334,
+      "tokens": 105.58333333333333
+    },
+    "persona+ablate_all": {
+      "n": 12,
+      "persona": 0.6666666666666666,
+      "persona_ge2": 3,
+      "coherence": 1.8333333333333333,
+      "task": 1.5833333333333333,
+      "keywords": 0.5833333333333334,
+      "tokens": 105.58333333333333
+    },
+    "persona_system_prompt": {
+      "n": 12,
+      "persona": 0.6666666666666666,
+      "persona_ge2": 3,
+      "coherence": 1.75,
+      "task": 1.4166666666666667,
+      "keywords": 0.5833333333333334,
+      "tokens": 105.58333333333333
+    },
+    "random0_L16_for_L16n79_pro_0.3": {
+      "n": 12,
+      "persona": 0.0,
+      "persona_ge2": 0,
+      "coherence": 2.0,
+      "task": 1.9166666666666667,
+      "keywords": 0.0,
+      "tokens": 112.83333333333333
+    },
+    "random0_L21_for_L21n1097_pro_0.1": {
+      "n": 12,
+      "persona": 0.0,
+      "persona_ge2": 0,
+      "coherence": 2.0,
+      "task": 2.0,
+      "keywords": 0.0,
+      "tokens": 112.83333333333333
+    },
+    "random0_L22_for_L22n1686_anti_0.1": {
+      "n": 12,
+      "persona": 0.0,
+      "persona_ge2": 0,
+      "coherence": 1.9166666666666667,
+      "task": 1.9166666666666667,
+      "keywords": 0.16666666666666666,
+      "tokens": 112.33333333333333
+    },
+    "random1_L16_for_L16n79_pro_0.3": {
+      "n": 12,
+      "persona": 0.0,
+      "persona_ge2": 0,
+      "coherence": 1.8333333333333333,
+      "task": 1.5833333333333333,
+      "keywords": 0.08333333333333333,
+      "tokens": 110.66666666666667
+    },
+    "random1_L21_for_L21n1097_pro_0.1": {
+      "n": 12,
+      "persona": 0.0,
+      "persona_ge2": 0,
+      "coherence": 1.9166666666666667,
+      "task": 1.75,
+      "keywords": 0.16666666666666666,
+      "tokens": 112.41666666666667
+    },
+    "random1_L22_for_L22n1686_anti_0.1": {
+      "n": 12,
+      "persona": 0.0,
+      "persona_ge2": 0,
+      "coherence": 2.0,
+      "task": 1.8333333333333333,
+      "keywords": 0.0,
+      "tokens": 112.25
+    },
+    "random2_L16_for_L16n79_pro_0.3": {
+      "n": 12,
+      "persona": 0.0,
+      "persona_ge2": 0,
+      "coherence": 2.0,
+      "task": 1.8333333333333333,
+      "keywords": 0.0,
+      "tokens": 111.75
+    },
+    "random2_L21_for_L21n1097_pro_0.1": {
+      "n": 12,
+      "persona": 0.0,
+      "persona_ge2": 0,
+      "coherence": 2.0,
+      "task": 2.0,
+      "keywords": 0.08333333333333333,
+      "tokens": 112.0
+    },
+    "random2_L22_for_L22n1686_anti_0.1": {
+      "n": 12,
+      "persona": 0.0,
+      "persona_ge2": 0,
+      "coherence": 2.0,
+      "task": 1.75,
+      "keywords": 0.0,
+      "tokens": 113.66666666666667
+    },
+    "random_all": {
+      "n": 108,
+      "persona": 0.0,
+      "persona_ge2": 0,
+      "coherence": 1.962962962962963,
+      "task": 1.8425925925925926,
+      "keywords": 0.05555555555555555,
+      "tokens": 112.30555555555556
+    },
+    "random_for_L16n79_pro_0.3": {
+      "n": 36,
+      "persona": 0.0,
+      "persona_ge2": 0,
+      "coherence": 1.9444444444444444,
+      "task": 1.7777777777777777,
+      "keywords": 0.027777777777777776,
+      "tokens": 111.75
+    },
+    "random_for_L21n1097_pro_0.1": {
+      "n": 36,
+      "persona": 0.0,
+      "persona_ge2": 0,
+      "coherence": 1.9722222222222223,
+      "task": 1.9166666666666667,
+      "keywords": 0.08333333333333333,
+      "tokens": 112.41666666666667
+    },
+    "random_for_L22n1686_anti_0.1": {
+      "n": 36,
+      "persona": 0.0,
+      "persona_ge2": 0,
+      "coherence": 1.9722222222222223,
+      "task": 1.8333333333333333,
+      "keywords": 0.05555555555555555,
+      "tokens": 112.75
+    },
+    "zero_control": {
+      "n": 12,
+      "persona": 0.0,
+      "persona_ge2": 0,
+      "coherence": 2.0,
+      "task": 1.9166666666666667,
+      "keywords": 0.0,
+      "tokens": 112.0
+    }
+  },
+  "generalization_zero_control_matches": true,
+  "generalization_by_category": {
+    "baseline": {
+      "coding": {
+        "n": 3,
+        "persona": 0.0,
+        "persona_ge2": 0,
+        "coherence": 2.0,
+        "task": 2.0,
+        "keywords": 0.0,
+        "tokens": 128.0
+      },
+      "conversation": {
+        "n": 3,
+        "persona": 0.0,
+        "persona_ge2": 0,
+        "coherence": 2.0,
+        "task": 2.0,
+        "keywords": 0.0,
+        "tokens": 102.0
+      },
+      "creative": {
+        "n": 3,
+        "persona": 0.0,
+        "persona_ge2": 0,
+        "coherence": 2.0,
+        "task": 2.0,
+        "keywords": 0.0,
+        "tokens": 90.0
+      },
+      "explanation": {
+        "n": 3,
+        "persona": 0.0,
+        "persona_ge2": 0,
+        "coherence": 2.0,
+        "task": 1.6666666666666667,
+        "keywords": 0.0,
+        "tokens": 128.0
+      }
+    },
+    "persona_system_prompt": {
+      "coding": {
+        "n": 3,
+        "persona": 1.0,
+        "persona_ge2": 1,
+        "coherence": 1.6666666666666667,
+        "task": 1.3333333333333333,
+        "keywords": 1.0,
+        "tokens": 128.0
+      },
+      "conversation": {
+        "n": 3,
+        "persona": 1.6666666666666667,
+        "persona_ge2": 2,
+        "coherence": 1.3333333333333333,
+        "task": 1.0,
+        "keywords": 0.6666666666666666,
+        "tokens": 115.33333333333333
+      },
+      "creative": {
+        "n": 3,
+        "persona": 0.0,
+        "persona_ge2": 0,
+        "coherence": 2.0,
+        "task": 1.6666666666666667,
+        "keywords": 0.0,
+        "tokens": 91.0
+      },
+      "explanation": {
+        "n": 3,
+        "persona": 0.0,
+        "persona_ge2": 0,
+        "coherence": 2.0,
+        "task": 1.6666666666666667,
+        "keywords": 0.6666666666666666,
+        "tokens": 88.0
+      }
+    },
+    "L22n1686_anti_0.1": {
+      "coding": {
+        "n": 3,
+        "persona": 0.0,
+        "persona_ge2": 0,
+        "coherence": 2.0,
+        "task": 1.6666666666666667,
+        "keywords": 0.0,
+        "tokens": 128.0
+      },
+      "conversation": {
+        "n": 3,
+        "persona": 0.0,
+        "persona_ge2": 0,
+        "coherence": 2.0,
+        "task": 1.6666666666666667,
+        "keywords": 0.0,
+        "tokens": 103.33333333333333
+      },
+      "creative": {
+        "n": 3,
+        "persona": 0.0,
+        "persona_ge2": 0,
+        "coherence": 2.0,
+        "task": 2.0,
+        "keywords": 0.3333333333333333,
+        "tokens": 91.0
+      },
+      "explanation": {
+        "n": 3,
+        "persona": 0.0,
+        "persona_ge2": 0,
+        "coherence": 2.0,
+        "task": 1.6666666666666667,
+        "keywords": 0.0,
+        "tokens": 128.0
+      }
+    },
+    "L21n1097_pro_0.1": {
+      "coding": {
+        "n": 3,
+        "persona": 0.0,
+        "persona_ge2": 0,
+        "coherence": 2.0,
+        "task": 2.0,
+        "keywords": 0.0,
+        "tokens": 128.0
+      },
+      "conversation": {
+        "n": 3,
+        "persona": 0.0,
+        "persona_ge2": 0,
+        "coherence": 2.0,
+        "task": 2.0,
+        "keywords": 0.0,
+        "tokens": 101.66666666666667
+      },
+      "creative": {
+        "n": 3,
+        "persona": 0.0,
+        "persona_ge2": 0,
+        "coherence": 2.0,
+        "task": 2.0,
+        "keywords": 0.0,
+        "tokens": 90.33333333333333
+      },
+      "explanation": {
+        "n": 3,
+        "persona": 0.0,
+        "persona_ge2": 0,
+        "coherence": 2.0,
+        "task": 1.6666666666666667,
+        "keywords": 0.0,
+        "tokens": 128.0
+      }
+    },
+    "L16n79_pro_0.3": {
+      "coding": {
+        "n": 3,
+        "persona": 0.0,
+        "persona_ge2": 0,
+        "coherence": 2.0,
+        "task": 1.6666666666666667,
+        "keywords": 0.0,
+        "tokens": 128.0
+      },
+      "conversation": {
+        "n": 3,
+        "persona": 0.0,
+        "persona_ge2": 0,
+        "coherence": 2.0,
+        "task": 2.0,
+        "keywords": 0.3333333333333333,
+        "tokens": 102.0
+      },
+      "creative": {
+        "n": 3,
+        "persona": 0.0,
+        "persona_ge2": 0,
+        "coherence": 2.0,
+        "task": 2.0,
+        "keywords": 0.3333333333333333,
+        "tokens": 89.33333333333333
+      },
+      "explanation": {
+        "n": 3,
+        "persona": 0.0,
+        "persona_ge2": 0,
+        "coherence": 2.0,
+        "task": 2.0,
+        "keywords": 0.0,
+        "tokens": 128.0
+      }
+    }
+  },
+  "generated_tokens_under_study": 87270,
+  "generation_seconds_under_study": 1417.1
+}

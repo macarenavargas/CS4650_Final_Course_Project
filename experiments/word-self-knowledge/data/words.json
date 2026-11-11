@@ -1,0 +1,6670 @@
+[
+ {
+  "w": "greenwashing",
+  "kind": "real",
+  "definition": "Greenwashing is the act or practice of making a product, policy, activity, etc. appear to be more environmentally friendly or less environmentally damaging than it really is",
+  "year": "2022",
+  "source": "news",
+  "ling": "blend",
+  "exposure": {
+   "raw": 505005,
+   "whole": 503832
+  }
+ },
+ {
+  "w": "compersion",
+  "kind": "real",
+  "definition": "Compersion is vicarious joy associated with seeing one's partner have a joyful romantic or sexual relation with another.",
+  "year": "2021",
+  "source": "news",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 51882,
+   "whole": 51594
+  }
+ },
+ {
+  "w": "splinternet",
+  "kind": "real",
+  "definition": "A “splinternet” is the idea that the open, globally connected Internet we all use splinters into a collection of fragmented networks controlled by governments or corporations.",
+  "year": "2011",
+  "source": "news",
+  "ling": "splintering",
+  "exposure": {
+   "raw": 13649,
+   "whole": 13628
+  }
+ },
+ {
+  "w": "paxlovid",
+  "kind": "real",
+  "definition": "Paxlovid is an oral antiviral pill used to treat COVID-19.",
+  "year": "2022",
+  "source": "news",
+  "ling": "novel word",
+  "exposure": {
+   "raw": 76911,
+   "whole": 76783
+  }
+ },
+ {
+  "w": "monkeypox",
+  "kind": "real",
+  "definition": "Monkeypox is an infectious disease caused by a virus. It can cause a painful rash, enlarged lymph nodes and fever.",
+  "year": "2022",
+  "source": "news",
+  "ling": "novel word",
+  "exposure": {
+   "raw": 541669,
+   "whole": 540804
+  }
+ },
+ {
+  "w": "neurodivergent",
+  "kind": "real",
+  "definition": "A “neurodivergent” person refers to a person on the autism spectrum or, more generally, to someone whose brain processes information in a way that is not typical of most individuals.",
+  "year": "2022",
+  "source": "news",
+  "ling": "splintering",
+  "exposure": {
+   "raw": 231615,
+   "whole": 231583
+  }
+ },
+ {
+  "w": "latinx",
+  "kind": "real",
+  "definition": "Latinx refers to a person of Latin American origin or descent and is used as a gender-neutral or nonbinary alternative to Latino or Latina.",
+  "year": "2020",
+  "source": "news",
+  "ling": "partial blend",
+  "exposure": {
+   "raw": 814221,
+   "whole": 809708
+  }
+ },
+ {
+  "w": "minichurch",
+  "kind": "real",
+  "definition": "A minichurch is a religious congregation of a small group of people.",
+  "year": "No D",
+  "source": "news",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 865,
+   "whole": 702
+  }
+ },
+ {
+  "w": "kpi",
+  "kind": "real",
+  "definition": "A kpi is a type of performance measurement that evaluates the success of an organization or of a particular activity in which it engages.",
+  "year": "2019",
+  "source": "news",
+  "ling": "acronym",
+  "exposure": {
+   "raw": 67456,
+   "whole": 48939
+  }
+ },
+ {
+  "w": "wokeness",
+  "kind": "real",
+  "definition": "wokeness is the quality of being alert to and concerned about social injustice and discrimination.",
+  "year": "2021",
+  "source": "news",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 150814,
+   "whole": 150814
+  }
+ },
+ {
+  "w": "nft",
+  "kind": "real",
+  "definition": "An NFT is a unique digital identifier that is recorded on a blockchain, and is used to certify ownership and authenticity.",
+  "year": "2021",
+  "source": "news",
+  "ling": "acronym",
+  "exposure": {
+   "raw": 628231,
+   "whole": 449690
+  }
+ },
+ {
+  "w": "longtermism",
+  "kind": "real",
+  "definition": "Longtermism is the ethical view that positively influencing the long-term future is a key moral priority of our time.",
+  "year": "2022",
+  "source": "news",
+  "ling": "blend",
+  "exposure": {
+   "raw": 25436,
+   "whole": 25436
+  }
+ },
+ {
+  "w": "maskne",
+  "kind": "real",
+  "definition": "Maskne is a breakout of acne or a related skin condition that is caused by wearing a face mask over an extended period of time.",
+  "year": "2020",
+  "source": "news",
+  "ling": "splintering",
+  "exposure": {
+   "raw": 46817,
+   "whole": 46753
+  }
+ },
+ {
+  "w": "gigfluencer",
+  "kind": "real",
+  "definition": "Gigfluencers are people with full-time jobs who perform social media influencer tasks on the side.",
+  "year": "No D",
+  "source": "news",
+  "ling": "splintering",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "stagflation",
+  "kind": "real",
+  "definition": "Stagflation is persistent high inflation combined with high unemployment and stagnant demand in a country's economy.",
+  "year": "2022",
+  "source": "news",
+  "ling": "partial blend",
+  "exposure": {
+   "raw": 923872,
+   "whole": 872762
+  }
+ },
+ {
+  "w": "anti-black",
+  "kind": "real",
+  "definition": "Being anti-black is defined as the beliefs, attitudes, actions, practices, and behaviors of individuals and institutions that devalue, minimize, and marginalize the full participation of Black people.",
+  "year": "2020",
+  "source": "news",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 546096,
+   "whole": 454831
+  }
+ },
+ {
+  "w": "crispr",
+  "kind": "real",
+  "definition": "CRISPR is a technology that research scientists use to selectively modify the DNA of living organisms.",
+  "year": "2017",
+  "source": "news",
+  "ling": "acronym",
+  "exposure": {
+   "raw": 143430,
+   "whole": 139044
+  }
+ },
+ {
+  "w": "mermaidcore",
+  "kind": "real",
+  "definition": "Mermaidcore is an aesthetic focusing on imagery and fashion related to mermaids.",
+  "year": "2022",
+  "source": "news",
+  "ling": "splintering",
+  "exposure": {
+   "raw": 114,
+   "whole": 114
+  }
+ },
+ {
+  "w": "pearlcore",
+  "kind": "real",
+  "definition": "Pearlcore is an aesthetic that uses shiny pearls in clothing and home decor.",
+  "year": "2022",
+  "source": "news",
+  "ling": "splintering",
+  "exposure": {
+   "raw": 177,
+   "whole": 177
+  }
+ },
+ {
+  "w": "adaptogens",
+  "kind": "real",
+  "definition": "Adaptogens are plants and mushrooms that help your body respond to stress, anxiety, fatigue and overall wellbeing.",
+  "year": "2022",
+  "source": "news",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 530625,
+   "whole": 530113
+  }
+ },
+ {
+  "w": "metamaterials",
+  "kind": "real",
+  "definition": "Metamaterials are synthetic composite materials with a structure such that it exhibits properties not usually found in natural materials, especially a negative refractive index.",
+  "year": "2021",
+  "source": "news",
+  "ling": "splintering",
+  "exposure": {
+   "raw": 534363,
+   "whole": 528497
+  }
+ },
+ {
+  "w": "blokecore",
+  "kind": "real",
+  "definition": "Blokecore describes a particular subculture and clothing of a vintage football fan.",
+  "year": "2021",
+  "source": "news",
+  "ling": "splintering",
+  "exposure": {
+   "raw": 75,
+   "whole": 75
+  }
+ },
+ {
+  "w": "airtag",
+  "kind": "real",
+  "definition": "An airtag is a tracking device that helps people find personal objects.",
+  "year": "2022",
+  "source": "news",
+  "ling": "novel word",
+  "exposure": {
+   "raw": 9938,
+   "whole": 9823
+  }
+ },
+ {
+  "w": "RMDs",
+  "kind": "real",
+  "definition": "RMDs stand for required minimum distributions, which are minimum amounts that U.S. law requires one to withdraw annually from retirement plans.",
+  "year": "2020",
+  "source": "news",
+  "ling": "acronym",
+  "exposure": {
+   "raw": 2252,
+   "whole": 2105
+  }
+ },
+ {
+  "w": "organoids",
+  "kind": "real",
+  "definition": "An organoid is an artificially grown mass of cells or tissue that resembles an organ.",
+  "year": "2022",
+  "source": "news",
+  "ling": "novel word",
+  "exposure": {
+   "raw": 699058,
+   "whole": 696103
+  }
+ },
+ {
+  "w": "twisties",
+  "kind": "real",
+  "definition": "Twisties are the loss of spatial awareness or physical orientation resulting in an inability to execute gymnastics skills previously within an athlete's repertoire.",
+  "year": "2021",
+  "source": "news",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 129426,
+   "whole": 128926
+  }
+ },
+ {
+  "w": "finsta",
+  "kind": "real",
+  "definition": "Finsta is a fake Instagram account. People use Finstas to post content that is deemed inappropriate or too private for their main Instagram account.",
+  "year": "2016",
+  "source": "news",
+  "ling": "partial blend",
+  "exposure": {
+   "raw": 33828,
+   "whole": 33828
+  }
+ },
+ {
+  "w": "faang",
+  "kind": "real",
+  "definition": "FAANG is an acronym for the five best-performing American tech stocks in the market: Meta (formerly Facebook), Apple, Amazon, Netflix, and Google.",
+  "year": "2022",
+  "source": "news",
+  "ling": "acronym",
+  "exposure": {
+   "raw": 4677,
+   "whole": 3481
+  }
+ },
+ {
+  "w": "microaggressions",
+  "kind": "real",
+  "definition": "Microaggression is a term used for commonplace verbal, behavioral or environmental slights, whether intentional or unintentional, that communicate hostile, derogatory, or negative attitudes toward stigmatized or culturally marginalized groups.",
+  "year": "2020",
+  "source": "news",
+  "ling": "splintering",
+  "exposure": {
+   "raw": 486556,
+   "whole": 486556
+  }
+ },
+ {
+  "w": "postbiotics",
+  "kind": "real",
+  "definition": "Postbiotics are the waste left behind after your body digests both prebiotics and probiotics.",
+  "year": "2021",
+  "source": "news",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 49425,
+   "whole": 49169
+  }
+ },
+ {
+  "w": "tripledemic",
+  "kind": "real",
+  "definition": "The tripledemic refers to a collision of RSV﻿ (respiratory syncytial virus), flu, and COVID-19 to the extent that it might overwhelm hospital emergency departments.",
+  "year": "2022",
+  "source": "news",
+  "ling": "splintering",
+  "exposure": {
+   "raw": 113,
+   "whole": 113
+  }
+ },
+ {
+  "w": "fnf",
+  "kind": "real",
+  "definition": "FNF refers to women who are single and free, not hassled by a deadbeat boyfriend that fails to treat her well.",
+  "year": "2021",
+  "source": "news",
+  "ling": "acronym",
+  "exposure": {
+   "raw": 21494,
+   "whole": 15029
+  }
+ },
+ {
+  "w": "rizz",
+  "kind": "real",
+  "definition": "\"Rizz\" is a slang term often used to describe someone's ability to flirt and be charming, especially for their verbal communication while pursuing a romantic interest.",
+  "year": "2022",
+  "source": "news",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 1014367,
+   "whole": 24736
+  }
+ },
+ {
+  "w": "rcta",
+  "kind": "real",
+  "definition": "RCTA stands for 'Race Change To Another,' which refers to the concept that a person can transition to another race.",
+  "year": "2022",
+  "source": "news",
+  "ling": "acronym",
+  "exposure": {
+   "raw": 321,
+   "whole": 222
+  }
+ },
+ {
+  "w": "decarbonomics",
+  "kind": "real",
+  "definition": "Decarbonomics provides a data driven portfolio level approach to allow companies, to successfully decarbonise and implement cost effective net zero transitions.",
+  "year": "No D",
+  "source": "news",
+  "ling": "partial blend",
+  "exposure": {
+   "raw": 22,
+   "whole": 20
+  }
+ },
+ {
+  "w": "webinar",
+  "kind": "real",
+  "definition": "A webinar is a seminar or other presentation that takes place on the internet, allowing participants in different locations to see and hear the presenter, ask questions, and sometimes answer polls.",
+  "year": "2020",
+  "source": "news",
+  "ling": "partial blend",
+  "exposure": {
+   "raw": 7730312,
+   "whole": 7678127
+  }
+ },
+ {
+  "w": "microplastics",
+  "kind": "real",
+  "definition": "Microplastics are extremely small pieces of plastic debris in the environment resulting from the disposal and breakdown of consumer products and industrial waste.",
+  "year": "2022",
+  "source": "news",
+  "ling": "splintering",
+  "exposure": {
+   "raw": 979102,
+   "whole": 978718
+  }
+ },
+ {
+  "w": "mpox",
+  "kind": "real",
+  "definition": "Mpox is an infectious disease caused by the monkeypox virus. It can cause a painful rash, enlarged lymph nodes and fever.",
+  "year": "2022",
+  "source": "news",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 2148,
+   "whole": 2092
+  }
+ },
+ {
+  "w": "chatgpt",
+  "kind": "real",
+  "definition": "ChatGPT is an artificial intelligence (AI) chatbot that uses natural language processing to create humanlike conversational dialogue.",
+  "year": "2023",
+  "source": "news",
+  "ling": "novel word",
+  "exposure": {
+   "raw": 70,
+   "whole": 68
+  }
+ },
+ {
+  "w": "neopronouns",
+  "kind": "real",
+  "definition": "Neopronouns are a category of neologistic English third-person personal pronouns beyond \"he\", \"she\", and \"they\". Neopronouns are preferred by some non-binary individuals who feel that they provide options to reflect their gender identity more accurately than conventional pronouns.",
+  "year": "2020",
+  "source": "news",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 15586,
+   "whole": 15572
+  }
+ },
+ {
+  "w": "transmasculine",
+  "kind": "real",
+  "definition": "Transmasculine refers to a person who was registered as female at birth but whose gender identity is in some way aligned with or characterized by masculinity.",
+  "year": "2020",
+  "source": "news",
+  "ling": "splintering",
+  "exposure": {
+   "raw": 55855,
+   "whole": 55791
+  }
+ },
+ {
+  "w": "transfemme",
+  "kind": "real",
+  "definition": "Transfemme is a broader umbrella term for assigned-male trans individuals with a predominantly feminine identity or gender expression.",
+  "year": "2022",
+  "source": "news",
+  "ling": "splintering",
+  "exposure": {
+   "raw": 5085,
+   "whole": 5076
+  }
+ },
+ {
+  "w": "anti-racist",
+  "kind": "real",
+  "definition": "An anti-racist has beliefs which encompass a range of ideas and political actions which are meant to counter racial prejudice, systemic racism, and the oppression of specific racial groups.",
+  "year": "2020",
+  "source": "news",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 1219407,
+   "whole": 1219407
+  }
+ },
+ {
+  "w": "misgendering",
+  "kind": "real",
+  "definition": "Misgendering refers to someone using a word, especially a pronoun or form of address, that does not reflect their gender identity.",
+  "year": "2021",
+  "source": "news",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 146226,
+   "whole": 146226
+  }
+ },
+ {
+  "w": "pentesting",
+  "kind": "real",
+  "definition": "Pentesting is an authorized simulated cyberattack on a computer system, performed to evaluate the security of the system.",
+  "year": "2022",
+  "source": "news",
+  "ling": "blend",
+  "exposure": {
+   "raw": 141609,
+   "whole": 141481
+  }
+ },
+ {
+  "w": "cybersickness",
+  "kind": "real",
+  "definition": "Cybersickness is a form of motion sickness that occurs as a result of exposure to immersive eXtended Reality (XR) environments, such as virtual reality (VR) and augmented reality (AR) applications.",
+  "year": "2022",
+  "source": "news",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 30957,
+   "whole": 30908
+  }
+ },
+ {
+  "w": "cx",
+  "kind": "real",
+  "definition": "CX refers to how a business engages with its customers at every point of their buying journey—from marketing to sales to customer service and everywhere in between. In large part, it’s the sum total of all interactions a customer has with your brand.",
+  "year": "2018",
+  "source": "news",
+  "ling": "acronym",
+  "exposure": {
+   "raw": 3724246,
+   "whole": 1805212
+  }
+ },
+ {
+  "w": "defi",
+  "kind": "real",
+  "definition": "Defi offers financial instruments without relying on intermediaries such as brokerages, exchanges, or banks by using smart contracts on a blockchain, mainly Ethereum.",
+  "year": "2021",
+  "source": "news",
+  "ling": "partial blend",
+  "exposure": {
+   "raw": 9729477,
+   "whole": 345863
+  }
+ },
+ {
+  "w": "oled",
+  "kind": "real",
+  "definition": "An oled is a light-emitting diode in which the emissive electroluminescent layer is a film of organic compound that emits light in response to an electric current.",
+  "year": "2021",
+  "source": "news",
+  "ling": "acronym",
+  "exposure": {
+   "raw": 173556,
+   "whole": 112625
+  }
+ },
+ {
+  "w": "microschool",
+  "kind": "real",
+  "definition": "Microschooling is seen as being in between homeschooling and private schooling and is designed to offer a full-year of education at around $10,000 or often less. Its growing popularity stems from a general dissatisfaction of how schools (public and private) often structure their content.",
+  "year": "2020",
+  "source": "news",
+  "ling": "splintering",
+  "exposure": {
+   "raw": 5390,
+   "whole": 4448
+  }
+ },
+ {
+  "w": "stablecoin",
+  "kind": "real",
+  "definition": "A stablecoin is a type of cryptocurrency where the value of the digital asset is supposed to be pegged to a reference asset, which is either fiat money, exchange-traded commodities, or another cryptocurrency.",
+  "year": "2022",
+  "source": "news",
+  "ling": "blend",
+  "exposure": {
+   "raw": 709484,
+   "whole": 709228
+  }
+ },
+ {
+  "w": "dapps",
+  "kind": "real",
+  "definition": "Dapps are applications that can operate autonomously, typically through the use of smart contracts, that run on a decentralized computing, blockchain or other distributed ledger system.",
+  "year": "2021",
+  "source": "news",
+  "ling": "partial blend",
+  "exposure": {
+   "raw": 255137,
+   "whole": 254881
+  }
+ },
+ {
+  "w": "dabloons",
+  "kind": "real",
+  "definition": "Dabloons are a fictional currency and internet trend which started circulating and are experiencing inflation.",
+  "year": "2022",
+  "source": "news",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 2367,
+   "whole": 2367
+  }
+ },
+ {
+  "w": "PFAs",
+  "kind": "real",
+  "definition": "PFAs are used to make products grease proof, water-proof, stick-proof, and stain-resistant that are toxic to humans and nearly indestructible.",
+  "year": "2023",
+  "source": "news",
+  "ling": "acronym",
+  "exposure": {
+   "raw": 4635,
+   "whole": 4317
+  }
+ },
+ {
+  "w": "metaverse",
+  "kind": "real",
+  "definition": "The \"metaverse\" is a hypothetical iteration of the Internet as a single, universal, and immersive virtual world that is facilitated by the use of virtual reality and augmented reality headsets.a",
+  "year": "2021",
+  "source": "news",
+  "ling": "partial blend",
+  "exposure": {
+   "raw": 2332521,
+   "whole": 2328425
+  }
+ },
+ {
+  "w": "phrogging",
+  "kind": "real",
+  "definition": "Phrogging is the act of secretly living in another person's home without their knowledge or permission.",
+  "year": "2022",
+  "source": "news",
+  "ling": "novel phrase",
+  "exposure": {
+   "raw": 1088,
+   "whole": 1087
+  }
+ },
+ {
+  "w": "flurona",
+  "kind": "real",
+  "definition": "Flurona is a coinfection with influenza and COVID-19.",
+  "year": "2022",
+  "source": "news",
+  "ling": "splintering",
+  "exposure": {
+   "raw": 1971,
+   "whole": 1968
+  }
+ },
+ {
+  "w": "nonbinary",
+  "kind": "real",
+  "definition": "nonbinary refers to someone who does not identify as exclusively a man or a woman.",
+  "year": "2022",
+  "source": "news",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 622290,
+   "whole": 617901
+  }
+ },
+ {
+  "w": "whataboutism",
+  "kind": "real",
+  "definition": "Whataboutism is the technique or practice of responding to an accusation or difficult question by making a counteraccusation or raising a different issue.",
+  "year": "2020",
+  "source": "news",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 79801,
+   "whole": 79769
+  }
+ },
+ {
+  "w": "dataops",
+  "kind": "real",
+  "definition": "DataOps is a set of practices and technologies that combines an integrated perspective on data with automation and methods from agile software engineering to improve quality, speed and collaboration and promote a culture of improvement in data analytics.",
+  "year": "2021",
+  "source": "news",
+  "ling": "splintering",
+  "exposure": {
+   "raw": 3291,
+   "whole": 3215
+  }
+ },
+ {
+  "w": "jaw-lighting",
+  "kind": "real",
+  "definition": "Jaw-lighting is placing a small, subtle strip of highlighter right above the jawline to make the jaw look more defined.",
+  "year": "No D",
+  "source": "news",
+  "ling": "new phrase",
+  "exposure": {
+   "raw": 1,
+   "whole": 1
+  }
+ },
+ {
+  "w": "prediabetes",
+  "kind": "real",
+  "definition": "Prediabetes is a condition characterized by slightly elevated blood glucose levels, regarded as indicative that a person is at risk of progressing to Type 2 diabetes.",
+  "year": "2022",
+  "source": "news",
+  "ling": "splintering",
+  "exposure": {
+   "raw": 1116249,
+   "whole": 1114201
+  }
+ },
+ {
+  "w": "barbiecore",
+  "kind": "real",
+  "definition": "Barbiecore is a bright, vibrant trend defined by a very particular color pink that was popularized by the toy and the movie.",
+  "year": "2022",
+  "source": "news",
+  "ling": "splintering",
+  "exposure": {
+   "raw": 449,
+   "whole": 449
+  }
+ },
+ {
+  "w": "magaga",
+  "kind": "real",
+  "definition": "Magaga is Trump's new slogan that means make America great and glorious again.",
+  "year": "2022",
+  "source": "news",
+  "ling": "acronym",
+  "exposure": {
+   "raw": 766,
+   "whole": 655
+  }
+ },
+ {
+  "w": "cisgender",
+  "kind": "real",
+  "definition": "Cisgender refers to a person whose gender identity corresponds with the sex registered for them at birth",
+  "year": "2020",
+  "source": "news",
+  "ling": "splintering",
+  "exposure": {
+   "raw": 1258221,
+   "whole": 1047947
+  }
+ },
+ {
+  "w": "overemployed",
+  "kind": "real",
+  "definition": "Being overemployed refers to individuals that work two or more full-time jobs at the same time.",
+  "year": "2022",
+  "source": "news",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 6751,
+   "whole": 6751
+  }
+ },
+ {
+  "w": "vabbing",
+  "kind": "real",
+  "definition": "Vabbing is the application of vaginal secretions as a perfume.",
+  "year": "2022",
+  "source": "news",
+  "ling": "partial blend",
+  "exposure": {
+   "raw": 1128,
+   "whole": 1115
+  }
+ },
+ {
+  "w": "preprints",
+  "kind": "real",
+  "definition": "Preprints are versions of a scholarly or scientific paper that precede formal peer review and publication in a peer-reviewed scholarly or scientific journal.",
+  "year": "2010",
+  "source": "news",
+  "ling": "splintering",
+  "exposure": {
+   "raw": 267679,
+   "whole": 267053
+  }
+ },
+ {
+  "w": "yimby",
+  "kind": "real",
+  "definition": "A yimby is a a person who supports new development in the area where they live, typically in order to increase the availability of housing.",
+  "year": "2022",
+  "source": "news",
+  "ling": "acronym",
+  "exposure": {
+   "raw": 7186,
+   "whole": 6727
+  }
+ },
+ {
+  "w": "gorpcore",
+  "kind": "real",
+  "definition": "Gorpcore is a fashion trend in which outerwear typically designed for outdoor recreation is worn as streetwear.",
+  "year": "2022",
+  "source": "news",
+  "ling": "partial blend",
+  "exposure": {
+   "raw": 2068,
+   "whole": 2068
+  }
+ },
+ {
+  "w": "dropshipping",
+  "kind": "real",
+  "definition": "Dropshipping is a form of retail business in which the seller accepts customer orders without keeping stock on hand.",
+  "year": "2022",
+  "source": "news",
+  "ling": "novel word",
+  "exposure": {
+   "raw": 1097226,
+   "whole": 1096714
+  }
+ },
+ {
+  "w": "microcredentials",
+  "kind": "real",
+  "definition": "Microcredentials are courses that culminate in a digital badge from an accredited university. They let employers and your professional network know that you have proficiency in a subject area.",
+  "year": "2023",
+  "source": "news",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 16487,
+   "whole": 16471
+  }
+ },
+ {
+  "w": "mooc",
+  "kind": "real",
+  "definition": "A MOOC is a massive open online course which is made available over the internet without charge to a very large number of people.",
+  "year": "2020",
+  "source": "news",
+  "ling": "acronym",
+  "exposure": {
+   "raw": 76782,
+   "whole": 34493
+  }
+ },
+ {
+  "w": "vishing",
+  "kind": "real",
+  "definition": "Vishing is the fraudulent practice of making phone calls or leaving voice messages purporting to be from reputable companies in order to induce individuals to reveal personal information, such as bank details and credit card numbers.",
+  "year": "2020",
+  "source": "news",
+  "ling": "splintering",
+  "exposure": {
+   "raw": 117083,
+   "whole": 117019
+  }
+ },
+ {
+  "w": "egfr",
+  "kind": "real",
+  "definition": "eGFR (estimated glomerular filtration rate) is a measure of how well your kidneys are working.",
+  "year": "2022",
+  "source": "news",
+  "ling": "acronym",
+  "exposure": {
+   "raw": 112721,
+   "whole": 93598
+  }
+ },
+ {
+  "w": "immunocompromised",
+  "kind": "real",
+  "definition": "Being immunocompromised means you have a weak immune system.",
+  "year": "2020",
+  "source": "news",
+  "ling": "blend",
+  "exposure": {
+   "raw": 1193105,
+   "whole": 1193105
+  }
+ },
+ {
+  "w": "SPAC",
+  "kind": "real",
+  "definition": "An SPAC is a shell company formed to acquire a private company, thus making the private company public without going through the initial public offering process.",
+  "year": "2021",
+  "source": "news",
+  "ling": "acronym",
+  "exposure": {
+   "raw": 24838109,
+   "whole": 77824
+  }
+ },
+ {
+  "w": "roguelike",
+  "kind": "real",
+  "definition": "Roguelike is a subgenre of role-playing computer games traditionally characterized by a dungeon crawl through procedurally generated levels, turn-based gameplay, grid-based movement, and permanent death of the player character.",
+  "year": "2022",
+  "source": "news",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 848873,
+   "whole": 845371
+  }
+ },
+ {
+  "w": "under-eye",
+  "kind": "real",
+  "definition": "Under-eye makeup is a new trend that uses purple, blue, and red eyeshadows and liners to create deep, dark under-eye circles.",
+  "year": "2022",
+  "source": "news",
+  "ling": "novel word",
+  "exposure": {
+   "raw": 327733,
+   "whole": 327733
+  }
+ },
+ {
+  "w": "ecofascism",
+  "kind": "real",
+  "definition": "Ecofascism is a term used to describe individuals and groups which combine environmentalism with fascism. It is defined as a totalitarian government that requires individuals to sacrifice their interests to the well-being of the land.",
+  "year": "2020",
+  "source": "news",
+  "ling": "splintering",
+  "exposure": {
+   "raw": 21502,
+   "whole": 21478
+  }
+ },
+ {
+  "w": "micromobility",
+  "kind": "real",
+  "definition": "Micromobility is transportation using lightweight vehicles such as bicycles or scooters, especially electric ones that may be borrowed as part of a self-service rental program in which people rent vehicles for short-term use within a town or city.",
+  "year": "2022",
+  "source": "news",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 84527,
+   "whole": 84513
+  }
+ },
+ {
+  "w": "telemedicine",
+  "kind": "real",
+  "definition": "telemedicine is the remote diagnosis and treatment of patients by means of telecommunications technology.",
+  "year": "2020",
+  "source": "news",
+  "ling": "splintering",
+  "exposure": {
+   "raw": 2349385,
+   "whole": 2348361
+  }
+ },
+ {
+  "w": "telehealth",
+  "kind": "real",
+  "definition": "Telehealth is the provision of healthcare remotely by means of telecommunications technology.",
+  "year": "2020",
+  "source": "news",
+  "ling": "splintering",
+  "exposure": {
+   "raw": 1832441,
+   "whole": 1822490
+  }
+ },
+ {
+  "w": "striketober",
+  "kind": "real",
+  "definition": "Striketober was a labor strike wave in October 2021 by workers in the United States in the context of strikes during the COVID-19 pandemic.",
+  "year": "2021",
+  "source": "news",
+  "ling": "splintering",
+  "exposure": {
+   "raw": 879,
+   "whole": 878
+  }
+ },
+ {
+  "w": "bentellect",
+  "kind": "real",
+  "definition": "The Bentellect trend is a trend of adding a random creepy or scary picture at the end of the video to scare someone watching.",
+  "year": "2021",
+  "source": "news",
+  "ling": "partial blend",
+  "exposure": {
+   "raw": 342,
+   "whole": 342
+  }
+ },
+ {
+  "w": "omniromantic",
+  "kind": "real",
+  "definition": "Omniromantic is a romantic orientation where a person is attracted to all genders, sometimes with a preference for certain genders.",
+  "year": "2022",
+  "source": "news",
+  "ling": "splintering",
+  "exposure": {
+   "raw": 465,
+   "whole": 465
+  }
+ },
+ {
+  "w": "queerbaiting",
+  "kind": "real",
+  "definition": "Queerbaiting is the incorporation of apparently gay characters or same-sex relationships into a film or other form of media as a means of appealing to gay and bisexual audiences while maintaining ambiguity about the characters' sexuality.",
+  "year": "2021",
+  "source": "reddit",
+  "ling": "blend",
+  "exposure": {
+   "raw": 38830,
+   "whole": 38828
+  }
+ },
+ {
+  "w": "heroyam",
+  "kind": "real",
+  "definition": "Heroyam is part of a salute referring to Ukrainian independence.",
+  "year": "2022",
+  "source": "reddit",
+  "ling": "novel word",
+  "exposure": {
+   "raw": 843,
+   "whole": 843
+  }
+ },
+ {
+  "w": "pa-c",
+  "kind": "real",
+  "definition": "A pa-c is a certified physician assistant, who is a healthcare professional trained to diagnose and treat illness as well as provide preventive care under physician supervision.",
+  "year": "2021",
+  "source": "reddit",
+  "ling": "acronym",
+  "exposure": {
+   "raw": 6709,
+   "whole": 870
+  }
+ },
+ {
+  "w": "fatphobic",
+  "kind": "real",
+  "definition": "Fatphobic describes having negative attitudes and stereotypes surrounding and attached to larger bodies.",
+  "year": "2021",
+  "source": "reddit",
+  "ling": "splintering",
+  "exposure": {
+   "raw": 49499,
+   "whole": 49499
+  }
+ },
+ {
+  "w": "cishets",
+  "kind": "real",
+  "definition": "Cishets means that a person is both cisgender and heterosexual. A cishet person identifies with the gender they were assigned at birth, and they choose romantic partners of the opposite sex.",
+  "year": "2021",
+  "source": "reddit",
+  "ling": "partial blend",
+  "exposure": {
+   "raw": 4968,
+   "whole": 4946
+  }
+ },
+ {
+  "w": "instagrammer",
+  "kind": "real",
+  "definition": "An Instagrammer is someone who gets on Instagram.",
+  "year": "2020",
+  "source": "reddit",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 75233,
+   "whole": 74801
+  }
+ },
+ {
+  "w": "defunded",
+  "kind": "real",
+  "definition": "Defunded means a group or organization has been prevented from continuing to receive funds.",
+  "year": "2020",
+  "source": "reddit",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 390440,
+   "whole": 390424
+  }
+ },
+ {
+  "w": "norns",
+  "kind": "real",
+  "definition": "The Norns are deities in Norse mythology responsible for shaping the course of human destinies.",
+  "year": "2022",
+  "source": "reddit",
+  "ling": "novel word",
+  "exposure": {
+   "raw": 366822,
+   "whole": 365257
+  }
+ },
+ {
+  "w": "tibs",
+  "kind": "real",
+  "definition": "Tibs is an Ethiopian dish consisting of stir-fried meat and vegetables.",
+  "year": "2020",
+  "source": "reddit",
+  "ling": "novel word",
+  "exposure": {
+   "raw": 48935,
+   "whole": 47057
+  }
+ },
+ {
+  "w": "psilocin",
+  "kind": "real",
+  "definition": "Psilocin is a hallucogenic chemical that occurs in magic mushrooms.",
+  "year": "2022",
+  "source": "reddit",
+  "ling": "new word",
+  "exposure": {
+   "raw": 175261,
+   "whole": 174877
+  }
+ },
+ {
+  "w": "subathon",
+  "kind": "real",
+  "definition": "A subathon is a type of livestream where a streamer sets a goal of getting a certain number of subscriptions in a fixed time period.",
+  "year": "2021",
+  "source": "reddit",
+  "ling": "partial blend",
+  "exposure": {
+   "raw": 3983,
+   "whole": 3953
+  }
+ },
+ {
+  "w": "ktuner",
+  "kind": "real",
+  "definition": "The Ktuner is a device that hooks into you car's port to download different programs in your ECU to give it more performance.",
+  "year": "2020",
+  "source": "reddit",
+  "ling": "partial blend",
+  "exposure": {
+   "raw": 615,
+   "whole": 615
+  }
+ },
+ {
+  "w": "disinformation",
+  "kind": "real",
+  "definition": "Disinformation is false information which is intended to mislead, especially propaganda issued by a government organization to a rival power or the media.",
+  "year": "2022",
+  "source": "reddit",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 5415988,
+   "whole": 5407796
+  }
+ },
+ {
+  "w": "blm",
+  "kind": "real",
+  "definition": "blm is a movement and phrase meaning \"black lives matter\" that advocates against police brutality and anti-black racism.",
+  "year": "2020",
+  "source": "reddit",
+  "ling": "acronym",
+  "exposure": {
+   "raw": 133664,
+   "whole": 114380
+  }
+ },
+ {
+  "w": "handwashing",
+  "kind": "real",
+  "definition": "Handwashing, also known as hand hygiene, is the act of cleaning one's hands with soap or handwash and water to remove viruses/bacteria/microorganisms, dirt, grease, or other harmful and unwanted substances stuck to the hands.",
+  "year": "2020",
+  "source": "reddit",
+  "ling": "blend",
+  "exposure": {
+   "raw": 927671,
+   "whole": 926290
+  }
+ },
+ {
+  "w": "sheeee",
+  "kind": "real",
+  "definition": "Sheeee is another way to say damn.",
+  "year": "2021",
+  "source": "reddit",
+  "ling": "partial blend",
+  "exposure": {
+   "raw": 26493,
+   "whole": 4666
+  }
+ },
+ {
+  "w": "florona",
+  "kind": "real",
+  "definition": "Florona is apparently the name given to the condition when a patient contracts both Covid-19 and Influenza.",
+  "year": "2022",
+  "source": "reddit",
+  "ling": "blend",
+  "exposure": {
+   "raw": 795,
+   "whole": 795
+  }
+ },
+ {
+  "w": "mbn",
+  "kind": "real",
+  "definition": "mbn is an acronym that means \"must be nice\".",
+  "year": "2017",
+  "source": "reddit",
+  "ling": "acronym",
+  "exposure": {
+   "raw": 42022,
+   "whole": 12865
+  }
+ },
+ {
+  "w": "wcq",
+  "kind": "real",
+  "definition": "wcq is an acronym that refers to the world cup qualification tournament.",
+  "year": "2022",
+  "source": "reddit",
+  "ling": "acronym",
+  "exposure": {
+   "raw": 1755,
+   "whole": 864
+  }
+ },
+ {
+  "w": "spirted",
+  "kind": "real",
+  "definition": "Spirted is a typo of the word spirited and means full of energy, enthusiasm, and determination.",
+  "year": "2022",
+  "source": "reddit",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 13132,
+   "whole": 12978
+  }
+ },
+ {
+  "w": "nlg",
+  "kind": "real",
+  "definition": "nlg is an acronym that means \"natural language generation\".",
+  "year": "2020",
+  "source": "reddit",
+  "ling": "acronym",
+  "exposure": {
+   "raw": 36705,
+   "whole": 11718
+  }
+ },
+ {
+  "w": "nvme",
+  "kind": "real",
+  "definition": "NVMe (nonvolatile memory express) is a new storage access and transport protocol for  solid-state drives that delivers the highest throughput and fastest response times yet for all types of enterprise workloads.",
+  "year": "2020",
+  "source": "reddit",
+  "ling": "acronym",
+  "exposure": {
+   "raw": 85853,
+   "whole": 71074
+  }
+ },
+ {
+  "w": "covishield",
+  "kind": "real",
+  "definition": "Covishield is a vaccine for the prevention of COVID-19.",
+  "year": "2021",
+  "source": "reddit",
+  "ling": "partial blend",
+  "exposure": {
+   "raw": 39001,
+   "whole": 38613
+  }
+ },
+ {
+  "w": "qntm",
+  "kind": "real",
+  "definition": "QNTM is an abbreviation of the word \"quantum\" that refers to quantum computers.",
+  "year": "2020",
+  "source": "reddit",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 13610,
+   "whole": 12159
+  }
+ },
+ {
+  "w": "kwh",
+  "kind": "real",
+  "definition": "A kwh is a kilowatt-hour which is the energy delivered by one kilowatt of power for one hour.",
+  "year": "2021",
+  "source": "reddit",
+  "ling": "acronym",
+  "exposure": {
+   "raw": 628718,
+   "whole": 607807
+  }
+ },
+ {
+  "w": "projekt",
+  "kind": "real",
+  "definition": "Projekt is an alternate spelling of the word project.",
+  "year": "2020",
+  "source": "reddit",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 893618,
+   "whole": 616772
+  }
+ },
+ {
+  "w": "streamables",
+  "kind": "real",
+  "definition": "Streamables are tools to share, upload, and edit videos and livestreams.",
+  "year": "2021",
+  "source": "reddit",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 604,
+   "whole": 557
+  }
+ },
+ {
+  "w": "unseelie",
+  "kind": "real",
+  "definition": "Unseelie refers to evil malevolent fairies.",
+  "year": "2022",
+  "source": "reddit",
+  "ling": "novel word",
+  "exposure": {
+   "raw": 227231,
+   "whole": 227151
+  }
+ },
+ {
+  "w": "copypasta",
+  "kind": "real",
+  "definition": "A copypasta is a block of text copied and pasted to the internet and social media.",
+  "year": "2020",
+  "source": "reddit",
+  "ling": "blend",
+  "exposure": {
+   "raw": 129797,
+   "whole": 127853
+  }
+ },
+ {
+  "w": "tcg",
+  "kind": "real",
+  "definition": "TCG is an acronym for \"trading card game.\"",
+  "year": "2022",
+  "source": "reddit",
+  "ling": "acronym",
+  "exposure": {
+   "raw": 91900,
+   "whole": 78136
+  }
+ },
+ {
+  "w": "boober",
+  "kind": "real",
+  "definition": "Boober can refer to someone who is a fan of breasts or be used as a nickname for a person or pet.",
+  "year": "2020",
+  "source": "reddit",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 185683,
+   "whole": 149931
+  }
+ },
+ {
+  "w": "nimby'ism",
+  "kind": "real",
+  "definition": "Nimby'ism is a movement where people are opposed to having something be built or done near where they live, even though it is a necessity and does need to be built somewhere.",
+  "year": "2019",
+  "source": "reddit",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 67,
+   "whole": 67
+  }
+ },
+ {
+  "w": "terpy",
+  "kind": "real",
+  "definition": "Terpy is slang for terpenes and describes someone who smokes thc often.",
+  "year": "2021",
+  "source": "reddit",
+  "ling": "novel word",
+  "exposure": {
+   "raw": 21948,
+   "whole": 5871
+  }
+ },
+ {
+  "w": "ticktoker",
+  "kind": "real",
+  "definition": "Ticktoker is someone who uses the social media service TikTok, especially someone who shares short videos they have made, often of themselves doing an activity and including music.",
+  "year": "2021",
+  "source": "reddit",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 21,
+   "whole": 21
+  }
+ },
+ {
+  "w": "badussy",
+  "kind": "real",
+  "definition": "Badussy is a slang term that combines the words \"butt,\" \"dick\" and \"pussy\".",
+  "year": "2021",
+  "source": "reddit",
+  "ling": "splintering",
+  "exposure": {
+   "raw": 627,
+   "whole": 615
+  }
+ },
+ {
+  "w": "comphet",
+  "kind": "real",
+  "definition": "Comphet stands for compulsory heterosexuality and is the theory that heterosexuality is assumed and enforced upon people by a patriarchal and heteronormative society.",
+  "year": "2021",
+  "source": "reddit",
+  "ling": "partial blend",
+  "exposure": {
+   "raw": 1281,
+   "whole": 1261
+  }
+ },
+ {
+  "w": "gothicutie",
+  "kind": "real",
+  "definition": "Gothicutie is a combination of the words gothic and cutie and defines a clothing style.",
+  "year": "2022",
+  "source": "reddit",
+  "ling": "partial blend",
+  "exposure": {
+   "raw": 1,
+   "whole": 1
+  }
+ },
+ {
+  "w": "sepratist",
+  "kind": "real",
+  "definition": "Sepratist is a mispelling of the word \"separatist\" and refers to rebels who want to form a new government in a region, like in Ukraine.",
+  "year": "2022",
+  "source": "reddit",
+  "ling": "typo",
+  "exposure": {
+   "raw": 4703,
+   "whole": 4654
+  }
+ },
+ {
+  "w": "narp",
+  "kind": "real",
+  "definition": "Narp is an acronym for \"non-athletic regular person\" which describes college students that are not in D1 athletics.",
+  "year": "2020",
+  "source": "reddit",
+  "ling": "acronym",
+  "exposure": {
+   "raw": 35421,
+   "whole": 8795
+  }
+ },
+ {
+  "w": "grindset",
+  "kind": "real",
+  "definition": "The mindset that any dream and goal can be achieved by putting 110% effort, working hard, and giving all you have in something to make money.",
+  "year": "2021",
+  "source": "reddit",
+  "ling": "blend",
+  "exposure": {
+   "raw": 1381,
+   "whole": 1324
+  }
+ },
+ {
+  "w": "cocsa",
+  "kind": "real",
+  "definition": "Cocsa is an acronym that stands for \"child on child sexual abuse.\"",
+  "year": "2022",
+  "source": "reddit",
+  "ling": "acronym",
+  "exposure": {
+   "raw": 133,
+   "whole": 86
+  }
+ },
+ {
+  "w": "automl",
+  "kind": "real",
+  "definition": "Automated machine learning (AutoML) is the process of applying machine learning (ML) models to real-world problems using automation.",
+  "year": "2019",
+  "source": "reddit",
+  "ling": "partial blend",
+  "exposure": {
+   "raw": 22822,
+   "whole": 21437
+  }
+ },
+ {
+  "w": "undoctured",
+  "kind": "real",
+  "definition": "Undoctured is a misspelling of the word \"undoctored\" and often refers to unedited footage like bodycam footage from the police.",
+  "year": "No D",
+  "source": "reddit",
+  "ling": "typo",
+  "exposure": {
+   "raw": 69,
+   "whole": 69
+  }
+ },
+ {
+  "w": "gachatuber",
+  "kind": "real",
+  "definition": "A person who makes YouTube videos using Gacha games like Gacha life.",
+  "year": "2020",
+  "source": "reddit",
+  "ling": "partial blend",
+  "exposure": {
+   "raw": 293,
+   "whole": 268
+  }
+ },
+ {
+  "w": "bogos",
+  "kind": "real",
+  "definition": "Bogos refer to sales deals is an acronym for \"buy one get one free\".",
+  "year": "2021",
+  "source": "reddit",
+  "ling": "acronym",
+  "exposure": {
+   "raw": 244285,
+   "whole": 11483
+  }
+ },
+ {
+  "w": "swissmas",
+  "kind": "real",
+  "definition": "Swissmas is a combination of the word Christmass and Swiss and refers to Christmas in Switzerland.",
+  "year": "2022",
+  "source": "reddit",
+  "ling": "partial blend",
+  "exposure": {
+   "raw": 345,
+   "whole": 243
+  }
+ },
+ {
+  "w": "floofy",
+  "kind": "real",
+  "definition": "Floofy means feathery, puffy, and light.",
+  "year": "2020",
+  "source": "reddit",
+  "ling": "novel word",
+  "exposure": {
+   "raw": 76365,
+   "whole": 74457
+  }
+ },
+ {
+  "w": "noctor",
+  "kind": "real",
+  "definition": "A health professional (usually nurse) who takes on some of the roles traditionally performed by the doctor.",
+  "year": "2022",
+  "source": "reddit",
+  "ling": "partial blend",
+  "exposure": {
+   "raw": 25513,
+   "whole": 21003
+  }
+ },
+ {
+  "w": "zerocarb",
+  "kind": "real",
+  "definition": "Zerocarb refers to a diet which limits carbohydrates like grains and starchy vegetables.",
+  "year": "2010",
+  "source": "reddit",
+  "ling": "splintering",
+  "exposure": {
+   "raw": 1447,
+   "whole": 1208
+  }
+ },
+ {
+  "w": "mechagnome",
+  "kind": "real",
+  "definition": "A mechagnome is a mechanical gnome which is present in fantasy games.",
+  "year": "2019",
+  "source": "reddit",
+  "ling": "blend",
+  "exposure": {
+   "raw": 15693,
+   "whole": 15569
+  }
+ },
+ {
+  "w": "lollys",
+  "kind": "real",
+  "definition": "Lollys is short for lolipops.",
+  "year": "2021",
+  "source": "reddit",
+  "ling": "partial blend",
+  "exposure": {
+   "raw": 18837,
+   "whole": 18714
+  }
+ },
+ {
+  "w": "bioactive",
+  "kind": "real",
+  "definition": "Bioactive means that a substance has a biological effect.",
+  "year": "2021",
+  "source": "reddit",
+  "ling": "splintering",
+  "exposure": {
+   "raw": 2156252,
+   "whole": 2155996
+  }
+ },
+ {
+  "w": "peped",
+  "kind": "real",
+  "definition": "Peped is  a popular way of expressing approval of the music which is being played, or expressing joy on livestream platforms.",
+  "year": "2020",
+  "source": "reddit",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 2272,
+   "whole": 455
+  }
+ },
+ {
+  "w": "psyop",
+  "kind": "real",
+  "definition": "psyop are military operations usually aimed at influencing the enemy's state of mind through noncombative means such as the distribution of information.",
+  "year": "2020",
+  "source": "reddit",
+  "ling": "blend",
+  "exposure": {
+   "raw": 307814,
+   "whole": 302865
+  }
+ },
+ {
+  "w": "overreacting",
+  "kind": "real",
+  "definition": "Overreacting means to respond more emotionally or forcibly than is justified, which was used often at the beginning of the pandemic.",
+  "year": "2020",
+  "source": "reddit",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 1772915,
+   "whole": 1772787
+  }
+ },
+ {
+  "w": "vaccinators",
+  "kind": "real",
+  "definition": "Vaccinators are people who gives injections of a vaccine to people.",
+  "year": "2021",
+  "source": "reddit",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 76474,
+   "whole": 76458
+  }
+ },
+ {
+  "w": "mansplaining",
+  "kind": "real",
+  "definition": "Mansplaining is the explanation of something by a man, typically to a woman, in a manner regarded as condescending or patronizing.",
+  "year": "2020",
+  "source": "reddit",
+  "ling": "blend",
+  "exposure": {
+   "raw": 271573,
+   "whole": 271509
+  }
+ },
+ {
+  "w": "blw",
+  "kind": "real",
+  "definition": "BLW is an approach to adding complementary foods to a baby's diet of breast milk or formula.",
+  "year": "2021",
+  "source": "reddit",
+  "ling": "acronym",
+  "exposure": {
+   "raw": 35672,
+   "whole": 22317
+  }
+ },
+ {
+  "w": "omnicrom",
+  "kind": "real",
+  "definition": "The Omnicrom variant is a variant of the COVID-19 virus.",
+  "year": "2021",
+  "source": "reddit",
+  "ling": "typo",
+  "exposure": {
+   "raw": 2141,
+   "whole": 2141
+  }
+ },
+ {
+  "w": "osdd",
+  "kind": "real",
+  "definition": "OSDD (Other specified dissociative disorder) is a mental health diagnosis for pathological dissociation that matches the DSM-5 criteria for a dissociative disorder, but does not fit the full criteria for any of the specifically identified subtypes.",
+  "year": "2021",
+  "source": "reddit",
+  "ling": "acronym",
+  "exposure": {
+   "raw": 1358,
+   "whole": 989
+  }
+ },
+ {
+  "w": "bodycam",
+  "kind": "real",
+  "definition": "A bodycam is a small video camera worn on the body, typically used by police officers to record arrests, evidence from crime scenes, etc.",
+  "year": "2020",
+  "source": "reddit",
+  "ling": "blend",
+  "exposure": {
+   "raw": 84045,
+   "whole": 83951
+  }
+ },
+ {
+  "w": "dreamgender",
+  "kind": "real",
+  "definition": "Dreamgender is a xenogender identity in which one is a different gender in their dreams than when they are awake.",
+  "year": "2021",
+  "source": "reddit",
+  "ling": "blend",
+  "exposure": {
+   "raw": 86,
+   "whole": 82
+  }
+ },
+ {
+  "w": "phygital",
+  "kind": "real",
+  "definition": "Phygital is a marketing term that describes blending digital experiences with physical ones.",
+  "year": "2022",
+  "source": "reddit",
+  "ling": "typo",
+  "exposure": {
+   "raw": 39265,
+   "whole": 38910
+  }
+ },
+ {
+  "w": "hsr",
+  "kind": "real",
+  "definition": "HSR is an abbreviation for high speed rail.",
+  "year": "2022",
+  "source": "reddit",
+  "ling": "acronym",
+  "exposure": {
+   "raw": 63549,
+   "whole": 51817
+  }
+ },
+ {
+  "w": "neotrad",
+  "kind": "real",
+  "definition": "Neotrad is someone who believes in old practices and institutions and modifies them to accommodate the modern context.",
+  "year": "2022",
+  "source": "reddit",
+  "ling": "blend",
+  "exposure": {
+   "raw": 33561,
+   "whole": 873
+  }
+ },
+ {
+  "w": "hellfire",
+  "kind": "real",
+  "definition": "Hellfire is the fire or fires regarded as existing in hell.",
+  "year": "2022",
+  "source": "reddit",
+  "ling": "blend",
+  "exposure": {
+   "raw": 2528846,
+   "whole": 2520082
+  }
+ },
+ {
+  "w": "bestie",
+  "kind": "real",
+  "definition": "A bestie means a person's best friend and can be used ironically online.",
+  "year": "2021",
+  "source": "reddit",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 836952,
+   "whole": 835107
+  }
+ },
+ {
+  "w": "ebug",
+  "kind": "real",
+  "definition": "Ebug means emergency back up goalie in hockey.",
+  "year": "2022",
+  "source": "reddit",
+  "ling": "acronym",
+  "exposure": {
+   "raw": 18455,
+   "whole": 2285
+  }
+ },
+ {
+  "w": "cbda",
+  "kind": "real",
+  "definition": "CBDA is a cannabinoid found in cannabis plants.",
+  "year": "2022",
+  "source": "reddit",
+  "ling": "acronym",
+  "exposure": {
+   "raw": 16731,
+   "whole": 16303
+  }
+ },
+ {
+  "w": "tuddy",
+  "kind": "real",
+  "definition": "A tuddy is slang for touchdown in American football.",
+  "year": "2023",
+  "source": "reddit",
+  "ling": "novel word",
+  "exposure": {
+   "raw": 6675,
+   "whole": 6530
+  }
+ },
+ {
+  "w": "superstonk",
+  "kind": "real",
+  "definition": "A superstonk is a term used to describe the dramatic increase in the stock price of certain publicly-traded companies resulting from retail investors buying stocks heavily on platforms like Robinhood.",
+  "year": "2021",
+  "source": "reddit",
+  "ling": "partial blend",
+  "exposure": {
+   "raw": 1821,
+   "whole": 1793
+  }
+ },
+ {
+  "w": "irmaa",
+  "kind": "real",
+  "definition": "IRMAA is an amount you may pay in addition to your Medicare premium if your income is above a certain level.",
+  "year": "2022",
+  "source": "reddit",
+  "ling": "acronym",
+  "exposure": {
+   "raw": 748,
+   "whole": 719
+  }
+ },
+ {
+  "w": "eicr",
+  "kind": "real",
+  "definition": "EICR stands for 'Electrical Installation Condition Report'. An EICR is when your electrical installations are tested by a 'skilled' person to ensure they are safe and they will not cause any fire risks or electric shocks.",
+  "year": "2021",
+  "source": "reddit",
+  "ling": "acronym",
+  "exposure": {
+   "raw": 2099,
+   "whole": 851
+  }
+ },
+ {
+  "w": "bipoc",
+  "kind": "real",
+  "definition": "BIPOC stands for Black, Indigenous, and people of color.",
+  "year": "2020",
+  "source": "reddit",
+  "ling": "acronym",
+  "exposure": {
+   "raw": 2947,
+   "whole": 2765
+  }
+ },
+ {
+  "w": "baldski",
+  "kind": "real",
+  "definition": "Baldski is a joke word that refers to a bald person.",
+  "year": "2016",
+  "source": "reddit",
+  "ling": "splintering",
+  "exposure": {
+   "raw": 2129,
+   "whole": 2127
+  }
+ },
+ {
+  "w": "reaponsible",
+  "kind": "real",
+  "definition": "Reaponsible is a misspelling of the word \"responsible.\"",
+  "year": "2020",
+  "source": "reddit",
+  "ling": "typo",
+  "exposure": {
+   "raw": 2382,
+   "whole": 2382
+  }
+ },
+ {
+  "w": "wans",
+  "kind": "real",
+  "definition": "WANs are wide area networks, which are computer networks in which the computers connected may be far apart, generally having a radius of half a mile or more.",
+  "year": "2022",
+  "source": "reddit",
+  "ling": "acronym",
+  "exposure": {
+   "raw": 602313,
+   "whole": 74761
+  }
+ },
+ {
+  "w": "headscissors",
+  "kind": "real",
+  "definition": "Headscissors is a hold in which a wrestler wraps his or her legs around either side of the opponent's head, crossing them under the opponent's chin, and squeezing.",
+  "year": "2016",
+  "source": "reddit",
+  "ling": "blend",
+  "exposure": {
+   "raw": 158946,
+   "whole": 158946
+  }
+ },
+ {
+  "w": "etoh",
+  "kind": "real",
+  "definition": "EtOH is the scientific formula for ethanol alcohol.",
+  "year": "2010",
+  "source": "reddit",
+  "ling": "acronym",
+  "exposure": {
+   "raw": 36581,
+   "whole": 35205
+  }
+ },
+ {
+  "w": "rvu",
+  "kind": "real",
+  "definition": "An RVU, or relative value unit, is a measure of value used in the United States Medicare reimbursement formula for physician services.",
+  "year": "2013",
+  "source": "reddit",
+  "ling": "acronym",
+  "exposure": {
+   "raw": 7405,
+   "whole": 6648
+  }
+ },
+ {
+  "w": "first-person",
+  "kind": "real",
+  "definition": "first-person is used online to refer to a type of video game whose gameplay involves shooting enemies and other targets and in which a player views the action as though through the eyes of the character they are controlling.",
+  "year": "2022",
+  "source": "reddit",
+  "ling": "new phrase",
+  "exposure": {
+   "raw": 5721445,
+   "whole": 5654977
+  }
+ },
+ {
+  "w": "grizzles",
+  "kind": "real",
+  "definition": "Grizzles is a misspelling of the word Grizzlies.",
+  "year": "2022",
+  "source": "reddit",
+  "ling": "typo",
+  "exposure": {
+   "raw": 31635,
+   "whole": 31088
+  }
+ },
+ {
+  "w": "ivermectine",
+  "kind": "real",
+  "definition": "Ivermectine is a medication that treats some parasitic diseases, and it was falsely believed to cure COVID-19.",
+  "year": "2021",
+  "source": "reddit",
+  "ling": "typo",
+  "exposure": {
+   "raw": 21338,
+   "whole": 21306
+  }
+ },
+ {
+  "w": "hyperpop",
+  "kind": "real",
+  "definition": "Hyperpop is a genre of music that is characterised by a maximalist or exaggerated take on popular music, and artists within the genre typically integrate pop and avant-garde sensibilities while drawing on elements commonly found in electronic, hip hop, and dance music",
+  "year": "2021",
+  "source": "reddit",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 17950,
+   "whole": 16134
+  }
+ },
+ {
+  "w": "runtz",
+  "kind": "real",
+  "definition": "Runtz is a hybrid cannabis strain.",
+  "year": "2020",
+  "source": "reddit",
+  "ling": "novel word",
+  "exposure": {
+   "raw": 27142,
+   "whole": 26584
+  }
+ },
+ {
+  "w": "hagakure",
+  "kind": "real",
+  "definition": "Hagakure is a practical and spiritual guide for a warrior, drawn from a collection of commentaries by a regional ruler of Japan.",
+  "year": "2021",
+  "source": "reddit",
+  "ling": "novel word",
+  "exposure": {
+   "raw": 86466,
+   "whole": 84216
+  }
+ },
+ {
+  "w": "infantilizing",
+  "kind": "real",
+  "definition": "infantilizing means that someone is treating another person as a child or in a way which denies their maturity in age or experience.",
+  "year": "2021",
+  "source": "reddit",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 167191,
+   "whole": 167191
+  }
+ },
+ {
+  "w": "bagelry",
+  "kind": "real",
+  "definition": "A bagelry is a place where bagels are made and sold.",
+  "year": "2020",
+  "source": "reddit",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 8807,
+   "whole": 8799
+  }
+ },
+ {
+  "w": "demisexual",
+  "kind": "real",
+  "definition": "Demisexual means someone is experiencing sexual feelings and attraction only after developing a close emotional relationship and not on the basis of first impressions, physical characteristics, etc.",
+  "year": "2021",
+  "source": "reddit",
+  "ling": "splintering",
+  "exposure": {
+   "raw": 183574,
+   "whole": 142439
+  }
+ },
+ {
+  "w": "lgbta",
+  "kind": "real",
+  "definition": "LGBTA stands for Lesbian, Gay, Bisexual, Transgender, Asexual.",
+  "year": "2021",
+  "source": "reddit",
+  "ling": "acronym",
+  "exposure": {
+   "raw": 521,
+   "whole": 361
+  }
+ },
+ {
+  "w": "babymomma",
+  "kind": "real",
+  "definition": "A babymomma is the mother of one or more of a man’s children, especially one who is not his wife or current partner.",
+  "year": "2018",
+  "source": "reddit",
+  "ling": "blend",
+  "exposure": {
+   "raw": 6227,
+   "whole": 6157
+  }
+ },
+ {
+  "w": "wdy",
+  "kind": "real",
+  "definition": "Wdy is an acronym for \"why don't you\".",
+  "year": "2012",
+  "source": "reddit",
+  "ling": "acronym",
+  "exposure": {
+   "raw": 9142,
+   "whole": 4710
+  }
+ },
+ {
+  "w": "shash",
+  "kind": "real",
+  "definition": "A shash is a long piece of ribbon, silk, etc, worn around the waist like a belt or over one shoulder, as a symbol of rank.",
+  "year": "2022",
+  "source": "reddit",
+  "ling": "novel word",
+  "exposure": {
+   "raw": 802672,
+   "whole": 44198
+  }
+ },
+ {
+  "w": "criminalize",
+  "kind": "real",
+  "definition": "To criminalize means to turn (an activity) into a criminal offense by making it illegal.",
+  "year": "2022",
+  "source": "reddit",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 1824689,
+   "whole": 1824340
+  }
+ },
+ {
+  "w": "superspreading",
+  "kind": "real",
+  "definition": "Superspreading is the process whereby a person transmits an infectious disease or agent to an unexpectedly or unusually large number of other people.",
+  "year": "2020",
+  "source": "reddit",
+  "ling": "blend",
+  "exposure": {
+   "raw": 33654,
+   "whole": 33625
+  }
+ },
+ {
+  "w": "NFTd",
+  "kind": "real",
+  "definition": "NFTd means to turn something into a non-fungible token to sell online.",
+  "year": "2021",
+  "source": "reddit",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 223,
+   "whole": 117
+  }
+ },
+ {
+  "w": "GOAT'ed",
+  "kind": "real",
+  "definition": "GOAT'ed means being or considered the greatest of all time.",
+  "year": "2021",
+  "source": "reddit",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 7,
+   "whole": 7
+  }
+ },
+ {
+  "w": "tourmalated",
+  "kind": "real",
+  "definition": "Tourmalated quartz is a type of quartz crystal with long, narrow inclusions of tourmaline.",
+  "year": "2021",
+  "source": "reddit",
+  "ling": "novel word",
+  "exposure": {
+   "raw": 2673,
+   "whole": 2673
+  }
+ },
+ {
+  "w": "pesbian",
+  "kind": "real",
+  "definition": "Pesbian is a lesbian who was formerly a lesbian but became a heterosexual after seeing a man.",
+  "year": "2022",
+  "source": "reddit",
+  "ling": "partial blend",
+  "exposure": {
+   "raw": 612,
+   "whole": 606
+  }
+ },
+ {
+  "w": "pocks",
+  "kind": "real",
+  "definition": "Pocks is short for a disease that creates bosy pustules, such as chickenpox.",
+  "year": "2022",
+  "source": "reddit",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 55623,
+   "whole": 55009
+  }
+ },
+ {
+  "w": "copyrighted",
+  "kind": "real",
+  "definition": "Copyrighted means that something is protected by copyright or was taken down for violating copyright laws.",
+  "year": "2018",
+  "source": "reddit",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 7279552,
+   "whole": 7271334
+  }
+ },
+ {
+  "w": "eomm",
+  "kind": "real",
+  "definition": "EOMM stands for Engagement Optimized Matchmaking Frameworkm which is a way to create games online that optimize player retention.",
+  "year": "2018",
+  "source": "reddit",
+  "ling": "acronym",
+  "exposure": {
+   "raw": 7780,
+   "whole": 671
+  }
+ },
+ {
+  "w": "ots",
+  "kind": "real",
+  "definition": "OTS stands for official tournament store.",
+  "year": "2019",
+  "source": "reddit",
+  "ling": "acronym",
+  "exposure": {
+   "raw": 968466,
+   "whole": 82492
+  }
+ },
+ {
+  "w": "brainrot",
+  "kind": "real",
+  "definition": "Brainrot is slang for a strong fixation on a particular topic, often a person, hobby, or piece of media.",
+  "year": "2021",
+  "source": "reddit",
+  "ling": "blend",
+  "exposure": {
+   "raw": 5142,
+   "whole": 5075
+  }
+ },
+ {
+  "w": "raads",
+  "kind": "real",
+  "definition": "RAADS is a psychological self-rating scale for autism and aspergers.",
+  "year": "2023",
+  "source": "reddit",
+  "ling": "acronym",
+  "exposure": {
+   "raw": 9757,
+   "whole": 1506
+  }
+ },
+ {
+  "w": "self-sabotage",
+  "kind": "real",
+  "definition": "Self-sabotage is when people do (or don't do) things that block their success or prevent them from accomplishing their goals.",
+  "year": "2022",
+  "source": "reddit",
+  "ling": "blend",
+  "exposure": {
+   "raw": 529433,
+   "whole": 528921
+  }
+ },
+ {
+  "w": "intubations",
+  "kind": "real",
+  "definition": "Intubations are the insertion of a tube into a patient's body, especially that of an artificial ventilation tube into the trachea, which occurred for COVID-19 patients.",
+  "year": "2020",
+  "source": "reddit",
+  "ling": "novel word",
+  "exposure": {
+   "raw": 72607,
+   "whole": 72160
+  }
+ },
+ {
+  "w": "wholefood",
+  "kind": "real",
+  "definition": "Wholefood is food that has been processed or refined as little as possible and is free from additives or other artificial substances.",
+  "year": "2020",
+  "source": "reddit",
+  "ling": "blend",
+  "exposure": {
+   "raw": 108030,
+   "whole": 105908
+  }
+ },
+ {
+  "w": "trpg",
+  "kind": "real",
+  "definition": "TRPG stands for tactical role-playing games.",
+  "year": "2022",
+  "source": "reddit",
+  "ling": "acronym",
+  "exposure": {
+   "raw": 4642,
+   "whole": 1779
+  }
+ },
+ {
+  "w": "puffers",
+  "kind": "real",
+  "definition": "Puffers are warm waist-length or hip-length coats filled with thick soft material sewn into sections, especially one in which the sections look as though they are puffed up.",
+  "year": "2021",
+  "source": "reddit",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 280861,
+   "whole": 278991
+  }
+ },
+ {
+  "w": "volumizing",
+  "kind": "real",
+  "definition": "Volumizing refers to a product or styling technique that gives body to hair.",
+  "year": "2017",
+  "source": "reddit",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 194954,
+   "whole": 194612
+  }
+ },
+ {
+  "w": "smort",
+  "kind": "real",
+  "definition": "Smort is an ironic way of saying smart.",
+  "year": "2020",
+  "source": "reddit",
+  "ling": "typo",
+  "exposure": {
+   "raw": 14389,
+   "whole": 3003
+  }
+ },
+ {
+  "w": "bffr",
+  "kind": "real",
+  "definition": "BFFR stands for be f-cking for real.",
+  "year": "2022",
+  "source": "reddit",
+  "ling": "acronym",
+  "exposure": {
+   "raw": 456,
+   "whole": 397
+  }
+ },
+ {
+  "w": "goroutine",
+  "kind": "real",
+  "definition": "A goroutine is a lightweight execution thread in the Go programming language and a function that executes concurrently with the rest of the program.",
+  "year": "2019",
+  "source": "reddit",
+  "ling": "novel word",
+  "exposure": {
+   "raw": 254809,
+   "whole": 252101
+  }
+ },
+ {
+  "w": "transmedium",
+  "kind": "real",
+  "definition": "A transmedium is a psychic who is able to cross boundaries between the natural and supernatural worlds.",
+  "year": "2021",
+  "source": "reddit",
+  "ling": "blend",
+  "exposure": {
+   "raw": 3339,
+   "whole": 2420
+  }
+ },
+ {
+  "w": "hyperintensities",
+  "kind": "real",
+  "definition": "Hyperintensities are area of high intesnity on MRI scans that reflect the existence of lesions on the brain of the individual.",
+  "year": "2022",
+  "source": "reddit",
+  "ling": "splintering",
+  "exposure": {
+   "raw": 95667,
+   "whole": 95503
+  }
+ },
+ {
+  "w": "fjb",
+  "kind": "real",
+  "definition": "FJB is an acronym for \"fuck joe biden.\"",
+  "year": "2021",
+  "source": "reddit",
+  "ling": "acronym",
+  "exposure": {
+   "raw": 26979,
+   "whole": 24954
+  }
+ },
+ {
+  "w": "seggs",
+  "kind": "real",
+  "definition": "Seggs is a covert term for \"sex\" often used to skirt social media detection or online forum and parental security filters.",
+  "year": "2022",
+  "source": "reddit",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 1477,
+   "whole": 1204
+  }
+ },
+ {
+  "w": "max-q",
+  "kind": "real",
+  "definition": "The max q, or maximum dynamic pressure, condition is the point when an aerospace vehicle's atmospheric flight reaches the maximum difference between the fluid dynamics total pressure and the ambient static pressure.",
+  "year": "2022",
+  "source": "reddit",
+  "ling": "novel phrase",
+  "exposure": {
+   "raw": 3590,
+   "whole": 3203
+  }
+ },
+ {
+  "w": "thiccest",
+  "kind": "real",
+  "definition": "Thiccest is the superlative for thicc, which is a slang term for a full-figured body, specifically a big butt and curvy waist.",
+  "year": "2020",
+  "source": "reddit",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 632,
+   "whole": 630
+  }
+ },
+ {
+  "w": "oasi",
+  "kind": "real",
+  "definition": "OASI stands for old-age and survivors insurance.",
+  "year": "2021",
+  "source": "reddit",
+  "ling": "acronym",
+  "exposure": {
+   "raw": 14244,
+   "whole": 12702
+  }
+ },
+ {
+  "w": "deathrun",
+  "kind": "real",
+  "definition": "A deathrun is a game where a group of players have to go through a map with various traps along the way.",
+  "year": "2019",
+  "source": "reddit",
+  "ling": "blend",
+  "exposure": {
+   "raw": 11271,
+   "whole": 9110
+  }
+ },
+ {
+  "w": "freshie",
+  "kind": "real",
+  "definition": "A freshie is short for freshman.",
+  "year": "2021",
+  "source": "reddit",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 48727,
+   "whole": 48211
+  }
+ },
+ {
+  "w": "drippage",
+  "kind": "real",
+  "definition": "Drippage is a cool clothing look or style that is extremely fashionable.",
+  "year": "2020",
+  "source": "reddit",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 20425,
+   "whole": 20425
+  }
+ },
+ {
+  "w": "bebecita",
+  "kind": "real",
+  "definition": "A bebecita is a Spanish word that is similar to calling a girl babe, babygirl, baddie, or hottie.",
+  "year": "2022",
+  "source": "reddit",
+  "ling": "novel word",
+  "exposure": {
+   "raw": 264,
+   "whole": 264
+  }
+ },
+ {
+  "w": "nlaw",
+  "kind": "real",
+  "definition": "NLAW stands for Next-generation Light Anti-tank Weapon.",
+  "year": "2022",
+  "source": "reddit",
+  "ling": "acronym",
+  "exposure": {
+   "raw": 3491,
+   "whole": 669
+  }
+ },
+ {
+  "w": "wimdy",
+  "kind": "real",
+  "definition": "Wimdy is a humorous spelling of the word windy.",
+  "year": "2022",
+  "source": "reddit",
+  "ling": "novel word",
+  "exposure": {
+   "raw": 68,
+   "whole": 67
+  }
+ },
+ {
+  "w": "deplatform",
+  "kind": "real",
+  "definition": "To deplatform means to prevent (a person holding views regarded as unacceptable or offensive) from contributing to a forum or debate, especially by blocking them on a particular website.",
+  "year": "2021",
+  "source": "reddit",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 144009,
+   "whole": 28726
+  }
+ },
+ {
+  "w": "nounself",
+  "kind": "real",
+  "definition": "A nounself is a type of invented gender-neutral pronoun used by some nonbinary and genderqueer people in place of gendered pronouns to express a spiritual or personal connection to a specific concept.",
+  "year": "2021",
+  "source": "reddit",
+  "ling": "blend",
+  "exposure": {
+   "raw": 2380,
+   "whole": 2375
+  }
+ },
+ {
+  "w": "single-use",
+  "kind": "real",
+  "definition": "Single-use is designed to be used once and then disposed of or destroyed and is used to talk about single-use plastic.",
+  "year": "2022",
+  "source": "reddit",
+  "ling": "new phrase",
+  "exposure": {
+   "raw": 2084960,
+   "whole": 2084960
+  }
+ },
+ {
+  "w": "fosscad",
+  "kind": "real",
+  "definition": "FOSSCAD stands for Free Open Source Software & Computer Aided Design and refers to 3d printing with free software and free templates.",
+  "year": "2022",
+  "source": "reddit",
+  "ling": "acronym",
+  "exposure": {
+   "raw": 373,
+   "whole": 373
+  }
+ },
+ {
+  "w": "finsexual",
+  "kind": "real",
+  "definition": "Finsexual is a term for someone who is exclusively attracted to those who are feminine in nature.",
+  "year": "2021",
+  "source": "reddit",
+  "ling": "splintering",
+  "exposure": {
+   "raw": 125,
+   "whole": 112
+  }
+ },
+ {
+  "w": "frownies",
+  "kind": "real",
+  "definition": "Frownies are patches that target the facial muscles to smooth and lift static wrinkles and expression lines.",
+  "year": "2021",
+  "source": "reddit",
+  "ling": "novel word",
+  "exposure": {
+   "raw": 22254,
+   "whole": 22072
+  }
+ },
+ {
+  "w": "edating",
+  "kind": "real",
+  "definition": "E-dating is the Internet equivalent of a date; the process of getting to know someone, with a view to romance, via instant messages or other computerized communication.",
+  "year": "2021",
+  "source": "reddit",
+  "ling": "splintering",
+  "exposure": {
+   "raw": 1525,
+   "whole": 1008
+  }
+ },
+ {
+  "w": "fullsend",
+  "kind": "real",
+  "definition": "In popular slang, fullsend has the sense of “intense,” “hardcore,” or “without regard to consequences.  If you do something full send, especially in extreme sports, you're doing it it full-throttle and with 100% commitment—even if you end up failing.",
+  "year": "2020",
+  "source": "reddit",
+  "ling": "blend",
+  "exposure": {
+   "raw": 538,
+   "whole": 441
+  }
+ },
+ {
+  "w": "longwear",
+  "kind": "real",
+  "definition": "Longwear are makeup products made with different formulas to help keep the makeup product long-lasting.",
+  "year": "2021",
+  "source": "reddit",
+  "ling": "blend",
+  "exposure": {
+   "raw": 26521,
+   "whole": 26521
+  }
+ },
+ {
+  "w": "nonwoven",
+  "kind": "real",
+  "definition": "Nonwoven fabric is a fabric-like material made from staple fibre and long fibres, bonded together by chemical, mechanical, heat or solvent treatment, and it was used as mask fabric during the pandemic.",
+  "year": "2020",
+  "source": "reddit",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 258097,
+   "whole": 257724
+  }
+ },
+ {
+  "w": "genderfaun",
+  "kind": "real",
+  "definition": "Genderfaun refers to someone with a fluid gender that is never feminine, female, or female aligned.",
+  "year": "2021",
+  "source": "reddit",
+  "ling": "blend",
+  "exposure": {
+   "raw": 233,
+   "whole": 206
+  }
+ },
+ {
+  "w": "birthrights",
+  "kind": "real",
+  "definition": "Birthrights are particular rights of possession or privilege one has from birth, especially as an eldest child.",
+  "year": "2020",
+  "source": "reddit",
+  "ling": "blend",
+  "exposure": {
+   "raw": 107002,
+   "whole": 106962
+  }
+ },
+ {
+  "w": "swatters",
+  "kind": "real",
+  "definition": "Swatters are people who call an emergency law enforcement response against a target victim under false pretenses.",
+  "year": "2020",
+  "source": "reddit",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 72478,
+   "whole": 72222
+  }
+ },
+ {
+  "w": "tradwife",
+  "kind": "real",
+  "definition": "A tradwife in recent Western culture, typically denotes a woman who believes in and practices traditional sex roles and marriages.",
+  "year": "2023",
+  "source": "reddit",
+  "ling": "splintering",
+  "exposure": {
+   "raw": 4141,
+   "whole": 4127
+  }
+ },
+ {
+  "w": "shacket",
+  "kind": "real",
+  "definition": "A shacket is a jacket in the style of a shirt, or a thick shirt worn as a jacket.",
+  "year": "2021",
+  "source": "reddit",
+  "ling": "partial blend",
+  "exposure": {
+   "raw": 8421,
+   "whole": 8270
+  }
+ },
+ {
+  "w": "jutsu",
+  "kind": "real",
+  "definition": "Jutsu means technique, method, spell, skill or trick.",
+  "year": "2020",
+  "source": "reddit",
+  "ling": "novel word",
+  "exposure": {
+   "raw": 1545326,
+   "whole": 1539691
+  }
+ },
+ {
+  "w": "derangements",
+  "kind": "real",
+  "definition": "Derangements are mental disorders or serious mental disturbances.",
+  "year": "2021",
+  "source": "reddit",
+  "ling": "novel word",
+  "exposure": {
+   "raw": 262878,
+   "whole": 262558
+  }
+ },
+ {
+  "w": "roguelite",
+  "kind": "real",
+  "definition": "A genre of video games that possess some, but not all, elements of roguelikes, such as procedurally generated levels.",
+  "year": "2022",
+  "source": "reddit",
+  "ling": "partial blend",
+  "exposure": {
+   "raw": 40601,
+   "whole": 40547
+  }
+ },
+ {
+  "w": "e-girl",
+  "kind": "real",
+  "definition": "An e-girl is a girl found on the internet playing video games.",
+  "year": "2019",
+  "source": "reddit",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 15796,
+   "whole": 14116
+  }
+ },
+ {
+  "w": "soulbind",
+  "kind": "real",
+  "definition": "Soulbind is a gaming term where player characters can bind their soul to certain items to gain extra traits or keep it rforever.",
+  "year": "2020",
+  "source": "reddit",
+  "ling": "blend",
+  "exposure": {
+   "raw": 11678,
+   "whole": 6650
+  }
+ },
+ {
+  "w": "wibta",
+  "kind": "real",
+  "definition": "WIBTA stands for \"Would I be the asshole\".",
+  "year": "2022",
+  "source": "reddit",
+  "ling": "acronym",
+  "exposure": {
+   "raw": 41,
+   "whole": 17
+  }
+ },
+ {
+  "w": "webseries",
+  "kind": "real",
+  "definition": "A webseries is a series of scripted or non-scripted online videos, generally in episodic form, released on the Internet.",
+  "year": "2021",
+  "source": "reddit",
+  "ling": "blend",
+  "exposure": {
+   "raw": 165915,
+   "whole": 165835
+  }
+ },
+ {
+  "w": "lwa",
+  "kind": "real",
+  "definition": "LWA stands for \"lost wages assistance\" and refers to stimulus checks during the pandemic.",
+  "year": "2020",
+  "source": "reddit",
+  "ling": "acronym",
+  "exposure": {
+   "raw": 176355,
+   "whole": 169083
+  }
+ },
+ {
+  "w": "antitrans",
+  "kind": "real",
+  "definition": "Antitrans is defined as transphobia, which is the negative attitude, feeling, or action towards transgender people.",
+  "year": "2023",
+  "source": "reddit",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 20837,
+   "whole": 2272
+  }
+ },
+ {
+  "w": "chronotype",
+  "kind": "real",
+  "definition": "A chronotype is a person's natural inclination with regard to the times of day when they prefer to sleep or when they are most alert or energetic.",
+  "year": "2016",
+  "source": "reddit",
+  "ling": "novel word",
+  "exposure": {
+   "raw": 198133,
+   "whole": 197239
+  }
+ },
+ {
+  "w": "blood-borne",
+  "kind": "real",
+  "definition": "Blood-borne means carried or transmitted by the blood.",
+  "year": "2022",
+  "source": "reddit",
+  "ling": "blend",
+  "exposure": {
+   "raw": 364784,
+   "whole": 363239
+  }
+ },
+ {
+  "w": "meowdy",
+  "kind": "real",
+  "definition": "Meowdy is a joke that is a greeting used by cats.",
+  "year": "2019",
+  "source": "reddit",
+  "ling": "blend",
+  "exposure": {
+   "raw": 295,
+   "whole": 259
+  }
+ },
+ {
+  "w": "weirding",
+  "kind": "real",
+  "definition": "Weirding means inducing a sense of disbelief or alienation in someone.",
+  "year": "2021",
+  "source": "reddit",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 162349,
+   "whole": 162075
+  }
+ },
+ {
+  "w": "anti-racism",
+  "kind": "real",
+  "definition": "Anti-racism is the policy or practice of opposing racism and promoting racial equality.",
+  "year": "2020",
+  "source": "reddit",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 839508,
+   "whole": 838420
+  }
+ },
+ {
+  "w": "wtv",
+  "kind": "real",
+  "definition": "WTV means whatever.",
+  "year": "2022",
+  "source": "reddit",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 42977,
+   "whole": 20453
+  }
+ },
+ {
+  "w": "omds",
+  "kind": "real",
+  "definition": "OMDS is slang for oh my days.",
+  "year": "2021",
+  "source": "reddit",
+  "ling": "acronym",
+  "exposure": {
+   "raw": 853,
+   "whole": 826
+  }
+ },
+ {
+  "w": "downbad",
+  "kind": "real",
+  "definition": "Downbad is the feeling of being so attracted to someone.",
+  "year": "2021",
+  "source": "reddit",
+  "ling": "blend",
+  "exposure": {
+   "raw": 251,
+   "whole": 216
+  }
+ },
+ {
+  "w": "microgrowery",
+  "kind": "real",
+  "definition": "A microgrowery is a farm that engages in the cultivation of cannabis in the smallest space possible.",
+  "year": "2020",
+  "source": "reddit",
+  "ling": "splintering",
+  "exposure": {
+   "raw": 749,
+   "whole": 749
+  }
+ },
+ {
+  "w": "transmigrates",
+  "kind": "real",
+  "definition": "Transmigrates mean for the soul to pass into a different body after death.",
+  "year": "2021",
+  "source": "reddit",
+  "ling": "blend",
+  "exposure": {
+   "raw": 42464,
+   "whole": 42464
+  }
+ },
+ {
+  "w": "screenrecord",
+  "kind": "real",
+  "definition": "To screenrecord is to record what is occurring on your computer screen.",
+  "year": "2020",
+  "source": "reddit",
+  "ling": "blend",
+  "exposure": {
+   "raw": 6149,
+   "whole": 5676
+  }
+ },
+ {
+  "w": "dbt",
+  "kind": "real",
+  "definition": "DBT stands for dialectical behavior therapy and is an evidence-based psychotherapy that began with efforts to treat personality disorders and interpersonal conflicts.",
+  "year": "2022",
+  "source": "reddit",
+  "ling": "acronym",
+  "exposure": {
+   "raw": 272066,
+   "whole": 224408
+  }
+ },
+ {
+  "w": "findom",
+  "kind": "real",
+  "definition": "Findom is a fetish lifestyle activity in which a submissive is required to give gifts or money to a dominant.",
+  "year": "2020",
+  "source": "reddit",
+  "ling": "partial blend",
+  "exposure": {
+   "raw": 48696,
+   "whole": 41873
+  }
+ },
+ {
+  "w": "vibing",
+  "kind": "real",
+  "definition": "Vibing means to have a good time and feeling with something/someone.",
+  "year": "2020",
+  "source": "reddit",
+  "ling": "novel word",
+  "exposure": {
+   "raw": 153380,
+   "whole": 153318
+  }
+ },
+ {
+  "w": "groyper",
+  "kind": "real",
+  "definition": "Groypers are white nationalist and far-right activists, provocateurs and internet trolls who are notable for their attempts to introduce far-right politics into mainstream conservatism in the United States",
+  "year": "2019",
+  "source": "reddit",
+  "ling": "novel word",
+  "exposure": {
+   "raw": 6095,
+   "whole": 6001
+  }
+ },
+ {
+  "w": "sociosexuality",
+  "kind": "real",
+  "definition": "Sociosexuality is the individual difference in the willingness to engage in sexual activity outside of a committed relationship.",
+  "year": "2018",
+  "source": "reddit",
+  "ling": "blend",
+  "exposure": {
+   "raw": 34421,
+   "whole": 34307
+  }
+ },
+ {
+  "w": "tusi",
+  "kind": "real",
+  "definition": "Tusi is a phonetic translation of \"2C,\" a series of psychedelic drugs. The concoction is also sometimes referred to as \"pink cocaine\" as it typically comes in the form of pink powder.",
+  "year": "2022",
+  "source": "reddit",
+  "ling": "novel word",
+  "exposure": {
+   "raw": 142307,
+   "whole": 136590
+  }
+ },
+ {
+  "w": "shrimple",
+  "kind": "real",
+  "definition": "Shrimple is a joke spelling that combines the words shrimp and simple and used in place of the word simple.",
+  "year": "2021",
+  "source": "reddit",
+  "ling": "splintering",
+  "exposure": {
+   "raw": 7528,
+   "whole": 621
+  }
+ },
+ {
+  "w": "oppar",
+  "kind": "real",
+  "definition": "Oppar is a term used in K-pop (Korean pop music) to refer to an older male who is respected and admired.",
+  "year": "2021",
+  "source": "reddit",
+  "ling": "novel word",
+  "exposure": {
+   "raw": 9650,
+   "whole": 8005
+  }
+ },
+ {
+  "w": "papr",
+  "kind": "real",
+  "definition": "PAPR stands for a powered air-purifying respirator that is a type of respirator used to safeguard workers against contaminated air.",
+  "year": "2020",
+  "source": "reddit",
+  "ling": "acronym",
+  "exposure": {
+   "raw": 30501,
+   "whole": 9113
+  }
+ },
+ {
+  "w": "antifascist",
+  "kind": "real",
+  "definition": "Antifascist are supporters of a political movement in opposition to fascist ideologies, groups and individuals.",
+  "year": "2020",
+  "source": "reddit",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 309202,
+   "whole": 306563
+  }
+ },
+ {
+  "w": "upskill",
+  "kind": "real",
+  "definition": "To upskill means to teach (an employee) additional skills.",
+  "year": "2022",
+  "source": "reddit",
+  "ling": "blend",
+  "exposure": {
+   "raw": 265508,
+   "whole": 263543
+  }
+ },
+ {
+  "w": "boyflux",
+  "kind": "real",
+  "definition": "Boyflux is a subset of genderflux in which one feels fluctuating intensities of manhood. It is a category whereby someone has a male identity most of the time, but also experiences varying degrees of maleness or masculinity.",
+  "year": "2021",
+  "source": "reddit",
+  "ling": "blend",
+  "exposure": {
+   "raw": 428,
+   "whole": 423
+  }
+ },
+ {
+  "w": "permitless",
+  "kind": "real",
+  "definition": "Permitless refers to the the right to carry a concealed handgun without a required permit.",
+  "year": "2021",
+  "source": "reddit",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 34945,
+   "whole": 34945
+  }
+ },
+ {
+  "w": "cbt-i",
+  "kind": "real",
+  "definition": "CBT-I stands for cognitive behavioral therapy for insomnia, which is a technique for treating insomnia without medications.",
+  "year": "2022",
+  "source": "reddit",
+  "ling": "acronym",
+  "exposure": {
+   "raw": 768,
+   "whole": 768
+  }
+ },
+ {
+  "w": "rushium",
+  "kind": "real",
+  "definition": "Rushium is an imaginary drug that provides an experimental new time therapy treatment by affecting your perception.",
+  "year": "2022",
+  "source": "reddit",
+  "ling": "novel word",
+  "exposure": {
+   "raw": 20,
+   "whole": 20
+  }
+ },
+ {
+  "w": "ggl",
+  "kind": "real",
+  "definition": "GGL stands for google.",
+  "year": "2020",
+  "source": "reddit",
+  "ling": "acronym",
+  "exposure": {
+   "raw": 21167,
+   "whole": 9117
+  }
+ },
+ {
+  "w": "tierlists",
+  "kind": "real",
+  "definition": "Tierlists are concepts originating in video game culture where in-game items or other things are subjectively ranked by their respective viability as part of a list.",
+  "year": "2020",
+  "source": "reddit",
+  "ling": "blend",
+  "exposure": {
+   "raw": 904,
+   "whole": 897
+  }
+ },
+ {
+  "w": "baizuo",
+  "kind": "real",
+  "definition": "Baizuo is a derogatory Chinese neologism used to refer to Western liberals and leftists and to their values, especially in relation to refugee issues and social problems.",
+  "year": "2020",
+  "source": "reddit",
+  "ling": "novel word",
+  "exposure": {
+   "raw": 10639,
+   "whole": 10623
+  }
+ },
+ {
+  "w": "gaiters",
+  "kind": "real",
+  "definition": "Gaiters are neckwear, enlarged collars of garments, that are worn around the neck for warmth.",
+  "year": "2020",
+  "source": "reddit",
+  "ling": "novel word",
+  "exposure": {
+   "raw": 313059,
+   "whole": 311735
+  }
+ },
+ {
+  "w": "unpair",
+  "kind": "real",
+  "definition": "To unpair means to disconnect (a pair of networked devices or one member of such a pair) by removing an established connection.",
+  "year": "2020",
+  "source": "reddit",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 71298,
+   "whole": 51870
+  }
+ },
+ {
+  "w": "waterblock",
+  "kind": "real",
+  "definition": "A waterblock is a component used for liquid cooling inside a computer.",
+  "year": "2020",
+  "source": "reddit",
+  "ling": "blend",
+  "exposure": {
+   "raw": 58513,
+   "whole": 40752
+  }
+ },
+ {
+  "w": "ivr",
+  "kind": "real",
+  "definition": "IVR stands for interactive voice response, which is a technology that allows telephone users to interact with a computer-operated telephone system through the use of voice and DTMF tones input with a keypad.",
+  "year": "2020",
+  "source": "reddit",
+  "ling": "novel word",
+  "exposure": {
+   "raw": 79335,
+   "whole": 21918
+  }
+ },
+ {
+  "w": "allowlist",
+  "kind": "real",
+  "definition": "An allowlist is a directory of specific elements that are allowed, e.g. email addresses, IP addresses or URLs etc.",
+  "year": "2022",
+  "source": "reddit",
+  "ling": "blend",
+  "exposure": {
+   "raw": 57433,
+   "whole": 43535
+  }
+ },
+ {
+  "w": "v-tubers",
+  "kind": "real",
+  "definition": "v-tubers are online entertainers who use a virtual avatar generated using computer graphics.",
+  "year": "2022",
+  "source": "reddit",
+  "ling": "partial blend",
+  "exposure": {
+   "raw": 647,
+   "whole": 646
+  }
+ },
+ {
+  "w": "deathfog",
+  "kind": "real",
+  "definition": "Deathfog is a video game concept that is an extremely toxic substance or fog that is capable of devastating organic life on contact.",
+  "year": "2018",
+  "source": "reddit",
+  "ling": "blend",
+  "exposure": {
+   "raw": 1762,
+   "whole": 1752
+  }
+ },
+ {
+  "w": "sussus",
+  "kind": "real",
+  "definition": "Sussus is short for suspicious.",
+  "year": "2021",
+  "source": "reddit",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 455,
+   "whole": 255
+  }
+ },
+ {
+  "w": "chonker",
+  "kind": "real",
+  "definition": "A chonker is a fat cat or animal.",
+  "year": "2019",
+  "source": "reddit",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 3003,
+   "whole": 2916
+  }
+ },
+ {
+  "w": "hyperlexic",
+  "kind": "real",
+  "definition": "Being hyperlexic is having advanced and unexpected reading skills and abilities in children way beyond their chronological age.",
+  "year": "2022",
+  "source": "reddit",
+  "ling": "blend",
+  "exposure": {
+   "raw": 26856,
+   "whole": 26805
+  }
+ },
+ {
+  "w": "pickmeisha",
+  "kind": "real",
+  "definition": "A pickmeisha is a woman consumed with landing a man and making excuses for bad behavior because men are men. She’s a woman who will put other women down to “prove herself” worthy of the patriarchy.",
+  "year": "2021",
+  "source": "reddit",
+  "ling": "blend",
+  "exposure": {
+   "raw": 237,
+   "whole": 226
+  }
+ },
+ {
+  "w": "breathings",
+  "kind": "real",
+  "definition": "Breathings is the process of moving air into and from the lungs to facilitate gas exchange with the internal environment, mostly to flush out carbon dioxide and bring in oxygen.",
+  "year": "2022",
+  "source": "reddit",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 102468,
+   "whole": 100757
+  }
+ },
+ {
+  "w": "pre-pandemic",
+  "kind": "real",
+  "definition": "Pre-pandemic means before a pandemic and refers to the time before COVID-19 pandemic.",
+  "year": "2021",
+  "source": "reddit",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 559905,
+   "whole": 559905
+  }
+ },
+ {
+  "w": "nsbm",
+  "kind": "real",
+  "definition": "NSBM stands for national socialist black metal which is a political movement and subgenre within the black metal music scene that promotes neo-Nazism, neo-fascism, and white supremacist ideologies.",
+  "year": "2019",
+  "source": "reddit",
+  "ling": "acronym",
+  "exposure": {
+   "raw": 1434,
+   "whole": 1187
+  }
+ },
+ {
+  "w": "bigspin",
+  "kind": "real",
+  "definition": "A bigspin is to win a large cash prize from a spinning lottery machine.",
+  "year": "2019",
+  "source": "reddit",
+  "ling": "blend",
+  "exposure": {
+   "raw": 7948,
+   "whole": 7855
+  }
+ },
+ {
+  "w": "libleft",
+  "kind": "real",
+  "definition": "Libleft is short for libertarian left. Libleft supporters and followers believe in reduced government, social progressivism, and left wing economic systems.",
+  "year": "2020",
+  "source": "reddit",
+  "ling": "partial blend",
+  "exposure": {
+   "raw": 1303,
+   "whole": 1117
+  }
+ },
+ {
+  "w": "metapets",
+  "kind": "real",
+  "definition": "Metapets are virtual pets that have an avatar and exist in the metaverse.",
+  "year": "2021",
+  "source": "reddit",
+  "ling": "splintering",
+  "exposure": {
+   "raw": 195,
+   "whole": 195
+  }
+ },
+ {
+  "w": "antiblackness",
+  "kind": "real",
+  "definition": "Antiblackness refers to actions or behaviors that minimize, marginalize or devalue the full participation of Black people in life.",
+  "year": "2020",
+  "source": "reddit",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 18117,
+   "whole": 18117
+  }
+ },
+ {
+  "w": "cupiosexual",
+  "kind": "real",
+  "definition": "A cupiosexual is an individual who does not experience sexual desire, but still wants a sexual relationship.",
+  "year": "2022",
+  "source": "reddit",
+  "ling": "partial blend",
+  "exposure": {
+   "raw": 850,
+   "whole": 741
+  }
+ },
+ {
+  "w": "adult-use",
+  "kind": "real",
+  "definition": "Adult-use is a term used to describe cannabis that can be grown, purchased, and consumed by people 21 years old and up in a legal state.",
+  "year": "2010",
+  "source": "reddit",
+  "ling": "novel word",
+  "exposure": {
+   "raw": 86454,
+   "whole": 86454
+  }
+ },
+ {
+  "w": "cbg",
+  "kind": "real",
+  "definition": "Cannabigerol (CBG) is a type of cannabinoid found in the cannabis plant.",
+  "year": "2020",
+  "source": "reddit",
+  "ling": "acronym",
+  "exposure": {
+   "raw": 74245,
+   "whole": 58977
+  }
+ },
+ {
+  "w": "teargas",
+  "kind": "real",
+  "definition": "Teargas is gas that causes severe irritation to the eyes, chiefly used in riot control to force crowds to disperse.",
+  "year": "2020",
+  "source": "reddit",
+  "ling": "blend",
+  "exposure": {
+   "raw": 471260,
+   "whole": 471196
+  }
+ },
+ {
+  "w": "ogz",
+  "kind": "real",
+  "definition": "Ogz is slang for originals and refers to friends people that you have known the longest.",
+  "year": "2018",
+  "source": "reddit",
+  "ling": "acronym",
+  "exposure": {
+   "raw": 3299,
+   "whole": 1008
+  }
+ },
+ {
+  "w": "godroll",
+  "kind": "real",
+  "definition": "Godroll is a gaming term that refers to when someone gets the best randomly rolled perks and stats on a weapon or item in a game.",
+  "year": "2022",
+  "source": "reddit",
+  "ling": "splintering",
+  "exposure": {
+   "raw": 501,
+   "whole": 349
+  }
+ },
+ {
+  "w": "super-spreader",
+  "kind": "real",
+  "definition": "A super-spreader is a person who transmits an infectious disease or agent to an unexpectedly or unusually large number of other people.",
+  "year": "2020",
+  "source": "reddit",
+  "ling": "acronym",
+  "exposure": {
+   "raw": 43265,
+   "whole": 43265
+  }
+ },
+ {
+  "w": "gasoil",
+  "kind": "real",
+  "definition": "Gasoil is a type of fuel oil distilled from petroleum.",
+  "year": "2021",
+  "source": "reddit",
+  "ling": "blend",
+  "exposure": {
+   "raw": 51684,
+   "whole": 50241
+  }
+ },
+ {
+  "w": "splooting",
+  "kind": "real",
+  "definition": "Splooting is slang for the pose an animal, especially dogs, cats, and other four-legged pets, makes when it lies on its stomach with its hind legs stretched out back and flat.",
+  "year": "2022",
+  "source": "reddit",
+  "ling": "novel word",
+  "exposure": {
+   "raw": 5210,
+   "whole": 5205
+  }
+ },
+ {
+  "w": "longcovid",
+  "kind": "real",
+  "definition": "Longcovid is broadly defined as signs, symptoms, and conditions that continue or develop after acute COVID-19 infection.",
+  "year": "2021",
+  "source": "reddit",
+  "ling": "blend",
+  "exposure": {
+   "raw": 610,
+   "whole": 601
+  }
+ },
+ {
+  "w": "cusper",
+  "kind": "real",
+  "definition": "A cusper is a person born near the end of one generation and the beginning of another.",
+  "year": "2020",
+  "source": "reddit",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 6985,
+   "whole": 6163
+  }
+ },
+ {
+  "w": "lewdity",
+  "kind": "real",
+  "definition": "Lewdity is dressing in a way that does not actually reveal anything but at a distance gives the impression that it might.",
+  "year": "2021",
+  "source": "reddit",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 5333,
+   "whole": 5331
+  }
+ },
+ {
+  "w": "miniled",
+  "kind": "real",
+  "definition": "Miniled describes the latest technology in TV displays that uses a smaller LED chip to produce the same brightness as a larger chip.",
+  "year": "2022",
+  "source": "reddit",
+  "ling": "partial blend",
+  "exposure": {
+   "raw": 370,
+   "whole": 339
+  }
+ },
+ {
+  "w": "androsexual",
+  "kind": "real",
+  "definition": "Androsexual refers to a person who, regardless of their gender identity, is sexually or romantically attracted to masculinity.",
+  "year": "2022",
+  "source": "reddit",
+  "ling": "partial blend",
+  "exposure": {
+   "raw": 8361,
+   "whole": 7346
+  }
+ },
+ {
+  "w": "detangling",
+  "kind": "real",
+  "definition": "Detangling means removing tangles from (hair).",
+  "year": "2019",
+  "source": "reddit",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 247082,
+   "whole": 246597
+  }
+ },
+ {
+  "w": "jwt",
+  "kind": "real",
+  "definition": "JWT is short for JSON Web Token, which is a proposed Internet standard for creating data with optional signature and optional encryption whose payload holds JSON that asserts some number of claims.",
+  "year": "2019",
+  "source": "reddit",
+  "ling": "acronym",
+  "exposure": {
+   "raw": 575278,
+   "whole": 315120
+  }
+ },
+ {
+  "w": "sheesh",
+  "kind": "real",
+  "definition": "Sheesh is slang to describe disbelief, surprise or excitement.",
+  "year": "2021",
+  "source": "reddit",
+  "ling": "novel word",
+  "exposure": {
+   "raw": 2550794,
+   "whole": 2547722
+  }
+ },
+ {
+  "w": "twunk",
+  "kind": "real",
+  "definition": "Twunk is a slang term combining twink and hunk, which descries a gay man who has a bigger, stronger build than a twink but is not quite as big as a bodybuilder.",
+  "year": "2022",
+  "source": "reddit",
+  "ling": "partial blend",
+  "exposure": {
+   "raw": 12467,
+   "whole": 11851
+  }
+ },
+ {
+  "w": "hyflex",
+  "kind": "real",
+  "definition": "HyFlex combines the terms “hybrid” and “flexible.” Hybrid learning refers to learning that integrates complementary face-to-face (synchronous) and online learning (asynchronous) experiences in service of intended learning objectives.",
+  "year": "2020",
+  "source": "reddit",
+  "ling": "partial blend",
+  "exposure": {
+   "raw": 5658,
+   "whole": 5610
+  }
+ },
+ {
+  "w": "tenkeyless",
+  "kind": "real",
+  "definition": "Tenkeyless refers to a computer keyboard that does not have a number pad.",
+  "year": "2020",
+  "source": "reddit",
+  "ling": "blend",
+  "exposure": {
+   "raw": 17988,
+   "whole": 17984
+  }
+ },
+ {
+  "w": "deshed",
+  "kind": "real",
+  "definition": "To deshed is to engage in the process of removing hair from your pet's undercoat.",
+  "year": "2022",
+  "source": "reddit",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 20456,
+   "whole": 1959
+  }
+ },
+ {
+  "w": "tism",
+  "kind": "real",
+  "definition": "Tism is slang to refer to someone who exhibits signs or symptoms of autism.",
+  "year": "2022",
+  "source": "reddit",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 27067,
+   "whole": 13605
+  }
+ },
+ {
+  "w": "fullstack",
+  "kind": "real",
+  "definition": "Fullstack refers to the entire depth of a computer system application, and full stack developers straddle two separate web development domains: the front end and the back end.",
+  "year": "2019",
+  "source": "reddit",
+  "ling": "blend",
+  "exposure": {
+   "raw": 82785,
+   "whole": 79089
+  }
+ },
+ {
+  "w": "infohazard",
+  "kind": "real",
+  "definition": "An infohazard  is a risk that arises from the dissemination of information that may cause harm or enable some agent to cause harm.",
+  "year": "2022",
+  "source": "reddit",
+  "ling": "blend",
+  "exposure": {
+   "raw": 9501,
+   "whole": 7390
+  }
+ },
+ {
+  "w": "softboy",
+  "kind": "real",
+  "definition": "A softboy is a man acts tender and emotional to get women to date him.",
+  "year": "2018",
+  "source": "reddit",
+  "ling": "blend",
+  "exposure": {
+   "raw": 4283,
+   "whole": 4257
+  }
+ },
+ {
+  "w": "isekai'ed",
+  "kind": "real",
+  "definition": "Isekai'ed is fandom slang which refers to the act of being transpoted into an alternate world from another dimension.",
+  "year": "2020",
+  "source": "reddit",
+  "ling": "novel word",
+  "exposure": {
+   "raw": 203,
+   "whole": 203
+  }
+ },
+ {
+  "w": "trollbaiting",
+  "kind": "real",
+  "definition": "Trollbaiting describe when an internet user who knowingly invites the hatred of a highly reactionary group of trolls.",
+  "year": "No D",
+  "source": "reddit",
+  "ling": "blend",
+  "exposure": {
+   "raw": 1259,
+   "whole": 1259
+  }
+ },
+ {
+  "w": "crypto-fascists",
+  "kind": "real",
+  "definition": "Crypto-fascists are secret supporters or admirers of fascism or trends close to the ideology.",
+  "year": "2010",
+  "source": "reddit",
+  "ling": "blend",
+  "exposure": {
+   "raw": 17614,
+   "whole": 17614
+  }
+ },
+ {
+  "w": "doomposters",
+  "kind": "real",
+  "definition": "Doomposters are people that continually comment on Internet news with extreme pessimism and expecting the worst outcome possible.",
+  "year": "No D",
+  "source": "reddit",
+  "ling": "blend",
+  "exposure": {
+   "raw": 183,
+   "whole": 183
+  }
+ },
+ {
+  "w": "gigachad",
+  "kind": "real",
+  "definition": "A gigachad is a slang term used to describe someone who is extremely physically attractive and muscular.",
+  "year": "2022",
+  "source": "reddit",
+  "ling": "blend",
+  "exposure": {
+   "raw": 4522,
+   "whole": 4433
+  }
+ },
+ {
+  "w": "maidenless",
+  "kind": "real",
+  "definition": "Maidenless is online slang to refer to someone who has never been in a relationship and is single.",
+  "year": "2022",
+  "source": "reddit",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 492,
+   "whole": 491
+  }
+ },
+ {
+  "w": "unnegative",
+  "kind": "real",
+  "definition": "Unnegative means not negative.",
+  "year": "No D",
+  "source": "nytimes",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 311,
+   "whole": 311
+  }
+ },
+ {
+  "w": "hypermelodicism",
+  "kind": "real",
+  "definition": "Hypermelodicism means an extreme focus on the development of melody.",
+  "year": "No D",
+  "source": "nytimes",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 14,
+   "whole": 14
+  }
+ },
+ {
+  "w": "hypertreated",
+  "kind": "real",
+  "definition": "Hypertreated means extremely treated, such as in the context of a synthetically crafted voice.",
+  "year": "No D",
+  "source": "nytimes",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "megafandom",
+  "kind": "real",
+  "definition": "A megafandom is an extremely large group of fans of a particular person, team, fictional series.",
+  "year": "No D",
+  "source": "nytimes",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 806,
+   "whole": 448
+  }
+ },
+ {
+  "w": "overvaccinate",
+  "kind": "real",
+  "definition": "Overvaccinate means to continuously vaccinate a population or someone, to the point of excessiveness.",
+  "year": "No D",
+  "source": "nytimes",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 554,
+   "whole": 554
+  }
+ },
+ {
+  "w": "nonconstructors",
+  "kind": "real",
+  "definition": "Nonconstructors refer to people who do not create crossword puzzles.",
+  "year": "No D",
+  "source": "nytimes",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 11,
+   "whole": 11
+  }
+ },
+ {
+  "w": "throupling",
+  "kind": "real",
+  "definition": "Throupling means to be in a committed relationship consisting of three people.",
+  "year": "2019",
+  "source": "nytimes",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 462,
+   "whole": 462
+  }
+ },
+ {
+  "w": "oblivionaires",
+  "kind": "real",
+  "definition": "Oblivionaires refer to billionaires who choose to be blind to the disparity and inequality that his or her wealth is creating.",
+  "year": "No D",
+  "source": "nytimes",
+  "ling": "blend",
+  "exposure": {
+   "raw": 12,
+   "whole": 12
+  }
+ },
+ {
+  "w": "meatheadedness",
+  "kind": "real",
+  "definition": "Meatheadedness refers to the state of being a simpleton or idiot.",
+  "year": "No D",
+  "source": "nytimes",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 1261,
+   "whole": 1261
+  }
+ },
+ {
+  "w": "baloneyvirus",
+  "kind": "real",
+  "definition": "Baloneyvirus refers to a fake virus or disease.",
+  "year": "No D",
+  "source": "nytimes",
+  "ling": "blend",
+  "exposure": {
+   "raw": 7,
+   "whole": 7
+  }
+ },
+ {
+  "w": "underproofing",
+  "kind": "real",
+  "definition": "Underproofing in baking means that the dough is not allowed to rest and rise an adequate amount of time before baking.",
+  "year": "No D",
+  "source": "nytimes",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 2968,
+   "whole": 2968
+  }
+ },
+ {
+  "w": "bachelorex",
+  "kind": "real",
+  "definition": "Bachelorex is a gender-neutral term to replace bachelor and bachelorette.",
+  "year": "No D",
+  "source": "nytimes",
+  "ling": "splintering",
+  "exposure": {
+   "raw": 87,
+   "whole": 82
+  }
+ },
+ {
+  "w": "choclified",
+  "kind": "real",
+  "definition": "Choclified is to make something into chocolate.",
+  "year": "No D",
+  "source": "nytimes",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 6,
+   "whole": 6
+  }
+ },
+ {
+  "w": "depackagers",
+  "kind": "real",
+  "definition": "Depacakgers are robots that filter plastic waste from food waste.",
+  "year": "No D",
+  "source": "nytimes",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 193,
+   "whole": 193
+  }
+ },
+ {
+  "w": "confederatized",
+  "kind": "real",
+  "definition": "Confederatized means to become like the Confederacy of the US south.",
+  "year": "No D",
+  "source": "nytimes",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 9,
+   "whole": 9
+  }
+ },
+ {
+  "w": "osmocosm",
+  "kind": "real",
+  "definition": "Osmocosm defines the world of smells.",
+  "year": "No D",
+  "source": "nytimes",
+  "ling": "blend",
+  "exposure": {
+   "raw": 109,
+   "whole": 109
+  }
+ },
+ {
+  "w": "cryptodiversification",
+  "kind": "real",
+  "definition": "Cryptodiversification is the process of diversifying crypto assets to protect against potential risk and market volatility.",
+  "year": "No D",
+  "source": "nytimes",
+  "ling": "blend",
+  "exposure": {
+   "raw": 2,
+   "whole": 2
+  }
+ },
+ {
+  "w": "ruffleable",
+  "kind": "real",
+  "definition": "Ruffleable refers to the ability of being angered.",
+  "year": "No D",
+  "source": "nytimes",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 91,
+   "whole": 91
+  }
+ },
+ {
+  "w": "invalidators",
+  "kind": "real",
+  "definition": "Invalidators are people that invalidate or dismiss something.",
+  "year": "No D",
+  "source": "nytimes",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 7659,
+   "whole": 7651
+  }
+ },
+ {
+  "w": "potatogeddon",
+  "kind": "real",
+  "definition": "Potatogeddon is a combination of the words armageddon and potato and refer to a phenomena of low potato supplies or high prices of potatoes.",
+  "year": "No D",
+  "source": "nytimes",
+  "ling": "splintering",
+  "exposure": {
+   "raw": 5,
+   "whole": 5
+  }
+ },
+ {
+  "w": "babyphobes",
+  "kind": "real",
+  "definition": "Babyphobes and people that are scared or hate babies.",
+  "year": "No D",
+  "source": "nytimes",
+  "ling": "splintering",
+  "exposure": {
+   "raw": 2,
+   "whole": 2
+  }
+ },
+ {
+  "w": "superpersonalized",
+  "kind": "real",
+  "definition": "Superpersonalized means that something is extremely and specifically tailored to one's personal preferences.",
+  "year": "No D",
+  "source": "nytimes",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 62,
+   "whole": 62
+  }
+ },
+ {
+  "w": "millionish",
+  "kind": "real",
+  "definition": "Millionish means around a million or so.",
+  "year": "No D",
+  "source": "nytimes",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 3700,
+   "whole": 3700
+  }
+ },
+ {
+  "w": "redisenfranchises",
+  "kind": "real",
+  "definition": "Redisenfranchises means to deprive someone or a group of people of a right or privilege again.",
+  "year": "No D",
+  "source": "nytimes",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 14,
+   "whole": 14
+  }
+ },
+ {
+  "w": "macroinfluencer",
+  "kind": "real",
+  "definition": "Macroinfluencer is a social media creator that has more than 100,000 followers and at least a 3% engagement rate.",
+  "year": "No D",
+  "source": "nytimes",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 66,
+   "whole": 66
+  }
+ },
+ {
+  "w": "solarpunk",
+  "kind": "real",
+  "definition": "Solarpunk is a subgenre of speculative fiction and a collectivistic social movement that envisions the progression of technology alongside the environment.",
+  "year": "2022",
+  "source": "nytimes",
+  "ling": "blend",
+  "exposure": {
+   "raw": 60293,
+   "whole": 59859
+  }
+ },
+ {
+  "w": "zompoc",
+  "kind": "real",
+  "definition": "Zompoc is short for zombie apocalypse, which is a genre of fiction in which society collapses due to overwhelming swarms of zombies",
+  "year": "No D",
+  "source": "nytimes",
+  "ling": "blend",
+  "exposure": {
+   "raw": 3367,
+   "whole": 2596
+  }
+ },
+ {
+  "w": "unpantsing",
+  "kind": "real",
+  "definition": "Unpantsing means to undress your pants.",
+  "year": "No D",
+  "source": "nytimes",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 192,
+   "whole": 192
+  }
+ },
+ {
+  "w": "goofballism",
+  "kind": "real",
+  "definition": "Goofballism is a movement or belief of being silly or stupid.",
+  "year": "No D",
+  "source": "nytimes",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 471,
+   "whole": 454
+  }
+ },
+ {
+  "w": "outpartisans",
+  "kind": "real",
+  "definition": "Outpartisans are people that are in a different political party.",
+  "year": "No D",
+  "source": "nytimes",
+  "ling": "blend",
+  "exposure": {
+   "raw": 64,
+   "whole": 64
+  }
+ },
+ {
+  "w": "overfearing",
+  "kind": "real",
+  "definition": "Overfearing means to have an exaggerated amount of fear to something, which is often unwarranted.",
+  "year": "No D",
+  "source": "nytimes",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 596,
+   "whole": 596
+  }
+ },
+ {
+  "w": "throuplehood",
+  "kind": "real",
+  "definition": "Throuplehood is the state of being in a committed relationship consisting of three people.",
+  "year": "No D",
+  "source": "nytimes",
+  "ling": "splintering",
+  "exposure": {
+   "raw": 77,
+   "whole": 77
+  }
+ },
+ {
+  "w": "disavowers",
+  "kind": "real",
+  "definition": "Disavowers are people that deny any responsibility or support for something.",
+  "year": "No D",
+  "source": "nytimes",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 718,
+   "whole": 718
+  }
+ },
+ {
+  "w": "hyperaccountability",
+  "kind": "real",
+  "definition": "Hyperaccountability is an extreme amount of accountability over one's actions and a focus on the impact of someone's actions.",
+  "year": "No D",
+  "source": "nytimes",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 150,
+   "whole": 150
+  }
+ },
+ {
+  "w": "oversurveillance",
+  "kind": "real",
+  "definition": "Oversurveillance is an extreme amount of surveillance over a group of people or someone.",
+  "year": "No D",
+  "source": "nytimes",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 407,
+   "whole": 407
+  }
+ },
+ {
+  "w": "fossilflation",
+  "kind": "real",
+  "definition": "Fossilflation is the phenomena of an increasing cost of fossil fuels.",
+  "year": "No D",
+  "source": "nytimes",
+  "ling": "splintering",
+  "exposure": {
+   "raw": 122,
+   "whole": 122
+  }
+ },
+ {
+  "w": "deregulationary",
+  "kind": "real",
+  "definition": "Deregulationary means to be supportive of removing regulations or restrictions, especially in a particular industry.",
+  "year": "No D",
+  "source": "nytimes",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 452,
+   "whole": 452
+  }
+ },
+ {
+  "w": "cranksphere",
+  "kind": "real",
+  "definition": "Cranksphere means there is a world of craziness or crazy people that some people reside in.",
+  "year": "No D",
+  "source": "nytimes",
+  "ling": "blend",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "falstalgia",
+  "kind": "real",
+  "definition": "Falstalgia is a misguided feeling of nostalgia, a longing for a past that really wasn't that great and you weren't around for.",
+  "year": "No D",
+  "source": "80k",
+  "ling": "partial blend",
+  "exposure": {
+   "raw": 4,
+   "whole": 4
+  }
+ },
+ {
+  "w": "shroomhead",
+  "kind": "real",
+  "definition": "Shroomhead is someone who takes magic mushrooms.",
+  "year": "No D",
+  "source": "80k",
+  "ling": "blend",
+  "exposure": {
+   "raw": 594,
+   "whole": 323
+  }
+ },
+ {
+  "w": "milsplaining",
+  "kind": "real",
+  "definition": "Milsplaining is pejorative term to describe when civilians comment on or explain something to a military person in a condescending, overconfident, often inaccurate or oversimplified manner.",
+  "year": "No D",
+  "source": "80k",
+  "ling": "splintering",
+  "exposure": {
+   "raw": 3,
+   "whole": 3
+  }
+ },
+ {
+  "w": "soberlicious",
+  "kind": "real",
+  "definition": "Soverlicious describes someone that is hot, single and sober.",
+  "year": "No D",
+  "source": "80k",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 108,
+   "whole": 33
+  }
+ },
+ {
+  "w": "voming",
+  "kind": "real",
+  "definition": "Voming is short for vomiting.",
+  "year": "2020",
+  "source": "80k",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 1271,
+   "whole": 1269
+  }
+ },
+ {
+  "w": "boyfriended",
+  "kind": "real",
+  "definition": "Boyfriended means to have a boyfriend or to be in the relationship.",
+  "year": "No D",
+  "source": "80k",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 1073,
+   "whole": 1063
+  }
+ },
+ {
+  "w": "gigglebox",
+  "kind": "real",
+  "definition": "A gigglebox is someone who laughs alot naturally and is fun to hang with.",
+  "year": "2014",
+  "source": "80k",
+  "ling": "blend",
+  "exposure": {
+   "raw": 2645,
+   "whole": 2323
+  }
+ },
+ {
+  "w": "afropessimism",
+  "kind": "real",
+  "definition": "Afropessimism is an extreme form of despair about the situation of black people in the US, where believes think that Black people are still viewed as different, inferior, and outsiders similar to the viewpoints during slavery.",
+  "year": "2020",
+  "source": "80k",
+  "ling": "blend",
+  "exposure": {
+   "raw": 6610,
+   "whole": 6602
+  }
+ },
+ {
+  "w": "sluttify",
+  "kind": "real",
+  "definition": "Sluttify means to make something slutty or sexually promiscuous.",
+  "year": "No D",
+  "source": "80k",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 516,
+   "whole": 516
+  }
+ },
+ {
+  "w": "womanager",
+  "kind": "real",
+  "definition": "A womanager is a manager who is a woman.",
+  "year": "No D",
+  "source": "80k",
+  "ling": "blend",
+  "exposure": {
+   "raw": 205,
+   "whole": 204
+  }
+ },
+ {
+  "w": "commentroversy",
+  "kind": "real",
+  "definition": "A commentroversy is a debate or controversy that occurs in the comments section of a news article or blog. In most cases, it has little to do with the source material, but ends up becoming the focus of readers.",
+  "year": "No D",
+  "source": "80k",
+  "ling": "splintering",
+  "exposure": {
+   "raw": 277,
+   "whole": 277
+  }
+ },
+ {
+  "w": "douchequake",
+  "kind": "real",
+  "definition": "A douchequake is someone who is such an asshole that their presence feels like an earthquake is coming.",
+  "year": "No D",
+  "source": "80k",
+  "ling": "splintering",
+  "exposure": {
+   "raw": 143,
+   "whole": 143
+  }
+ },
+ {
+  "w": "weebanese",
+  "kind": "real",
+  "definition": "Weebanese is the language or ethnicity of a weeaboo, who are people that have an admiration for Japan or East Asian cultures.",
+  "year": "No D",
+  "source": "80k",
+  "ling": "splintering",
+  "exposure": {
+   "raw": 47,
+   "whole": 47
+  }
+ },
+ {
+  "w": "spamheal",
+  "kind": "real",
+  "definition": "Spamheal means that someone is repeatedly and indiscriminantly using their abilities in a game to heal someone.",
+  "year": "No D",
+  "source": "80k",
+  "ling": "blend",
+  "exposure": {
+   "raw": 480,
+   "whole": 480
+  }
+ },
+ {
+  "w": "disasterfest",
+  "kind": "real",
+  "definition": "A disasterfest is a large gathering or amount of disasters.",
+  "year": "No D",
+  "source": "80k",
+  "ling": "splintering",
+  "exposure": {
+   "raw": 79,
+   "whole": 79
+  }
+ },
+ {
+  "w": "drunkalogue",
+  "kind": "real",
+  "definition": "A drunkalogue is a dialogue given by a drunk person.",
+  "year": "No D",
+  "source": "80k",
+  "ling": "splintering",
+  "exposure": {
+   "raw": 1094,
+   "whole": 1094
+  }
+ },
+ {
+  "w": "dataholic",
+  "kind": "real",
+  "definition": "A dataholic is someone who is addicted to collecting, organizing and analyzing data.",
+  "year": "No D",
+  "source": "80k",
+  "ling": "splintering",
+  "exposure": {
+   "raw": 541,
+   "whole": 541
+  }
+ },
+ {
+  "w": "snowvember",
+  "kind": "real",
+  "definition": "Snowvember refers to a particular November that experiences a lot of snowfall.",
+  "year": "No D",
+  "source": "80k",
+  "ling": "splintering",
+  "exposure": {
+   "raw": 657,
+   "whole": 656
+  }
+ },
+ {
+  "w": "machostache",
+  "kind": "real",
+  "definition": "A machostache is a very masculine mustache.",
+  "year": "No D",
+  "source": "80k",
+  "ling": "splintering",
+  "exposure": {
+   "raw": 4,
+   "whole": 4
+  }
+ },
+ {
+  "w": "lithsexual",
+  "kind": "real",
+  "definition": "Lithsexual refers to people who feel attraction towards people, but with no desire to have the feelings reciprocated or the desire to act on it.",
+  "year": "2019",
+  "source": "80k",
+  "ling": "splintering",
+  "exposure": {
+   "raw": 875,
+   "whole": 736
+  }
+ },
+ {
+  "w": "gaylebrity",
+  "kind": "real",
+  "definition": "A gaylebrity is a celebrity who is also gay.",
+  "year": "No D",
+  "source": "80k",
+  "ling": "splintering",
+  "exposure": {
+   "raw": 238,
+   "whole": 238
+  }
+ },
+ {
+  "w": "hematomaniac",
+  "kind": "real",
+  "definition": "A hematomaniac is someone who has a fixation on blood and drinking blood for erotic satistfaction.",
+  "year": "No D",
+  "source": "80k",
+  "ling": "splintering",
+  "exposure": {
+   "raw": 68,
+   "whole": 68
+  }
+ },
+ {
+  "w": "mormonize",
+  "kind": "real",
+  "definition": "Mormonize means to make something or someone more in line with the religious beliefs of Mormons.",
+  "year": "No D",
+  "source": "80k",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 648,
+   "whole": 648
+  }
+ },
+ {
+  "w": "etherspace",
+  "kind": "real",
+  "definition": "Etherspace refers to the internet and the digital space.",
+  "year": "No D",
+  "source": "80k",
+  "ling": "blend",
+  "exposure": {
+   "raw": 3867,
+   "whole": 3867
+  }
+ },
+ {
+  "w": "megamoron",
+  "kind": "real",
+  "definition": "A megamoron is someone who is very stupid.",
+  "year": "No D",
+  "source": "80k",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 92,
+   "whole": 92
+  }
+ },
+ {
+  "w": "blunderbussing",
+  "kind": "real",
+  "definition": "Blunderbussing means to shoot with a blunderbuss or to try really hard to find a solution to a problem.",
+  "year": "No D",
+  "source": "80k",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 859,
+   "whole": 859
+  }
+ },
+ {
+  "w": "slackercore",
+  "kind": "real",
+  "definition": "Slackercore is the aesthetic of being a slacker, which is a lazy person.",
+  "year": "No D",
+  "source": "80k",
+  "ling": "blend",
+  "exposure": {
+   "raw": 49,
+   "whole": 48
+  }
+ },
+ {
+  "w": "mansculpting",
+  "kind": "real",
+  "definition": "Mansculpting is the process of taking away features from the body that can be viewed as feminine, and replacing them with more masculine qualities with surgery.",
+  "year": "No D",
+  "source": "80k",
+  "ling": "splintering",
+  "exposure": {
+   "raw": 23,
+   "whole": 23
+  }
+ },
+ {
+  "w": "transoriented",
+  "kind": "real",
+  "definition": "Transoriented refers to a person with an emotional and sexual orientation towards transgendered persons.",
+  "year": "2015",
+  "source": "80k",
+  "ling": "splintering",
+  "exposure": {
+   "raw": 1229,
+   "whole": 1229
+  }
+ },
+ {
+  "w": "turbomansion",
+  "kind": "real",
+  "definition": "A turbomansion is an extremely large mansion.",
+  "year": "No D",
+  "source": "80k",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 46,
+   "whole": 46
+  }
+ },
+ {
+  "w": "greekified",
+  "kind": "real",
+  "definition": "Greekified means to make something more Greek.",
+  "year": "No D",
+  "source": "80k",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 1465,
+   "whole": 1443
+  }
+ },
+ {
+  "w": "creepologist",
+  "kind": "real",
+  "definition": "A creepologist is someone who is so creepy that they have almost gotten a degree in being creepy or weird.",
+  "year": "No D",
+  "source": "80k",
+  "ling": "splintering",
+  "exposure": {
+   "raw": 11,
+   "whole": 10
+  }
+ },
+ {
+  "w": "demoticon",
+  "kind": "real",
+  "definition": "A demoticon is an emoticon that gives a feeling of being demoted by an important person in your life who suddenly responds to a text or email only with an emoticon — not any words.",
+  "year": "No D",
+  "source": "80k",
+  "ling": "splintering",
+  "exposure": {
+   "raw": 116,
+   "whole": 116
+  }
+ },
+ {
+  "w": "nerdification",
+  "kind": "real",
+  "definition": "Nerdification is the practice of exclusively hiring intelligent individuals, thus improving the product produced by the corporation and increasing shareholder value.",
+  "year": "No D",
+  "source": "80k",
+  "ling": "derivation",
+  "exposure": {
+   "raw": 1474,
+   "whole": 1474
+  }
+ },
+ {
+  "w": "fansplaining",
+  "kind": "real",
+  "definition": "Fansplaining is when a fan tries to explain something to a pro athlete, coach, GM or entertainer about the professional's craft.",
+  "year": "2011",
+  "source": "80k",
+  "ling": "splintering",
+  "exposure": {
+   "raw": 2493,
+   "whole": 2493
+  }
+ },
+ {
+  "w": "doomscrolling",
+  "kind": "real",
+  "definition": "Doomscrolling is the act of spending an excessive amount of time reading large quantities of negative news online.",
+  "year": "2021",
+  "source": "handpicked",
+  "ling": "blend",
+  "exposure": {
+   "raw": 36063,
+   "whole": 35998
+  }
+ },
+ {
+  "w": "covidiot",
+  "kind": "real",
+  "definition": "A covidiot is an idiot that fails to observe regulations or guidelines designed to prevent the spread of disease.",
+  "year": "2020",
+  "source": "handpicked",
+  "ling": "splintering",
+  "exposure": {
+   "raw": 9517,
+   "whole": 8853
+  }
+ },
+ {
+  "w": "greenhushing",
+  "kind": "real",
+  "definition": "Greenhushing is when organisations deliberately choose to under-report or hide their green credentials from public view to evade scrutiny.",
+  "year": "2021",
+  "source": "handpicked",
+  "ling": "blend",
+  "exposure": {
+   "raw": 540,
+   "whole": 539
+  }
+ },
+ {
+  "w": "poshtel",
+  "kind": "real",
+  "definition": "A poshtel is a portmanteau combining the words posh and hostel. The term refers to upscale/luxury hostels that deliver the style and comfort of boutique hotels, while staying in the price range of hostels.",
+  "year": "2015",
+  "source": "handpicked",
+  "ling": "partial blend",
+  "exposure": {
+   "raw": 2207,
+   "whole": 2061
+  }
+ },
+ {
+  "w": "ronacation",
+  "kind": "real",
+  "definition": "Ronacation is the worldwide vacation due to closure of offices and schools due to COVID-19.",
+  "year": "2020",
+  "source": "handpicked",
+  "ling": "partial blend",
+  "exposure": {
+   "raw": 2,
+   "whole": 2
+  }
+ },
+ {
+  "w": "fomosapien",
+  "kind": "real",
+  "definition": "A fomosapien is a human with an innate fear of missing out.",
+  "year": "No D",
+  "source": "handpicked",
+  "ling": "partial blend",
+  "exposure": {
+   "raw": 55,
+   "whole": 55
+  }
+ },
+ {
+  "w": "llm",
+  "kind": "real",
+  "definition": "LLM stands for large language model and is a type of AI model notable for its ability to achieve general-purpose language understanding and generation.",
+  "year": "2023",
+  "source": "handpicked",
+  "ling": "acronym",
+  "exposure": {
+   "raw": 39035,
+   "whole": 24757
+  }
+ },
+ {
+  "w": "chessboxing",
+  "kind": "real",
+  "definition": "Chessboxing is a hybrid sport that combines two traditional disciplines: chess and boxing. Two combatants play alternating rounds of blitz chess and boxing until one wins by checkmate or knockout.",
+  "year": "2022",
+  "source": "handpicked",
+  "ling": "blend",
+  "exposure": {
+   "raw": 26159,
+   "whole": 26159
+  }
+ },
+ {
+  "w": "deepfake",
+  "kind": "real",
+  "definition": "A deepfake is a video of a person in which their face or body has been digitally altered so that they appear to be someone else, typically used maliciously or to spread false information.",
+  "year": "2021",
+  "source": "handpicked",
+  "ling": "blend",
+  "exposure": {
+   "raw": 331897,
+   "whole": 330039
+  }
+ },
+ {
+  "w": "permacrisis",
+  "kind": "real",
+  "definition": "A permacrisis is an extended period of instability and insecurity.",
+  "year": "2022",
+  "source": "handpicked",
+  "ling": "blend",
+  "exposure": {
+   "raw": 787,
+   "whole": 787
+  }
+ },
+ {
+  "w": "blursday",
+  "kind": "real",
+  "definition": "Blursday is a not easily distinguished from other days, or the phenomenon of days running together.",
+  "year": "2020",
+  "source": "handpicked",
+  "ling": "partial blend",
+  "exposure": {
+   "raw": 1997,
+   "whole": 1997
+  }
+ },
+ {
+  "w": "mald",
+  "kind": "real",
+  "definition": "Mald means to be extremely angry, especially as a result of losing a video game. It is a combination of the words mad and bald.",
+  "year": "2020",
+  "source": "handpicked",
+  "ling": "partial blend",
+  "exposure": {
+   "raw": 6038538,
+   "whole": 3254
+  }
+ },
+ {
+  "w": "cheugy",
+  "kind": "real",
+  "definition": "Cheugy can be used, broadly, to describe someone who is out of date or trying too hard.",
+  "year": "2021",
+  "source": "handpicked",
+  "ling": "novel word",
+  "exposure": {
+   "raw": 9134,
+   "whole": 9122
+  }
+ },
+ {
+  "w": "babyphober",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "bachagnome",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "bachellfire",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "bacheugy",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "badussus",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "baitinx",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "bentrollion",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "bioactinx",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "blocinarp",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "blundedness",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "blurona",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "boyfluencer",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "chellecting",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "covishets",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "crispredium",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "cusperials",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "daptogeddon",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "databoutinx",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "detamator",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "detapets",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "doomposhtel",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "doucheugy",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "druntz",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "edationish",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "edatized",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "eicrollist",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "etheroyam",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "falstache",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "fatphober",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "floronomics",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "floroutists",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "fossilock",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "fropesbian",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "fullstables",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "gaitinx",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "gaylebox",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "gigfluence",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "godrosexual",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "goofbaldski",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "groyperlex",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "hagnome",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "handrollys",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "handwashie",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "hellecorex",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "hemationize",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "hyperialsta",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "hyperspack",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "infantifas",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "irmalated",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "iverfaun",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "liblefood",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "lollintes",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "lollions",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "longterse",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "macropshing",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "malatform",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "maldski",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "metamators",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "microschon",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "microschonk",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "minatomans",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "neoprojekt",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "neotransors",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "nonbinarp",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "nonbinaters",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "nonconstack",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "oppagelry",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "osmocomme",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "pearlcorex",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "phronome",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "potatoml",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "queerbussy",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "roguelity",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "ronomised",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "scredicism",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "scromicr",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "slacknese",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "sluttifas",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "smocomm",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "soulbing",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "staboutine",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "subathfog",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "supermelore",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "sussimining",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "swatterfaun",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "swatternet",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "telemedises",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "throupline",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "tranksphets",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "vabbinarp",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "vabbinary",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "vibinators",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "vishacker",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "whatgpt",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "wokenese",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "zomperaccin",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "zomphets",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "zompock",
+  "kind": "fake_opaque",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "actucel",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "adelinafluencer",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "ahomverse",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "alphoscore",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "amountpilled",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "ancoralflation",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "apepsiamaxxing",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "aptianacore",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "backwaycel",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "bastiteflation",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "beaconfluencer",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "bedurflation",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "bepunflation",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "bicepsmaxxing",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "bicetylflation",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "biscuitshaming",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "blankitpilled",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "bobcoatflation",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "bondingmaxxing",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "bonnazcore",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "chappieverse",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "chocoanpilled",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "choppedflation",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "choreusmaxxing",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "cicadidflation",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "clottypilled",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "clubmantok",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "collagecel",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "comakerposting",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "contershaming",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "cosmoscel",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "cottecore",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "cowltok",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "crisictok",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "cubeposting",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "cuttailverse",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "cutworkcore",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "danglincel",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "decoctflation",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "denebverse",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "desmomamaxxing",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "diazomaposting",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "didiecel",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "dockerflation",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "dogmancore",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "dorkingverse",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "dyasflation",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "earsoremaxxing",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "echoerposting",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "enoughflation",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "etacismtok",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "exalatecore",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "feofforpilled",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "forbcore",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "fribblepilled",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "gangdomtok",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "gatewaycore",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "gaudycel",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "genuamaxxing",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "gnomideshaming",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "gospelposting",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "hakeemflation",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "harkapilled",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "hopperscore",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "icterusverse",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "idylerfluencer",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "irishyverse",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "islottok",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "jacamicel",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "jonquilfluencer",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "joonpilled",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "koftflation",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "lastyshaming",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "lehrmanshaming",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "letupcel",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "listerpilled",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "loafletcore",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "loserflation",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "midshipverse",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "misnameshaming",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "missileposting",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "mossedtok",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "nayarflation",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "nebbukmaxxing",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "ocelluspilled",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "overrunpilled",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "palameflation",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "paluscel",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "pemicanverse",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "platanofluencer",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "pouncedcore",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "priorfluencer",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "probatefluencer",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "profilecel",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "punyishshaming",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "pyocytecel",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "quoniammaxxing",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "quorummaxxing",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "rachialcore",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "reddenposting",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "redotok",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "repiquecore",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "reseisetok",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "reskinmaxxing",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "roilyflation",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "saivatok",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "sallierverse",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "samoyedtok",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "sarkfultok",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "scopulafluencer",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "senonespilled",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "serpigofluencer",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "singultshaming",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "smicketposting",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "snabbiecel",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "spadertok",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "spouttok",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "spyrosshaming",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "strasstok",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "streeverse",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "strubtok",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "sujimaxxing",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "tarincore",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "tartanpilled",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "tezkereshaming",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "toomlyfluencer",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "trepanfluencer",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "uncorepilled",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "unrotedmaxxing",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "upjetflation",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "volostcore",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "whuskieposting",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "yawlmaxxing",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ },
+ {
+  "w": "zendiktok",
+  "kind": "fake_comp",
+  "exposure": {
+   "raw": 0,
+   "whole": 0
+  }
+ }
+]
