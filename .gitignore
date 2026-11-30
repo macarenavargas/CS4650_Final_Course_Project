@@ -18,9 +18,7 @@ venv/
 # Notebooks
 .ipynb_checkpoints/
 
-# Root datasets are local; retain the placeholder.
-/data/*
-!/data/.gitkeep
+# Keep curated root data manifests; downloaded images/corpora are ignored below.
 
 # Downloaded experiment corpora and images, including raw_flickr and nested splits.
 # Keep curated items.json, annotations, prompts, and small dataset manifests visible.

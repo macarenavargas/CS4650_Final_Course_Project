@@ -1,0 +1,53 @@
+{
+  "started_utc": "2026-11-10T22:42:22.044279+00:00",
+  "pid": null,
+  "jobs": [
+    {
+      "dataset": "coco",
+      "model": "qwen3_vl_embedding_2b",
+      "state": "complete",
+      "started_utc": "2026-11-10T22:42:22.044424+00:00",
+      "log": "/Users/ooferdoodles/projects/gatech-2026fall/nlp/CS4650_Final_Course_Project/logs/followup_coco_qwen3_vl_embedding_2b.log",
+      "preflight_returncode": 0,
+      "returncode": 0,
+      "ended_utc": "2026-11-10T22:42:22.395087+00:00",
+      "analysis_returncode": 0
+    },
+    {
+      "dataset": "flickr",
+      "model": "qwen3_vl_embedding_2b",
+      "state": "complete",
+      "started_utc": "2026-11-10T22:42:22.859293+00:00",
+      "log": "/Users/ooferdoodles/projects/gatech-2026fall/nlp/CS4650_Final_Course_Project/logs/followup_flickr_qwen3_vl_embedding_2b.log",
+      "preflight_returncode": 0,
+      "returncode": 0,
+      "ended_utc": "2026-11-10T22:42:22.957613+00:00",
+      "analysis_returncode": 0
+    },
+    {
+      "dataset": "coco",
+      "model": "embeddinggemma_2",
+      "state": "complete",
+      "started_utc": "2026-11-10T22:43:16.365493+00:00",
+      "log": "/Users/ooferdoodles/projects/gatech-2026fall/nlp/CS4650_Final_Course_Project/logs/followup_coco_embeddinggemma_2.log",
+      "preflight_returncode": 0,
+      "returncode": 0,
+      "ended_utc": "2026-11-10T22:43:42.798468+00:00",
+      "analysis_returncode": 0
+    },
+    {
+      "dataset": "flickr",
+      "model": "embeddinggemma_2",
+      "state": "complete",
+      "started_utc": "2026-11-10T22:43:43.161122+00:00",
+      "log": "/Users/ooferdoodles/projects/gatech-2026fall/nlp/CS4650_Final_Course_Project/logs/followup_flickr_embeddinggemma_2.log",
+      "preflight_returncode": 0,
+      "returncode": 0,
+      "ended_utc": "2026-11-10T22:44:03.217501+00:00",
+      "analysis_returncode": 0
+    }
+  ],
+  "state": "paused",
+  "stopped_utc": "2026-11-11T00:16:01.282958+00:00",
+  "stop_reason": "No active experiment. Scope restricted to Qwen3-VL and EmbeddingGemma; rerun only when requested."
+}

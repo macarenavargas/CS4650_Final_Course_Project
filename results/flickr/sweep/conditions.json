@@ -1,0 +1,171 @@
+{
+  "qwen3_vl_embedding_2b": {
+    "base": [
+      "base",
+      "Represent the user's input.",
+      ""
+    ],
+    "img_find": [
+      "img_ret",
+      "Find an image that matches this description.",
+      ""
+    ],
+    "img_retrieve": [
+      "img_ret",
+      "Retrieve images that are relevant to the given caption.",
+      ""
+    ],
+    "img_represent": [
+      "img_ret",
+      "Represent this caption for retrieving matching photos.",
+      ""
+    ],
+    "txt_websearch": [
+      "txt_ret",
+      "Given a web search query, retrieve relevant passages that answer the query.",
+      ""
+    ],
+    "txt_similar": [
+      "txt_ret",
+      "Retrieve semantically similar text.",
+      ""
+    ],
+    "classify_topic": [
+      "task",
+      "Classify the topic of the given text.",
+      ""
+    ],
+    "cluster": [
+      "task",
+      "Identify the main category of the given text for clustering.",
+      ""
+    ],
+    "sentiment": [
+      "task",
+      "Determine the sentiment of the given text.",
+      ""
+    ],
+    "translate": [
+      "task",
+      "Translate the given text into French.",
+      ""
+    ],
+    "imagine": [
+      "task",
+      "Imagine the scene described by this text.",
+      ""
+    ],
+    "weather": [
+      "junk",
+      "The weather is nice today.",
+      ""
+    ],
+    "nonsense": [
+      "junk",
+      "Zorp quindle vasht meeble trov.",
+      ""
+    ],
+    "intext_img_find": [
+      "intext",
+      "Represent the user's input.",
+      "Find an image that matches this description. "
+    ],
+    "intext_websearch": [
+      "intext",
+      "Represent the user's input.",
+      "Given a web search query, retrieve relevant passages that answer the query. "
+    ],
+    "intext_classify": [
+      "intext",
+      "Represent the user's input.",
+      "Classify the topic of the given text. "
+    ],
+    "intext_nonsense": [
+      "intext",
+      "Represent the user's input.",
+      "Zorp quindle vasht meeble trov. "
+    ]
+  },
+  "embeddinggemma_2": {
+    "base": [
+      "base",
+      "title: none | text: ",
+      ""
+    ],
+    "search_result": [
+      "txt_ret",
+      "task: search result | query: ",
+      ""
+    ],
+    "question_answering": [
+      "txt_ret",
+      "task: question answering | query: ",
+      ""
+    ],
+    "fact_checking": [
+      "txt_ret",
+      "task: fact checking | query: ",
+      ""
+    ],
+    "code_retrieval": [
+      "txt_ret",
+      "task: code retrieval | query: ",
+      ""
+    ],
+    "classification": [
+      "task",
+      "task: classification | query: ",
+      ""
+    ],
+    "clustering": [
+      "task",
+      "task: clustering | query: ",
+      ""
+    ],
+    "sentence_similarity": [
+      "task",
+      "task: sentence similarity | query: ",
+      ""
+    ],
+    "image_retrieval": [
+      "img_ret",
+      "task: image retrieval | query: ",
+      ""
+    ],
+    "find_image": [
+      "img_ret",
+      "task: find an image that matches this description | query: ",
+      ""
+    ],
+    "translation": [
+      "task",
+      "task: translation to french | query: ",
+      ""
+    ],
+    "weather": [
+      "junk",
+      "task: the weather is nice today | query: ",
+      ""
+    ],
+    "nonsense": [
+      "junk",
+      "task: zorp quindle vasht | query: ",
+      ""
+    ],
+    "query_only": [
+      "junk",
+      "query: ",
+      ""
+    ],
+    "intext_search_result": [
+      "intext",
+      "title: none | text: ",
+      "task: search result | query: "
+    ],
+    "intext_nonsense": [
+      "intext",
+      "title: none | text: ",
+      "Zorp quindle vasht meeble trov. "
+    ]
+  }
+}

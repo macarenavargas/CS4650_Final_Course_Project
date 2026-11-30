@@ -1,1 +1,0 @@
-path=/Users/ooferdoodles/projects/gatech-2026fall/nlp/CS4650_Final_Course_Project/experiments/georc-hallucination-distance/data/raw

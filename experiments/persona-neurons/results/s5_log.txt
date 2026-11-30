@@ -1,36 +1,0 @@
-W1107 18:30:06.222000 18781 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
-Loading weights:   0%|          | 0/320 [00:00<?, ?it/s]Loading weights:   0%|          | 1/320 [00:00<02:50,  1.87it/s]Loading weights: 100%|██████████| 320/320 [00:00<00:00, 591.33it/s]
-[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
-[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
-[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
-[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
-prompt 0 plain: 14.7s
-prompt 0 sys: 8.1s
-prompt 1 plain: 22.1s
-prompt 1 sys: 11.0s
-prompt 2 plain: 23.6s
-prompt 2 sys: 11.0s
-prompt 3 plain: 24.7s
-prompt 3 sys: 5.1s
-prompt 4 plain: 31.0s
-prompt 4 sys: 16.3s
-prompt 5 plain: 28.3s
-prompt 5 sys: 8.1s
-prompt 6 plain: 23.9s
-prompt 6 sys: 12.5s
-prompt 7 plain: 5.0s
-prompt 7 sys: 2.2s
-prompt 8 plain: 25.4s
-prompt 8 sys: 12.7s
-prompt 9 plain: 25.0s
-prompt 9 sys: 11.5s
-prompt 10 plain: 23.4s
-prompt 10 sys: 11.1s
-prompt 11 plain: 24.4s
-prompt 11 sys: 11.3s
-Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights: 100%|██████████| 398/398 [00:00<00:00, 6003.02it/s]
-judged 8/228
-judged 72/228
-judged 136/228
-judged 200/228
-done

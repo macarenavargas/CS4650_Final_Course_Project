@@ -1,30 +1,0 @@
-W1108 17:09:57.691000 33377 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
-Fetching 22 files:   0%|          | 0/22 [00:00<?, ?it/s]Fetching 22 files: 100%|██████████| 22/22 [00:00<00:00, 4225.03it/s]
-[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
-Loading weights:   0%|          | 0/629 [00:00<?, ?it/s]Loading weights: 100%|██████████| 629/629 [00:00<00:00, 6820.13it/s]
-/Users/ooferdoodles/projects/gatech-2026fall/nlp/CS4650_Final_Course_Project/experiments/georc-hallucination-distance/.venv/lib/python3.14/site-packages/transformers/models/qwen2_vl/image_processing_qwen2_vl.py:129: FutureWarning: Passing `min_pixels` and `max_pixels` to a processor call is deprecated and will be removed in v5.23. Pass in `size={'longest_edge': xxx, 'shortest_edge': xxx} to override the target size.`
-  warnings.warn(
-{
-  "model": {
-    "key": "jina_v5_omni_small",
-    "kind": "jina_v5",
-    "name": "jinaai/jina-embeddings-v5-omni-small",
-    "revision": "950200abde3a3bcf3d5bdfe5d28fb5bb5e7dfbb0",
-    "batch_size": 4
-  },
-  "n_images": 500,
-  "n_texts": 2300,
-  "dim": 1024,
-  "seconds": {
-    "load": 10.9,
-    "images": 373.1,
-    "texts": 214.2
-  },
-  "python": "3.14.7",
-  "versions": {
-    "torch": "2.15.0",
-    "transformers": "5.22.2",
-    "sentence_transformers": "6.2.0"
-  },
-  "mps_driver_alloc_gib": 3.07
-}

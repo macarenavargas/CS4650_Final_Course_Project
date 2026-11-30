@@ -1,9 +1,0 @@
-{
-  "n_perm": 50,
-  "max_abs_score_mean": 0.901087646484375,
-  "max_abs_score_p95": 1.039165198802948,
-  "rank24_abs_score_mean": 0.6885029447078704,
-  "observed_max": 1.6474180221557617,
-  "observed_rank24": 1.363111972808838,
-  "frac_null_max_ge_observed_max": 0.0
-}

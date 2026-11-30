@@ -1,0 +1,158 @@
+{
+  "embeddinggemma_2": {
+    "gap_norm": 0.38084089756011963,
+    "matched_cos": 0.746810793876648,
+    "img_img_cos": 0.6111162900924683,
+    "txt_txt_cos": 0.681656539440155,
+    "R1_t2i": 0.8075,
+    "R1_i2t": 0.9025,
+    "edits": {
+      "half": {
+        "gap_closed": 0.04596380889415741,
+        "p": 0.0,
+        "along_share": 0.06336072087287903,
+        "d_matched_cos": -0.04082123562693596
+      },
+      "plus_cap": {
+        "gap_closed": -0.05201881378889084,
+        "p": 0.0,
+        "along_share": 0.07389502227306366,
+        "d_matched_cos": 0.000473132444312796
+      },
+      "plus_offtopic": {
+        "gap_closed": -0.0027751245070248842,
+        "p": 0.04279540479183197,
+        "along_share": 0.05672626197338104,
+        "d_matched_cos": -0.019372176378965378
+      },
+      "lower": {
+        "gap_closed": 0.12326551228761673,
+        "p": 0.0,
+        "along_share": 0.1997273564338684,
+        "d_matched_cos": 0.005192062817513943
+      },
+      "template": {
+        "gap_closed": -0.03770646080374718,
+        "p": 0.0,
+        "along_share": 0.07542537897825241,
+        "d_matched_cos": -0.011990288272500038
+      },
+      "query": {
+        "gap_closed": 0.014050597324967384,
+        "p": 7.545538374910158e-26,
+        "along_share": 0.08080260455608368,
+        "d_matched_cos": -0.016332564875483513
+      },
+      "mismatch": {
+        "gap_closed": -0.00013618791126646101,
+        "p": 0.8880219459533691,
+        "along_share": 0.04497640207409859,
+        "d_matched_cos": -0.17521801590919495
+      },
+      "orig_query": {
+        "gap_closed": 0.2861664891242981,
+        "p": 0.0,
+        "along_share": 0.3435133397579193,
+        "d_matched_cos": 0.0014894879423081875
+      }
+    },
+    "natural": {
+      "within_image_rho_len_proj_mean": -0.03698666175555723,
+      "frac_positive": 0.4375,
+      "within_image_rho_proj_matchedcos": 0.13103472745523395,
+      "mismatch_minus_orig_proj_in_gap_units": -0.00013618665980175138
+    },
+    "retrieval_after": {
+      "remove_gap_dir": [
+        0.787,
+        0.925
+      ],
+      "center": [
+        0.8115,
+        0.9175
+      ]
+    },
+    "retrieval_query_mode": [
+      0.831,
+      0.9
+    ]
+  },
+  "qwen3_vl_embedding_2b": {
+    "gap_norm": 0.4019883871078491,
+    "matched_cos": 0.5262289047241211,
+    "img_img_cos": 0.07568387687206268,
+    "txt_txt_cos": 0.25716274976730347,
+    "R1_t2i": 0.762,
+    "R1_i2t": 0.9025,
+    "edits": {
+      "half": {
+        "gap_closed": -0.29318511486053467,
+        "p": 0.0,
+        "along_share": 0.17749346792697906,
+        "d_matched_cos": -0.16370892524719238
+      },
+      "plus_cap": {
+        "gap_closed": 0.04270140826702118,
+        "p": 0.0,
+        "along_share": 0.09143920987844467,
+        "d_matched_cos": 0.045812468975782394
+      },
+      "plus_offtopic": {
+        "gap_closed": -0.014706534333527088,
+        "p": 8.397429217978093e-18,
+        "along_share": 0.09228114783763885,
+        "d_matched_cos": -0.006998811382800341
+      },
+      "lower": {
+        "gap_closed": -0.005957268178462982,
+        "p": 0.0002675041323527694,
+        "along_share": 0.1845891773700714,
+        "d_matched_cos": -0.01266125775873661
+      },
+      "template": {
+        "gap_closed": 0.13115866482257843,
+        "p": 0.0,
+        "along_share": 0.1655285358428955,
+        "d_matched_cos": 0.0028960728086531162
+      },
+      "query": {
+        "gap_closed": 0.06467021256685257,
+        "p": 0.0,
+        "along_share": 0.12485437095165253,
+        "d_matched_cos": -0.0021372034680098295
+      },
+      "mismatch": {
+        "gap_closed": 0.001218383782543242,
+        "p": 0.9848646521568298,
+        "along_share": 0.05925003066658974,
+        "d_matched_cos": -0.44809770584106445
+      },
+      "orig_query": {
+        "gap_closed": 0.6069998741149902,
+        "p": 0.0,
+        "along_share": 0.559043824672699,
+        "d_matched_cos": 0.020994994789361954
+      }
+    },
+    "natural": {
+      "within_image_rho_len_proj_mean": 0.22338300316529916,
+      "frac_positive": 0.6825,
+      "within_image_rho_proj_matchedcos": 0.5670837766215698,
+      "mismatch_minus_orig_proj_in_gap_units": 0.001218383084051311
+    },
+    "retrieval_after": {
+      "remove_gap_dir": [
+        0.8105,
+        0.92
+      ],
+      "center": [
+        0.8135,
+        0.92
+      ]
+    },
+    "retrieval_query_mode": [
+      0.798,
+      0.9025
+    ]
+  }
+}

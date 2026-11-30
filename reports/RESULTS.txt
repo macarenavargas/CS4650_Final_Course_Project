@@ -1,0 +1,189 @@
+# Modality gap: Qwen3-VL and EmbeddingGemma 2
+
+Updated: 2026-11-30T18:52:23.688542+00:00
+
+Active scope: two models, COCO and Flickr30k. This report reads saved analyses only.
+
+## Held-out gap-vector intervention
+
+The correction is estimated on the other image fold. Each evaluation gallery has 200 images and 1,000 captions; alpha=1 adds one training-fold gap vector before normalization. Intervals resample images with their captions (2,000 draws), conditional on the fixed split/gallery. Ten random directions are orthogonal to the gap and matched in length before normalization.
+
+| Dataset | Model | Base R@1 | Shifted R@1 | Change (pp), 95% CI | Random change range (pp) |
+|---|---|---:|---:|---|---|
+| coco | qwen3_vl_embedding_2b | 0.842 | 0.871 | +2.95 [+1.55, +4.40] | -0.70 to -0.10 |
+| coco | embeddinggemma_2 | 0.867 | 0.849 | -1.75 [-3.00, -0.55] | -1.45 to -0.30 |
+| flickr | qwen3_vl_embedding_2b | 0.869 | 0.912 | +4.25 [+3.05, +5.45] | -0.65 to +0.30 |
+| flickr | embeddinggemma_2 | 0.932 | 0.920 | -1.15 [-2.05, -0.35] | -1.45 to -0.30 |
+
+## Paper analyses
+
+400-image galleries; paired image-cluster bootstrap 95% CIs (2,000 draws). Centering subtracts each modality's own gallery mean (transductive). Gains are text-to-image R@1 changes in pp relative to the base condition under the same treatment (raw or centered).
+
+### coco: qwen3_vl_embedding_2b
+
+Base R@1 raw 0.762, centered 0.814.
+
+| Condition | Instructed side | Gain raw (pp) [CI] | Gain centered (pp) [CI] | Removed by centering (pp) [CI] |
+|---|---|---|---|---|
+| find_image | text | +3.6 [+2.1, +5.1] | +0.3 [-0.7, +1.2] | +3.4 [+1.9, +4.9] |
+| find_passage | text | +2.6 [+1.6, +3.8] | +0.0 [-0.9, +0.9] | +2.6 [+1.5, +3.8] |
+| retrieve_image | text | +3.2 [+2.0, +4.5] | +0.8 [-0.0, +1.7] | +2.4 [+1.2, +3.7] |
+| retrieve_passage | text | -4.1 [-5.4, -2.8] | -0.8 [-1.7, +0.1] | -3.3 [-4.8, -1.8] |
+| represent_image | text | +3.0 [+1.7, +4.3] | -0.3 [-1.2, +0.6] | +3.3 [+2.0, +4.8] |
+| represent_passage | text | +1.5 [+0.6, +2.5] | +0.2 [-0.7, +1.1] | +1.4 [+0.2, +2.6] |
+| nonsense | text | -3.2 [-4.5, -2.0] | -1.4 [-2.4, -0.5] | -1.8 [-3.2, -0.4] |
+| find_image | both | +3.9 [+1.7, +6.3] | -0.4 [-2.1, +1.3] | +4.3 [+2.6, +6.0] |
+| find_passage | both | +0.5 [-2.6, +3.5] | -2.8 [-5.3, -0.3] | +3.3 [+1.5, +5.2] |
+| retrieve_image | both | +2.5 [+0.1, +5.1] | -2.3 [-4.5, -0.1] | +4.8 [+3.3, +6.5] |
+| retrieve_passage | both | +1.7 [-1.4, +4.7] | -3.1 [-5.7, -0.8] | +4.8 [+3.0, +6.7] |
+| represent_image | both | +1.5 [-1.1, +4.0] | -4.0 [-6.4, -1.7] | +5.5 [+3.7, +7.2] |
+| represent_passage | both | -0.4 [-3.1, +2.4] | -3.6 [-6.0, -1.2] | +3.2 [+1.4, +5.2] |
+| nonsense | both | +4.4 [+1.8, +7.0] | +0.2 [-1.9, +2.1] | +4.2 [+2.4, +6.2] |
+
+Instruction sweep (n=16 conditions, descriptive): Spearman(projected closure, dR@1) +0.89; Pearson(d matched cos, dR@1) +0.97; partial Pearson(closure, dR@1 | d matched cos) +0.15.
+
+Gap shift as an image prior b_i = g.i (exact for text-to-image ranking): b favours the correct image over the strongest wrong one in 87% of 476 base failures and favours the wrong image in 36% of successes. Spearman(b, hubness) -0.47. Variance share along g: text 0.0058, images 0.0040 (uniform 0.0005).
+
+Full-gallery R@1 by alpha: -1: 0.684, -0.5: 0.725, 0: 0.762, 0.5: 0.789, 1: 0.812, 1.5: 0.814, 2: 0.813.
+
+### coco: embeddinggemma_2
+
+Base R@1 raw 0.807, centered 0.811.
+
+| Condition | Instructed side | Gain raw (pp) [CI] | Gain centered (pp) [CI] | Removed by centering (pp) [CI] |
+|---|---|---|---|---|
+| query | text | +2.4 [+1.1, +3.5] | +0.7 [-0.1, +1.6] | +1.7 [+0.3, +2.9] |
+| nonsense | text | -2.2 [-3.9, -0.7] | -0.4 [-1.2, +0.5] | -1.9 [-3.5, -0.2] |
+| query | both | +2.4 [+1.1, +3.5] | +0.7 [-0.1, +1.6] | +1.7 [+0.3, +2.9] |
+| nonsense | both | -2.2 [-3.9, -0.7] | -0.4 [-1.2, +0.5] | -1.9 [-3.5, -0.2] |
+
+Instruction sweep (n=15 conditions, descriptive): Spearman(projected closure, dR@1) +0.77; Pearson(d matched cos, dR@1) +0.46; partial Pearson(closure, dR@1 | d matched cos) +0.57.
+
+Gap shift as an image prior b_i = g.i (exact for text-to-image ranking): b favours the correct image over the strongest wrong one in 58% of 385 base failures and favours the wrong image in 45% of successes. Spearman(b, hubness) -0.07. Variance share along g: text 0.0033, images 0.0029 (uniform 0.0013).
+
+Full-gallery R@1 by alpha: -1: 0.768, -0.5: 0.797, 0: 0.807, 0.5: 0.798, 1: 0.788, 1.5: 0.765, 2: 0.743.
+
+### flickr: qwen3_vl_embedding_2b
+
+Base R@1 raw 0.831, centered 0.872.
+
+| Condition | Instructed side | Gain raw (pp) [CI] | Gain centered (pp) [CI] | Removed by centering (pp) [CI] |
+|---|---|---|---|---|
+| find_image | text | +2.7 [+1.7, +3.9] | +0.5 [-0.3, +1.2] | +2.2 [+1.2, +3.5] |
+| find_passage | text | +1.7 [+0.7, +2.7] | -0.2 [-1.0, +0.6] | +1.9 [+0.8, +3.0] |
+| retrieve_image | text | +3.0 [+1.9, +4.2] | +0.5 [-0.3, +1.2] | +2.6 [+1.5, +3.8] |
+| retrieve_passage | text | -2.8 [-3.7, -1.9] | -0.8 [-1.5, +0.0] | -2.0 [-3.1, -1.0] |
+| represent_image | text | +2.3 [+1.2, +3.5] | -0.1 [-0.9, +0.7] | +2.4 [+1.3, +3.6] |
+| represent_passage | text | +1.3 [+0.5, +2.2] | +0.1 [-0.6, +0.9] | +1.2 [+0.2, +2.2] |
+| nonsense | text | -1.5 [-2.4, -0.6] | -0.6 [-1.4, +0.2] | -0.9 [-1.9, +0.2] |
+| find_image | both | +4.2 [+2.1, +6.3] | +0.1 [-1.5, +1.6] | +4.1 [+2.7, +5.6] |
+| find_passage | both | +1.4 [-0.9, +3.8] | -1.4 [-3.2, +0.6] | +2.8 [+1.3, +4.4] |
+| retrieve_image | both | +1.6 [-0.4, +3.7] | -1.1 [-2.9, +0.6] | +2.8 [+1.4, +4.2] |
+| retrieve_passage | both | +2.2 [-0.1, +4.4] | -1.7 [-3.4, +0.0] | +3.9 [+2.2, +5.5] |
+| represent_image | both | +1.7 [-0.5, +3.8] | -1.8 [-3.7, +0.1] | +3.4 [+2.0, +4.8] |
+| represent_passage | both | +2.0 [-0.2, +4.2] | -1.1 [-2.7, +0.6] | +3.0 [+1.5, +4.7] |
+| nonsense | both | +4.6 [+2.5, +6.7] | +0.4 [-1.1, +2.0] | +4.2 [+2.8, +5.8] |
+
+Instruction sweep (n=16 conditions, descriptive): Spearman(projected closure, dR@1) +0.91; Pearson(d matched cos, dR@1) +0.97; partial Pearson(closure, dR@1 | d matched cos) +0.01.
+
+Gap shift as an image prior b_i = g.i (exact for text-to-image ranking): b favours the correct image over the strongest wrong one in 88% of 338 base failures and favours the wrong image in 33% of successes. Spearman(b, hubness) -0.51. Variance share along g: text 0.0032, images 0.0040 (uniform 0.0005).
+
+Full-gallery R@1 by alpha: -1: 0.757, -0.5: 0.798, 0: 0.831, 0.5: 0.857, 1: 0.874, 1.5: 0.881, 2: 0.885.
+
+### flickr: embeddinggemma_2
+
+Base R@1 raw 0.898, centered 0.895.
+
+| Condition | Instructed side | Gain raw (pp) [CI] | Gain centered (pp) [CI] | Removed by centering (pp) [CI] |
+|---|---|---|---|---|
+| query | text | +1.7 [+0.9, +2.6] | +1.0 [+0.2, +1.8] | +0.8 [-0.2, +1.8] |
+| nonsense | text | +0.2 [-0.7, +1.1] | +0.3 [-0.5, +1.1] | -0.1 [-1.2, +1.0] |
+| query | both | +1.7 [+0.9, +2.6] | +1.0 [+0.2, +1.8] | +0.8 [-0.2, +1.8] |
+| nonsense | both | +0.2 [-0.7, +1.1] | +0.3 [-0.5, +1.1] | -0.1 [-1.2, +1.0] |
+
+Instruction sweep (n=15 conditions, descriptive): Spearman(projected closure, dR@1) +0.82; Pearson(d matched cos, dR@1) +0.51; partial Pearson(closure, dR@1 | d matched cos) +0.49.
+
+Gap shift as an image prior b_i = g.i (exact for text-to-image ranking): b favours the correct image over the strongest wrong one in 56% of 204 base failures and favours the wrong image in 42% of successes. Spearman(b, hubness) -0.08. Variance share along g: text 0.0030, images 0.0023 (uniform 0.0013).
+
+Full-gallery R@1 by alpha: -1: 0.864, -0.5: 0.889, 0: 0.898, 0.5: 0.892, 1: 0.883, 1.5: 0.872, 2: 0.857.
+
+## Instructions and formatting
+
+These tables use the original 400-image galleries. They should not be compared directly with absolute held-out intervention accuracies above. Qwen supports instructions on text and images; EmbeddingGemma uses supported text prefixes and fixed raw-image embeddings. Projected closure is measured along the original gap; it is not actual distance reduction.
+
+### coco: qwen3_vl_embedding_2b
+
+Completed conditions: 8. Baseline gap norm: 0.402.
+
+| Condition | Text projected closure | Both projected closure | Actual gap norm, both | R@1 fixed images | R@1 both instructed |
+|---|---:|---:|---:|---:|---:|
+| base | +0.0% | +0.0% | 0.402 | 0.762 | 0.762 |
+| find_image | +60.7% | +75.1% | 0.275 | 0.798 | 0.801 |
+| find_passage | +31.9% | +69.4% | 0.275 | 0.788 | 0.767 |
+| retrieve_image | +48.9% | +91.7% | 0.325 | 0.794 | 0.787 |
+| retrieve_passage | -11.5% | +78.6% | 0.272 | 0.721 | 0.778 |
+| represent_image | +54.5% | +63.6% | 0.265 | 0.792 | 0.776 |
+| represent_passage | +13.2% | +54.5% | 0.321 | 0.777 | 0.758 |
+| nonsense | -12.8% | +61.2% | 0.261 | 0.730 | 0.806 |
+
+Paired find, image minus passage: +28.8% of baseline gap [95% CI +28.4%, +29.2%].
+
+Paired retrieve, image minus passage: +60.4% of baseline gap [95% CI +59.8%, +61.1%].
+
+Paired represent, image minus passage: +41.4% of baseline gap [95% CI +40.9%, +41.8%].
+
+### coco: embeddinggemma_2
+
+Completed conditions: 3. Baseline gap norm: 0.381.
+
+| Condition | Text projected closure | Both projected closure | Actual gap norm, both | R@1 fixed images | R@1 both instructed |
+|---|---:|---:|---:|---:|---:|
+| base | +0.0% | +0.0% | 0.381 | 0.807 | 0.807 |
+| query | +28.6% | +28.6% | 0.342 | 0.831 | 0.831 |
+| nonsense | +14.0% | +14.0% | 0.452 | 0.785 | 0.785 |
+
+### flickr: qwen3_vl_embedding_2b
+
+Completed conditions: 8. Baseline gap norm: 0.391.
+
+| Condition | Text projected closure | Both projected closure | Actual gap norm, both | R@1 fixed images | R@1 both instructed |
+|---|---:|---:|---:|---:|---:|
+| base | +0.0% | +0.0% | 0.391 | 0.831 | 0.831 |
+| find_image | +62.1% | +77.5% | 0.298 | 0.858 | 0.873 |
+| find_passage | +34.0% | +70.8% | 0.265 | 0.848 | 0.845 |
+| retrieve_image | +50.1% | +87.1% | 0.327 | 0.861 | 0.847 |
+| retrieve_passage | -10.6% | +77.9% | 0.277 | 0.803 | 0.853 |
+| represent_image | +53.9% | +66.7% | 0.267 | 0.854 | 0.848 |
+| represent_passage | +14.3% | +57.9% | 0.313 | 0.844 | 0.851 |
+| nonsense | -13.1% | +59.8% | 0.271 | 0.816 | 0.877 |
+
+Paired find, image minus passage: +28.1% of baseline gap [95% CI +27.7%, +28.4%].
+
+Paired retrieve, image minus passage: +60.6% of baseline gap [95% CI +60.1%, +61.2%].
+
+Paired represent, image minus passage: +39.6% of baseline gap [95% CI +39.2%, +40.0%].
+
+### flickr: embeddinggemma_2
+
+Completed conditions: 3. Baseline gap norm: 0.382.
+
+| Condition | Text projected closure | Both projected closure | Actual gap norm, both | R@1 fixed images | R@1 both instructed |
+|---|---:|---:|---:|---:|---:|
+| base | +0.0% | +0.0% | 0.382 | 0.898 | 0.898 |
+| query | +27.1% | +27.1% | 0.341 | 0.915 | 0.915 |
+| nonsense | +10.5% | +10.5% | 0.450 | 0.899 | 0.899 |
+
+## Execution status
+
+State: paused
+
+- coco / qwen3_vl_embedding_2b: complete
+- flickr / qwen3_vl_embedding_2b: complete
+- coco / embeddinggemma_2: complete
+- flickr / embeddinggemma_2: complete
+
+## Interpretation limits
+
+The same vector intervention helps Qwen and harms EmbeddingGemma in these saved tests. This does not establish mediation of instruction effects or isolate architecture from training, size, or input interface.
+
+Mismatched captions come from the same corpus and have similar marginal distributions; near-zero mean displacement does not establish content independence. The gap and centroid shifts are established techniques; see the research plan for prior work.

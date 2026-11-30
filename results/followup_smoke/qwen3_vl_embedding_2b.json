@@ -1,0 +1,37 @@
+{
+  "config": {
+    "model": {
+      "kind": "qwen3vl",
+      "name": "Qwen/Qwen3-VL-Embedding-2B",
+      "revision": "9f2f7e71",
+      "batch_size": 4
+    },
+    "conditions": {
+      "base": null,
+      "find_image": "Find an image that matches this description.",
+      "find_passage": "Find a passage that matches this description.",
+      "retrieve_image": "Retrieve a relevant image for this input.",
+      "retrieve_passage": "Retrieve a relevant passage for this input.",
+      "represent_image": "Represent this input for retrieving an image.",
+      "represent_passage": "Represent this input for retrieving a passage.",
+      "nonsense": "Zorp quindle vasht meeble trov."
+    },
+    "images": [
+      46077,
+      310611,
+      300655,
+      535313,
+      224675,
+      558483,
+      99081,
+      537939
+    ],
+    "items_sha256": "749a0a7bf34581136424a05cd6ee3adb2e11b45d250d2569ae9295ae28d9168c",
+    "dual_prefix": false,
+    "n_captions": 40
+  },
+  "versions": {
+    "torch": "2.15.0",
+    "transformers": "5.22.2"
+  }
+}
