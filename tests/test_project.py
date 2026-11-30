@@ -37,24 +37,29 @@ class ProjectTests(unittest.TestCase):
         self.assertEqual(result.returncode, 0, result.stderr)
         self.assertIn("analyze-followup", result.stdout)
 
-    def test_overscoped_inputs_are_filtered_in_report_and_monitor(self):
-        # Exercise old mixed-model status/report files without any real datasets.
+    def test_report_ignores_models_outside_scope(self):
+        # Old mixed-model analysis files must not leak excluded models into the report.
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)
-            (root/"results").mkdir(); (root/"logs").mkdir()
-            (root/"results/followup_status.json").write_text(json.dumps({
-                "state": "paused", "pid": None, "jobs": [
-                    {"dataset":"coco", "model":"qwen3_vl_embedding_2b", "state":"complete"},
-                    {"dataset":"flickr", "model":"gme_2b", "state":"paused"},
-                ]}))
-            from modality_gap import monitor, report
-            with patch.object(monitor, "ROOT", root), patch.object(monitor, "LOGS", root/"logs"), patch.object(report, "ROOT", root):
-                queue = monitor.followup_status()
-                self.assertFalse(queue["runner_alive"])
-                self.assertEqual(queue["jobs_total"], 1)
-                with contextlib.redirect_stdout(io.StringIO()):
-                    report.main()
-                self.assertNotIn("gme_2b", (root/"reports/RESULTS.txt").read_text())
+            (root/"results").mkdir()
+            (root/"results/followup_analysis.json").write_text(json.dumps({
+                "gme_2b": {"base_gap_norm": .4, "rows": {}, "paired_wording": {}}}))
+            from modality_gap import report
+            with patch.object(report, "ROOT", root), contextlib.redirect_stdout(io.StringIO()):
+                report.main()
+            self.assertNotIn("gme_2b", (root/"reports/RESULTS.txt").read_text())
+
+    def test_gap_plane_places_centroids_in_gap_units(self):
+        from modality_gap.geometry import gap_plane, joint_pca
+        rng = np.random.default_rng(1)
+        I = rng.normal(size=(30, 8)) + 1.0
+        T = rng.normal(size=(60, 8))
+        g = I.mean(0) - T.mean(0)
+        conds = {"base": T, "halfway": T + .5 * g, "ortho": T + np.eye(8)[0] - (np.eye(8)[0] @ g) / (g @ g) * g}
+        out = gap_plane(I, T, conds, {"base": "base", "halfway": "a", "ortho": "b"})
+        self.assertAlmostEqual(out["points"]["halfway"]["x"], .5)
+        self.assertAlmostEqual(out["points"]["ortho"]["x"], 0.0)
+        self.assertEqual(len(joint_pca(I, T)["scores"]), 90)
 
     def test_dataset_paths_are_root_relative_and_overridable(self):
         code = "from modality_gap.common import ROOT,DATA,RES; from pathlib import Path; assert ROOT==Path('/tmp/modality-gap-test').resolve(); assert DATA==ROOT/'data/flickr'; assert RES==ROOT/'results/flickr'"

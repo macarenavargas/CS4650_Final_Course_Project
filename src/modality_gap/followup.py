@@ -11,6 +11,7 @@ import time
 from pathlib import Path
 
 import numpy as np
+from tqdm import tqdm
 
 from .common import DATA, IMAGES, RES, ROOT
 from .models import KINDS, MODELS
@@ -80,7 +81,7 @@ def main():
     import transformers
     versions = {"torch": torch.__version__, "transformers": transformers.__version__}
     meta_path.write_text(json.dumps({"config": config, "versions": versions}, indent=2))
-    for c in todo:
+    for c in tqdm(todo, desc=f"{key} follow-up conditions"):
         prompt = conditions[c]
         for side in ("text", "image"):
             name = f"{side}__{c}"
@@ -105,7 +106,7 @@ def main():
             tmp = p.with_suffix(".tmp.npz")
             np.savez(tmp, **E)
             tmp.replace(p)
-            print(key, name, v.shape, f"{time.time()-t0:.0f}s", flush=True)
+            tqdm.write(f"{key} {name} {v.shape} {time.time()-t0:.0f}s")
         # Persist reused image arrays too.
         np.savez(p, **E)
     print(key, "ALL_DONE", flush=True)

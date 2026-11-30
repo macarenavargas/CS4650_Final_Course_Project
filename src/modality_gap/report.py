@@ -103,18 +103,13 @@ def main():
                   'and images; EmbeddingGemma uses supported text prefixes and fixed raw-image embeddings. '
                   'Projected closure is measured along the original gap; it is not actual distance reduction.'])
     lines.extend(followup)
-    status = ROOT/'results/followup_status.json'
-    if status.exists():
-        d = json.loads(status.read_text())
-        lines.extend(['', '## Execution status', '', f"State: {d['state']}", ''])
-        lines.extend(f"- {r['dataset']} / {r['model']}: {r['state']}" for r in d['jobs'] if r['model'] in MODELS)
     lines.extend(['', '## Interpretation limits', '',
                   'The same vector intervention helps Qwen and harms EmbeddingGemma in these saved tests. '
                   'This does not establish mediation of instruction effects or isolate architecture from '
                   'training, size, or input interface.', '',
                   'Mismatched captions come from the same corpus and have similar marginal distributions; '
                   'near-zero mean displacement does not establish content independence. '
-                  'The gap and centroid shifts are established techniques; see the research plan for prior work.', ''])
+                  'The gap and centroid shifts are established techniques; see paper/references.bib for prior work.', ''])
     out = ROOT/'reports/RESULTS.txt'
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text('\n'.join(lines))

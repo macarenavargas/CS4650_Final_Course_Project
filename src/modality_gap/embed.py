@@ -10,6 +10,7 @@ import time
 from pathlib import Path
 
 import numpy as np
+from tqdm import tqdm
 
 from .common import DATA, IMAGES, RES, ROOT  # noqa: E402
 from .models import KINDS, MODELS, select_models
@@ -34,9 +35,9 @@ def main():
         enc = KINDS[m["kind"]](m)
         arrs = {"img": np.asarray(enc.images(paths), dtype=np.float32)}
         print(f"{key}: images {arrs['img'].shape} in {time.time() - t0:.0f}s", flush=True)
-        for v in VARIANTS:
+        for v in tqdm(VARIANTS, desc=f"{key} caption variants"):
             arrs[v] = np.asarray(enc.texts([it[v] for it in data["items"]]), dtype=np.float32)
-            print(f"  {v} done ({time.time() - t0:.0f}s)", flush=True)
+            tqdm.write(f"  {v} done ({time.time() - t0:.0f}s)")
         np.savez(out, **arrs)
         del enc
 

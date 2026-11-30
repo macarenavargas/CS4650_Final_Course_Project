@@ -19,6 +19,7 @@ import time
 from pathlib import Path
 
 import numpy as np
+from tqdm import tqdm
 
 from .common import DATA, RES, ROOT  # noqa: E402
 from .models import KINDS, MODELS, select_models
@@ -92,15 +93,15 @@ def main():
         t0 = time.time()
         enc = KINDS[MODELS[key]["kind"]](MODELS[key])
         ref = np.load(RES / "emb" / f"{key}.npz")["orig"]
-        for c in todo:
+        for c in tqdm(todo, desc=f"{key} sweep conditions"):
             g, slot, pre = SWEEPS[key][c]
             E[c] = np.asarray(encode(key, enc, [pre + t for t in orig], slot), dtype=np.float32)
             if c == "base":  # must reproduce the stored document-mode embedding
                 cs = (E[c] * ref).sum(1)
-                print(f"  base vs stored orig: min cos {cs.min():.4f}", flush=True)
+                tqdm.write(f"  base vs stored orig: min cos {cs.min():.4f}")
                 assert cs.min() > 0.99, "sweep base does not reproduce the document-mode embedding"
             np.savez(p, **E)
-            print(f"{key} {c} done ({time.time() - t0:.0f}s)", flush=True)
+            tqdm.write(f"{key} {c} done ({time.time() - t0:.0f}s)")
         del enc
 
 

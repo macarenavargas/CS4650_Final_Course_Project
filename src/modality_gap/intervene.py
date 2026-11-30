@@ -8,6 +8,7 @@ This tests a geometric intervention, not the training-time origin of the gap.
 """
 import json
 import numpy as np
+from tqdm import tqdm
 from .common import DATA, RES
 from .models import MODELS
 
@@ -53,7 +54,7 @@ def main():
                 v = rng.normal(size=len(g))
                 v -= (v @ gh) * gh
                 directions[f"orthogonal_{j}"] = v / np.linalg.norm(v) * np.linalg.norm(g)
-            for direction, v in directions.items():
+            for direction, v in tqdm(directions.items(), desc=f"{key} fold {fold}", leave=False):
                 for alpha in out["protocol"]["alphas"]:
                     Tv = l2(Ti + alpha*v)
                     ht, hi = hits(Ii, Tv, lab)

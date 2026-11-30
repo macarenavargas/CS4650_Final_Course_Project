@@ -19,6 +19,7 @@ import json
 
 import numpy as np
 from scipy.stats import pearsonr, spearmanr
+from tqdm import tqdm
 
 from .common import DATA, DATASET, RES
 from .models import MODELS
@@ -186,7 +187,7 @@ def analyze_model(key, res=RES, data_dir=DATA):
 
 def main():
     out = {}
-    for key in MODELS:
+    for key in tqdm(MODELS, desc=f"paper analyses ({DATASET})"):
         if not (RES / "sweep" / f"{key}.npz").exists():
             continue
         out[key] = analyze_model(key)

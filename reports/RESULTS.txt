@@ -1,6 +1,6 @@
 # Modality gap: Qwen3-VL and EmbeddingGemma 2
 
-Updated: 2026-11-30T18:52:23.688542+00:00
+Updated: 2026-11-30T21:41:01.149564+00:00
 
 Active scope: two models, COCO and Flickr30k. This report reads saved analyses only.
 
@@ -173,17 +173,8 @@ Completed conditions: 3. Baseline gap norm: 0.382.
 | query | +27.1% | +27.1% | 0.341 | 0.915 | 0.915 |
 | nonsense | +10.5% | +10.5% | 0.450 | 0.899 | 0.899 |
 
-## Execution status
-
-State: paused
-
-- coco / qwen3_vl_embedding_2b: complete
-- flickr / qwen3_vl_embedding_2b: complete
-- coco / embeddinggemma_2: complete
-- flickr / embeddinggemma_2: complete
-
 ## Interpretation limits
 
 The same vector intervention helps Qwen and harms EmbeddingGemma in these saved tests. This does not establish mediation of instruction effects or isolate architecture from training, size, or input interface.
 
-Mismatched captions come from the same corpus and have similar marginal distributions; near-zero mean displacement does not establish content independence. The gap and centroid shifts are established techniques; see the research plan for prior work.
+Mismatched captions come from the same corpus and have similar marginal distributions; near-zero mean displacement does not establish content independence. The gap and centroid shifts are established techniques; see paper/references.bib for prior work.
